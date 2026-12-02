@@ -16672,183 +16672,6 @@
       "featuredIndex": 0
     },
     {
-      "name": "Chequers Car Park",
-      "bookText": null,
-      "canBookABay": false,
-      "selectedFeatures": "",
-      "carParkFeature": [
-        "Disabled Parking"
-      ],
-      "services": [
-        "disabled parking"
-      ],
-      "carParkName": "Chequers Car Park",
-      "carParkNumber": 9149,
-      "carParkPhoto": null,
-      "category": "",
-      "costCenter": 5002149,
-      "direction": null,
-      "heightRestriction": 2.0,
-      "information": "<p>Chequers Car Park is located at 272 Pacific Highway, Crows Nest. Close to Cafes and Retail and open until 7pm, this car park is in the ideal location when looking for parking in Crows Nest and next to the Pacific Highway.</p>\n<p>Offering Hourly options, Chequers Car Park will meet all your parking needs.&nbsp;</p>\n<p>This car park accepts credit card only.</p>",
-      "isWilsonOne": false,
-      "spottIsAvailable": false,
-      "legacyID": 9149,
-      "monthlyParkingServiceIsAvailable": false,
-      "evChargerIsAvailable": false,
-      "disabledParkingIsAvailable": true,
-      "phoneNumber": null,
-      "products": [],
-      "staticMapPhoto": null,
-      "streetViewHeading": null,
-      "streetViewLocation": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1vWhHwa8Tcznnk_NyofwDw&viewpoint=-33.82931058054438,151.20133850055112&heading=327.7634513324641&pitch=-2.671924390989332&zoom=1.0000000000000002",
-      "rates": [
-        {
-          "rateType": "Hourly",
-          "notes": null,
-          "rates": [
-            {
-              "timeSpan": "0.0 - 0.5 hrs",
-              "price": 3.0
-            },
-            {
-              "timeSpan": "0.5 - 1.0 hrs",
-              "price": 11.0
-            },
-            {
-              "timeSpan": "1.0 - 1.5 hrs",
-              "price": 14.0
-            },
-            {
-              "timeSpan": "1.5 - 2.0 hrs",
-              "price": 18.0
-            },
-            {
-              "timeSpan": "2.0 - 2.5 hrs",
-              "price": 21.0
-            },
-            {
-              "timeSpan": "2.5 - 3.0 hrs",
-              "price": 26.0
-            },
-            {
-              "timeSpan": "3.0 - 3.5 hrs",
-              "price": 31.0
-            },
-            {
-              "timeSpan": "3.5 + hrs (Max. Daily Rate)",
-              "price": 35.0
-            },
-            {
-              "timeSpan": "EARLY BIRD (enter between 7am - 10am, Exit between 3:30pm – 7pm)",
-              "price": 20.0
-            }
-          ]
-        }
-      ],
-      "fromText": "From",
-      "fromPrice": "3",
-      "location": {
-        "longitude": 151.200944983663,
-        "latitude": -33.8281946470508,
-        "zoom": 13,
-        "address": "272 Pacific Highway, Crows Nest",
-        "region": null
-      },
-      "openingTimes": [
-        {
-          "day_TimePeriod": "Sunday",
-          "is24_7": false,
-          "closed": false,
-          "opening": "7:00",
-          "closing": "19:00",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Monday",
-          "is24_7": false,
-          "closed": false,
-          "opening": "7:00",
-          "closing": "19:00",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Tuesday",
-          "is24_7": false,
-          "closed": false,
-          "opening": "7:00",
-          "closing": "19:00",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Wednesday",
-          "is24_7": false,
-          "closed": false,
-          "opening": "7:00",
-          "closing": "19:00",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Thursday",
-          "is24_7": false,
-          "closed": false,
-          "opening": "7:00",
-          "closing": "19:00",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Friday",
-          "is24_7": false,
-          "closed": false,
-          "opening": "7:00",
-          "closing": "19:00",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Saturday",
-          "is24_7": false,
-          "closed": false,
-          "opening": "7:00",
-          "closing": "19:00",
-          "note": null
-        }
-      ],
-      "url": "/parking-locations/new-south-wales/lower-north-shore/chequers-car-park/",
-      "serviceConfiguration": {
-        "canBookABay": false,
-        "bookABayIconLabel": "Prepay Online",
-        "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": false,
-        "monthlyParkingIconLabel": "Monthly Subscription",
-        "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
-        "isWilsonOne": false,
-        "wilsonOneIconLabel": "Parking Card",
-        "wilsonOneIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_wilson_card.svg",
-        "disabledParkingIsAvailable": true,
-        "disabledParkingIconLabel": "Disabled Parking",
-        "disabledParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_disabled_parking.svg",
-        "evChargerIsAvailable": false,
-        "evChargerIconLabel": "EV Charging",
-        "evChargerIcon": "/siteassets/parking-stock-images/icons/web-elec_vehicle_charge2x.png",
-        "spottIsAvailable": false,
-        "spottIconLabel": "Spott",
-        "spottIcon": "/siteassets/parking-stock-images/icons/spott_pin_drop_green_150px.png",
-        "additionalServices": []
-      },
-      "state": null,
-      "imgUrl": "/siteassets/parking-stock-images/driving-couple-2000x1310px.jpg",
-      "price": "",
-      "status": "",
-      "cpmsCarparkCode": null,
-      "externalCarParkInfo": {
-        "name": "InterPark",
-        "pinUrl": "/globalassets/icons/interpark-icons/pin-blue.png",
-        "logoUrl": "/siteassets/parking-stock-images/interpark-icons/interpark_logo.jpg",
-        "pageUrl": "",
-        "content": "<p>This is an Interpark carpark with LOGO</p>"
-      },
-      "featuredIndex": 0
-    },
-    {
       "name": "Adelaide St Car Park",
       "bookText": null,
       "canBookABay": true,
@@ -26146,7 +25969,7 @@
       "rates": [
         {
           "rateType": "Hourly",
-          "notes": "<p><span style=\"text-decoration: underline;\">Hourly Rate</span>: apply All Days, Monday to Sunday.&nbsp;</p>\n<p><span style=\"text-decoration: underline;\">Weekly Multi Entry Pass</span>: select 'weekly pass' at the pay station to get a new ticket, and discard the one given on entry to the carpark. This can be used multiple times for 7 consecutive days.&nbsp;</p>",
+          "notes": "<p><span style=\"text-decoration: underline;\">Hourly Rate</span>: apply All Days, Monday to Sunday.&nbsp;</p>\n<p><span style=\"text-decoration: underline;\">Weekly Multi Entry Pass</span>:&nbsp;Scan the entry ticket, select \"Weekly Pass\" at the pay station. Once payment is made, keep the original entry ticket as a backup to scan at Entry and Exit.&nbsp;</p>\n<p><strong>DO NOT</strong> take a new ticket. Weekly passes start on the day of purchase (Day 1) and expire at midnight on (Day 7).</p>",
           "rates": [
             {
               "timeSpan": "0 – 20 Mins",
@@ -26972,6 +26795,190 @@
         }
       ],
       "url": "/parking-locations/new-south-wales/parramatta/90-phillip-st-car-park/",
+      "serviceConfiguration": {
+        "canBookABay": false,
+        "bookABayIconLabel": "Prepay Online",
+        "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
+        "monthlyParkingServiceIsAvailable": false,
+        "monthlyParkingIconLabel": "Monthly Subscription",
+        "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
+        "isWilsonOne": false,
+        "wilsonOneIconLabel": "Parking Card",
+        "wilsonOneIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_wilson_card.svg",
+        "disabledParkingIsAvailable": false,
+        "disabledParkingIconLabel": "Disabled Parking",
+        "disabledParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_disabled_parking.svg",
+        "evChargerIsAvailable": false,
+        "evChargerIconLabel": "EV Charging",
+        "evChargerIcon": "/siteassets/parking-stock-images/icons/web-elec_vehicle_charge2x.png",
+        "spottIsAvailable": false,
+        "spottIconLabel": "Spott",
+        "spottIcon": "/siteassets/parking-stock-images/icons/spott_pin_drop_green_150px.png",
+        "additionalServices": []
+      },
+      "state": "NSW",
+      "imgUrl": "/siteassets/parking-stock-images/driving-couple-2000x1310px.jpg",
+      "price": "",
+      "status": "",
+      "cpmsCarparkCode": null,
+      "externalCarParkInfo": null,
+      "featuredIndex": 0
+    },
+    {
+      "name": "Thornleigh - Park & Ride",
+      "bookText": null,
+      "canBookABay": false,
+      "selectedFeatures": "",
+      "carParkFeature": [],
+      "services": [],
+      "carParkName": "Thornleigh - Park & Ride",
+      "carParkNumber": 2436,
+      "carParkPhoto": null,
+      "category": "",
+      "costCenter": 1002436,
+      "direction": null,
+      "heightRestriction": 2.2,
+      "information": "<p>Transport Park&amp;Ride is designed to free-up more spaces at commuter car parks for those who want to travel on public transport.</p>\n<p>Park&amp;Ride provides up to 18 hours free parking each day. All you have to do is complete a public transport trip by tapping on and tapping off using an accepted:</p>\n<ol>\n<li><strong>Opal card</strong>&nbsp;or</li>\n<li><strong>credit/debit/Opal card&nbsp;</strong>linked to a&nbsp;<a href=\"https://connect.transportnsw.info/sign-up\">Transport Connect account</a></li>\n</ol>\n<p>Located close to public transport hubs, Park&amp;Ride car parks help you connect more easily to train, bus and ferry services.</p>",
+      "isWilsonOne": false,
+      "spottIsAvailable": false,
+      "legacyID": 2436,
+      "monthlyParkingServiceIsAvailable": false,
+      "evChargerIsAvailable": false,
+      "disabledParkingIsAvailable": false,
+      "phoneNumber": "1800 PARKING",
+      "products": [],
+      "staticMapPhoto": null,
+      "streetViewHeading": null,
+      "streetViewLocation": "https://www.google.com/maps/@?api=1&map_action=pano&pano=IxBUFCSHJfKyfTLRjDu_pg&viewpoint=-33.73128254614861,151.0781899679266&heading=111.50609148655754&pitch=1.9851428518510943&zoom=0.9999999999999997",
+      "rates": [
+        {
+          "rateType": "Hourly",
+          "notes": "<p><u>Casual Parking (non-commuter)</u>: Applies if you are not using public transport or you have exceeded the 18 hours free parking, per day.<br /><br /><u>Commuter Parking</u>: Parking is free for up to 18 hours when you complete a valid public transport trip&nbsp;using an accepted Opal card, or credit/debit card linked with a Transport Connect account. More information is available at <a href=\"http://www.transportnsw.info/parkandride\">www.transportnsw.info/parkandride</a></p>\n<p>If you are not using public transport or you have exceeded the 18 hours free parking, you will be charged Casual Parking rate.</p>\n<p><br /><u>Public Holidays</u>: Weekend Rates Apply</p>",
+          "rates": [
+            {
+              "timeSpan": "0.0 - 24.0 hrs",
+              "price": 30.0
+            },
+            {
+              "timeSpan": "0.0 - 18.0 hrs",
+              "price": 0.0
+            }
+          ]
+        },
+        {
+          "rateType": "Night",
+          "notes": "<p><u>Night Parking (non-commuter)</u>: Enter after 5pm, exit before 12am (midnight).<br />Applies if you are not using public transport or you have exceeded the 18 hours free parking, per day.</p>\n<p><br /><u>Commuter Parking</u>: Parking is free for up to 18 hours when you complete a valid public transport trip&nbsp;using an accepted Opal card, or credit/debit card linked with a Transport Connect account. More information is available at <a href=\"http://www.transportnsw.info/parkandride\">www.transportnsw.info/parkandride</a></p>\n<p>If you are not using public transport or you have exceeded the 18 hours free parking, you will be charged Casual Parking rate.</p>\n<p><br /><u>Public Holidays</u>: Weekend Rates Apply</p>",
+          "rates": [
+            {
+              "timeSpan": "Enter after 5pm, exit before 12am (midnight)",
+              "price": 10.0
+            },
+            {
+              "timeSpan": "0.0 - 18.0 hrs",
+              "price": 0.0
+            }
+          ]
+        },
+        {
+          "rateType": "Weekend",
+          "notes": "<p><u>Weekend Parking (non-commuter)</u>: Applies if you are not using public transport or you have exceeded the 18 hours free parking, per day<br /><br /><u>Commuter Parking</u>: Parking is free for up to 18 hours when you complete a valid public transport trip&nbsp;using an accepted Opal card, or credit/debit card linked with a Transport Connect account. More information is available at <a href=\"http://www.transportnsw.info/parkandride\">www.transportnsw.info/parkandride</a></p>\n<p>If you are not using public transport or you have exceeded the 18 hours free parking, you will be charged Casual Parking rate.</p>",
+          "rates": [
+            {
+              "timeSpan": "0.0 - 3.0 hrs",
+              "price": 5.0
+            },
+            {
+              "timeSpan": "3.0 - 24.0 hrs",
+              "price": 10.0
+            },
+            {
+              "timeSpan": "0.0 - 18.0 hrs",
+              "price": 0.0
+            }
+          ]
+        }
+      ],
+      "fromText": "From",
+      "fromPrice": "0",
+      "location": {
+        "longitude": 151.077694928642,
+        "latitude": -33.7317854835394,
+        "zoom": 13,
+        "address": "The Esplanade, Thornleigh NSW",
+        "region": {
+          "name": "Upper North Shore",
+          "longitude": 151.15147742858881,
+          "latitude": -33.757427039208,
+          "status": "",
+          "state": {
+            "name": "New South Wales",
+            "abbreviation": "NSW",
+            "country": "Australia",
+            "longitude": 151.207430362701,
+            "latitude": -33.8662642500823,
+            "status": ""
+          }
+        }
+      },
+      "openingTimes": [
+        {
+          "day_TimePeriod": "Monday",
+          "is24_7": true,
+          "closed": false,
+          "opening": "",
+          "closing": "",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Tuesday",
+          "is24_7": true,
+          "closed": false,
+          "opening": "",
+          "closing": "",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Wednesday",
+          "is24_7": true,
+          "closed": false,
+          "opening": "",
+          "closing": "",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Thursday",
+          "is24_7": true,
+          "closed": false,
+          "opening": "",
+          "closing": "",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Friday",
+          "is24_7": true,
+          "closed": false,
+          "opening": "",
+          "closing": "",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Saturday",
+          "is24_7": true,
+          "closed": false,
+          "opening": "",
+          "closing": "",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Sunday",
+          "is24_7": true,
+          "closed": false,
+          "opening": "",
+          "closing": "",
+          "note": null
+        }
+      ],
+      "url": "/parking-locations/new-south-wales/upper-north-shore/thornleigh-park-ride/",
       "serviceConfiguration": {
         "canBookABay": false,
         "bookABayIconLabel": "Prepay Online",
@@ -71393,7 +71400,7 @@
           "notes": "<p>Weekend rates apply on Public Holidays</p>\n<p>Pay in advance to access the best possible rates.&nbsp;</p>\n<p><strong>Weekend rates&nbsp;vary based on the demand for the times and dates you have selected.</strong>&nbsp;The weekend price quoted to you will reflect the price applicable to the dates and times you have selected at the time of your request.</p>\n<p>Discount parking available online<br />Select the&nbsp;<strong>Prepay Now</strong>&nbsp;link below to get started.<br />Rates shown include platform fee.</p>\n<p><em>Please note that prepaying online does not provide a reserved or guaranteed space at the car park. In the unlikely event a space is not available at the car park, use the intercom to notify our team and we will make every endeavour to find a suitable alternative location and refund your online parking transaction.<br /></em></p>",
           "rates": [
             {
-              "timeSpan": "Weekend varies from $18.00 - $20.00, depending on demand",
+              "timeSpan": "Weekend varies from $19.00 - $21.00, depending on demand",
               "price": 22.0
             }
           ]
@@ -73779,7 +73786,7 @@
       "costCenter": 1004029,
       "direction": "The Riverside Centre car park has two entries on Eagle Street. The northern entry is near Pig N Whistle Riverside. The southern entry is via the left lane under Jade Buddha.",
       "heightRestriction": 2.0,
-      "information": "<p><span style=\"color: #ff1e25;\"><strong>Notice: Power Shutdown<br /></strong>Saturday 7<sup>th</sup> November 2026 -&nbsp;3am to 3pm.</span><span style=\"color: #ff1e25;\">&nbsp;</span></p>\n<p>Wilson Parking offers affordable &amp; secure parking at Riverside Centre, located at 123 Eagle Street, Brisbane. Nearby to Riverside Ferry Terminal, Eagle Street Pier, in the Brisbane CBD, the car park, open 24 hours will cater for both commuter and leisure parking. Offering Hourly, Flexi, Weekend and Night parking, along with discount online parking options, the Riverside Centre car park will meet all of your parking needs.</p>\n<p>Save when you prepay online or with the Wilson Parking App; enjoy the convenience of 24/7 access when you subscribe to monthly parking; or pay as you go with the queue-less, contact free Wilson Parking Card.</p>",
+      "information": "<p>Wilson Parking offers affordable &amp; secure parking at Riverside Centre, located at 123 Eagle Street, Brisbane. Nearby to Riverside Ferry Terminal, Eagle Street Pier, in the Brisbane CBD, the car park, open 24 hours will cater for both commuter and leisure parking. Offering Hourly, Flexi, Weekend and Night parking, along with discount online parking options, the Riverside Centre car park will meet all of your parking needs.</p>\n<p>Save when you prepay online or with the Wilson Parking App; enjoy the convenience of 24/7 access when you subscribe to monthly parking; or pay as you go with the queue-less, contact free Wilson Parking Card.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": false,
       "legacyID": 244,
@@ -73824,7 +73831,7 @@
           "rates": [
             {
               "timeSpan": "Mon - Fri",
-              "price": 16.0
+              "price": 17.0
             }
           ]
         },
@@ -84230,7 +84237,9 @@
         "Book a Bay",
         "Wilson One",
         "Entry height at least 2",
-        "Disabled Parking"
+        "Disabled Parking",
+        "LPR",
+        "Spott"
       ],
       "services": [
         "book a bay",
@@ -84244,9 +84253,9 @@
       "costCenter": 1005064,
       "direction": "East car park not available for public use on event days, this includes AFL.\n\nEntry via King William Rd between War Memorial Drive and Pennington Terrace\n",
       "heightRestriction": 2.2,
-      "information": "<p><span style=\"color: #ff1e25;\"><strong>East car park not available for public use on event days, this includes AFL.</strong></span></p>\n<p>Wilson Parking offer affordable &amp; secure parking at Adelaide Oval East Car Park, located at Adelaide Oval, with entry via King William Rd between War Memorial Drive and Pennington Terrace. The car park is just a short walk to the Adelaide CBD and offers Hourly, Event and online discount parking options. The Adelaide Oval East Car Park will meet all of your parking needs.</p>\n<p>Enjoy the convenience of pay as you go with a Wilson Parking Card.</p>",
+      "information": "<p><span style=\"color: #ff1e25;\"><strong>No Prepaid or Spott parking available on any event day, this includes AFL match days and other sporting events.</strong></span></p>\n<p>Wilson Parking offer affordable &amp; secure parking at Adelaide Oval East Car Park, located at Adelaide Oval, with entry via King William Rd between War Memorial Drive and Pennington Terrace. The car park is just a short walk to the Adelaide CBD and offers Hourly, Event and online discount parking options. The Adelaide Oval East Car Park will meet all of your parking needs.</p>\n<p>Enjoy the convenience of pay as you go with a Wilson Parking Card.</p>",
       "isWilsonOne": true,
-      "spottIsAvailable": false,
+      "spottIsAvailable": true,
       "legacyID": 277,
       "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
@@ -84409,7 +84418,7 @@
         "evChargerIsAvailable": false,
         "evChargerIconLabel": "EV Charging",
         "evChargerIcon": "/siteassets/parking-stock-images/icons/web-elec_vehicle_charge2x.png",
-        "spottIsAvailable": false,
+        "spottIsAvailable": true,
         "spottIconLabel": "Spott",
         "spottIcon": "/siteassets/parking-stock-images/icons/spott_pin_drop_green_150px.png",
         "additionalServices": []
@@ -84432,7 +84441,9 @@
         "Weekend Parking",
         "Book a Bay",
         "Wilson One",
-        "Overnight Parking"
+        "Overnight Parking",
+        "LPR",
+        "Spott"
       ],
       "services": [
         "book a bay",
@@ -84445,9 +84456,9 @@
       "costCenter": 1005065,
       "direction": "Entry via Pennington Terrace",
       "heightRestriction": 0.0,
-      "information": "<p><span style=\"color: #ff1e25;\"><strong>No Prepaid parking&nbsp;available on any event day, this includes AFL.&nbsp;</strong></span></p>\n<p>Wilson Parking offer affordable &amp; secure parking at Adelaide Oval North Car Park, located at Pennington Tce, North Adelaide. This open air car park is just a short walk to the Adelaide CBD and offers Hourly and online discount parking options. The Adelaide Oval North Car Park will meet all of your parking needs.</p>\n<p>Motorcycle parking available - epark only.</p>\n<p>Enjoy the convenience of pay as you go with a Wilson Parking Card.</p>",
+      "information": "<p><span style=\"color: #ff1e25;\"><strong>No Prepaid or Spott parking&nbsp;available on any event day, this includes AFL.&nbsp;</strong></span></p>\n<p>Wilson Parking offer affordable &amp; secure parking at Adelaide Oval North Car Park, located at Pennington Tce, North Adelaide. This open air car park is just a short walk to the Adelaide CBD and offers Hourly and online discount parking options. The Adelaide Oval North Car Park will meet all of your parking needs.</p>\n<p>Enjoy the convenience of pay as you go with a Wilson Parking Card.</p>",
       "isWilsonOne": true,
-      "spottIsAvailable": false,
+      "spottIsAvailable": true,
       "legacyID": 278,
       "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
@@ -84602,7 +84613,7 @@
         "evChargerIsAvailable": false,
         "evChargerIconLabel": "EV Charging",
         "evChargerIcon": "/siteassets/parking-stock-images/icons/web-elec_vehicle_charge2x.png",
-        "spottIsAvailable": false,
+        "spottIsAvailable": true,
         "spottIconLabel": "Spott",
         "spottIcon": "/siteassets/parking-stock-images/icons/spott_pin_drop_green_150px.png",
         "additionalServices": []
