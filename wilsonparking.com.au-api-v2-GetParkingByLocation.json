@@ -8645,7 +8645,6 @@
       "canBookABay": true,
       "selectedFeatures": "",
       "carParkFeature": [
-        "Monthly Parking",
         "Night Parking",
         "Weekend Parking",
         "Early Bird Parking",
@@ -8661,8 +8660,7 @@
       ],
       "services": [
         "book a bay",
-        "wilson one",
-        "monthly"
+        "wilson one"
       ],
       "carParkName": "175 Liverpool St Car Park",
       "carParkNumber": 2024,
@@ -8675,7 +8673,7 @@
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 187,
-      "monthlyParkingServiceIsAvailable": true,
+      "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": false,
       "phoneNumber": "1800 PARKING",
@@ -8848,7 +8846,7 @@
         "canBookABay": true,
         "bookABayIconLabel": "Prepay Online",
         "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": true,
+        "monthlyParkingServiceIsAvailable": false,
         "monthlyParkingIconLabel": "Monthly Subscription",
         "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
         "isWilsonOne": true,
@@ -41029,12 +41027,15 @@
       "canBookABay": false,
       "selectedFeatures": "",
       "carParkFeature": [
+        "Monthly Parking",
         "Night Parking",
         "Weekend Parking",
         "Early Bird Parking",
         "Epark"
       ],
-      "services": [],
+      "services": [
+        "monthly"
+      ],
       "carParkName": "8 Cape Street Car Park",
       "carParkNumber": 1125,
       "carParkPhoto": "/contentassets/bed1d39d968043cea29235ca84d96160/front-of-building-photo.jpg",
@@ -41046,7 +41047,7 @@
       "isWilsonOne": false,
       "spottIsAvailable": false,
       "legacyID": 1125,
-      "monthlyParkingServiceIsAvailable": false,
+      "monthlyParkingServiceIsAvailable": true,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": false,
       "phoneNumber": "1800 PARKING (1800 727 5464)",
@@ -41171,7 +41172,7 @@
         "canBookABay": false,
         "bookABayIconLabel": "Prepay Online",
         "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": false,
+        "monthlyParkingServiceIsAvailable": true,
         "monthlyParkingIconLabel": "Monthly Subscription",
         "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
         "isWilsonOne": false,
@@ -59003,7 +59004,7 @@
       "costCenter": 1003250,
       "direction": "Entry via Russell St (Extension) or off Batman Ave (at Tennis Centre)\nOn event dates and busy periods, please use the Batman Ave Exit from Level 1 and allow additional time to exit. ",
       "heightRestriction": 2.1,
-      "information": "<p><strong style=\"color: #ff1e25;\"><u>Event Dates November 2026<br /></u></strong><span style=\"color: #ff1e25;\">28th</span><span style=\"color: #ff1e25;\">&nbsp;from 8am</span><span style=\"color: #ff1e25;\"><br /></span><strong style=\"color: #ff1e25;\"><u>Event Dates December 2026<br /></u></strong><span style=\"color: #ff1e25;\">6th, 11th, 12th, 13th, 18th, 19th, 27th and 29th from 4pm</span><br /><span style=\"color: #ff1e25;\">25th, 26th, 28th Public Holidays</span><br /><span style=\"color: #ff1e25;\">Event rates will apply.<br /></span><em style=\"color: #ff1e25;\">On event dates, please allow additional time to exit.</em></p>\n<p>Wilson Parking offers affordable &amp; secure parking at Federation Square Car Park, located on Russell St (Extension) in the Melbourne CBD. This car park is nearby to many popular attractions, including Federation Square, Flinders St Station, Birrarung Marr, Rod Laver Arena and Melbourne Park. Offering Casual, Early Bird, Hourly, Night and Weekend parking, with exclusive discounts when you prepay online, the Federation Square Car Park will meet all of your parking needs.</p>\n<p><span style=\"color: #000000;\"><strong>On event dates and busy periods, please use the Batman Avenue Exit from Level 1 and allow additional time to exit.</strong></span></p>\n<p>Download the Wilson Parking App to plan your journey and access exclusive discounts when you prepay online; pay as you go with one convenient monthly invoice when you use your Wilson Parking Card; enjoy 24/7 unlimited access when you subscribe to Monthly Parking; or just drive up to pay with a credit card at the car park.</p>",
+      "information": "<p><strong style=\"color: #ff1e25;\"><u>Event Dates December 2026<br /></u></strong><span style=\"color: #ff1e25;\">6th, 11th, 12th, 13th, 18th, 19th, 27th and 29th from 4pm</span><br /><span style=\"color: #ff1e25;\">25th, 26th, 28th Public Holidays</span><br /><span style=\"color: #ff1e25;\">Event rates will apply.<br /></span><em style=\"color: #ff1e25;\">On event dates, please allow additional time to exit.</em></p>\n<p>Wilson Parking offers affordable &amp; secure parking at Federation Square Car Park, located on Russell St (Extension) in the Melbourne CBD. This car park is nearby to many popular attractions, including Federation Square, Flinders St Station, Birrarung Marr, Rod Laver Arena and Melbourne Park. Offering Casual, Early Bird, Hourly, Night and Weekend parking, with exclusive discounts when you prepay online, the Federation Square Car Park will meet all of your parking needs.</p>\n<p><span style=\"color: #000000;\"><strong>On event dates and busy periods, please use the Batman Avenue Exit from Level 1 and allow additional time to exit.</strong></span></p>\n<p>Download the Wilson Parking App to plan your journey and access exclusive discounts when you prepay online; pay as you go with one convenient monthly invoice when you use your Wilson Parking Card; enjoy 24/7 unlimited access when you subscribe to Monthly Parking; or just drive up to pay with a credit card at the car park.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 94,
@@ -59218,7 +59219,8 @@
       "selectedFeatures": "",
       "carParkFeature": [
         "Entry height at least 2",
-        "Disabled Parking"
+        "Disabled Parking",
+        "Spott"
       ],
       "services": [
         "disabled parking"
@@ -59232,7 +59234,7 @@
       "heightRestriction": 2.1,
       "information": "<p>Wilson Parking offers affordable &amp; secure parking at ALDI Swanston St Car Park, located at 501 Swanston St in the heart of the Melbourne CBD. Open 7 days a week; this undercover car park provides convenient access to ALDI on Swanston. Offering exclusive discounts when you spend over $30 in-store. ALDI Swanston St Car Park will meet all your shopping, business and leisure parking needs.&nbsp;</p>",
       "isWilsonOne": false,
-      "spottIsAvailable": false,
+      "spottIsAvailable": true,
       "legacyID": 3257,
       "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
@@ -59362,7 +59364,7 @@
         "evChargerIsAvailable": false,
         "evChargerIconLabel": "EV Charging",
         "evChargerIcon": "/siteassets/parking-stock-images/icons/web-elec_vehicle_charge2x.png",
-        "spottIsAvailable": false,
+        "spottIsAvailable": true,
         "spottIconLabel": "Spott",
         "spottIcon": "/siteassets/parking-stock-images/icons/spott_pin_drop_green_150px.png",
         "additionalServices": []
@@ -64815,7 +64817,9 @@
         "Wilson One",
         "Flexi Parking",
         "Daily Pass Bundles",
-        "Grand Prix"
+        "Grand Prix",
+        "LPR",
+        "Spott"
       ],
       "services": [
         "book a bay",
@@ -64831,7 +64835,7 @@
       "heightRestriction": 1.9,
       "information": "<p>Wilson Parking offer affordable &amp; secure parking at 436 St Kilda Road Car Park&nbsp; located in the heart of St Kilda. With Prepay Online, Monthly, Early Bird, Night and Weekend Parking, the 436 St Kilda Road Car Park will meet all of your parking needs.</p>\n<p>Enjoy the convenience of 24/7 access, and subscribe to monthly parking or sign up for a Wilson Parking Card and pay as you go.</p>",
       "isWilsonOne": true,
-      "spottIsAvailable": false,
+      "spottIsAvailable": true,
       "legacyID": 25,
       "monthlyParkingServiceIsAvailable": true,
       "evChargerIsAvailable": false,
@@ -65020,7 +65024,7 @@
         "evChargerIsAvailable": false,
         "evChargerIconLabel": "EV Charging",
         "evChargerIcon": "/siteassets/parking-stock-images/icons/web-elec_vehicle_charge2x.png",
-        "spottIsAvailable": false,
+        "spottIsAvailable": true,
         "spottIconLabel": "Spott",
         "spottIcon": "/siteassets/parking-stock-images/icons/spott_pin_drop_green_150px.png",
         "additionalServices": []
@@ -66853,7 +66857,7 @@
       "costCenter": 1003225,
       "direction": "Entry via Enterprize Way. Car park is on the right.",
       "heightRestriction": 2.0,
-      "information": "<p><u></u><strong style=\"color: #ff1e25;\"><u>Event Dates 2026</u></strong><span style=\"color: #ff1e25;\"><br /></span><span style=\"color: #ff1e25;\"><strong>November: </strong>11th, 14th, 27th, 28th<br /><strong>December:</strong> 2nd, 4th, 11th<br /></span><em style=\"color: #ff1e25;\">Event rates will apply. Drive up only.<br /></em><em style=\"color: #ff1e25;\">On event dates, please allow additional time to exit.<br /></em></p>\n<p><strong style=\"color: #ff1e25;\"><u>Event Dates 2027</u></strong><span style=\"color: #ff1e25;\"><br /></span><span style=\"color: #ff1e25;\"><strong>January: </strong>27th<br /><strong>February:</strong></span><span style=\"color: #ff1e25;\">&nbsp;10th, 12th, 13th, 19th, 20th, 23rd, 24th</span><em style=\"color: #ff1e25;\"><span style=\"color: #ff1e25;\"><br /></span>Event rates will apply. Drive up only.<br />On event dates, please allow additional time to exit.</em></p>\n<p>Wilson Parking offer affordable parking at 800 Bourke St Car Park, located at Enterprize Way, Docklands. This car park, located on the Yarra River,&nbsp; is nearby to Marvel Stadium, Docklands Park and other Docklands attractions. Offering Hourly, Weekend and night parking, as well as discount online parking options, the 800 Bourke St Car Park will meet all of your parking needs.</p>\n<p>Experience the convenience of&nbsp;pay as you go with a Wilson Parking card, or enjoy 24/7 unlimited access when you subscribe to Monthly Parking.</p>",
+      "information": "<p><u></u><strong style=\"color: #ff1e25;\"><u>Event Dates 2026</u></strong><span style=\"color: #ff1e25;\"><br /><strong>December:</strong> 2nd, 4th, 11th<br /></span><em style=\"color: #ff1e25;\">Event rates will apply. Drive up only.<br /></em><em style=\"color: #ff1e25;\">On event dates, please allow additional time to exit.<br /></em></p>\n<p><strong style=\"color: #ff1e25;\"><u>Event Dates 2027</u></strong><span style=\"color: #ff1e25;\"><br /></span><span style=\"color: #ff1e25;\"><strong>January: </strong>27th<br /><strong>February:</strong></span><span style=\"color: #ff1e25;\">&nbsp;10th, 12th, 13th, 19th, 20th, 23rd, 24th</span><em style=\"color: #ff1e25;\"><span style=\"color: #ff1e25;\"><br /></span>Event rates will apply. Drive up only.<br />On event dates, please allow additional time to exit.</em></p>\n<p>Wilson Parking offer affordable parking at 800 Bourke St Car Park, located at Enterprize Way, Docklands. This car park, located on the Yarra River,&nbsp; is nearby to Marvel Stadium, Docklands Park and other Docklands attractions. Offering Hourly, Weekend and night parking, as well as discount online parking options, the 800 Bourke St Car Park will meet all of your parking needs.</p>\n<p>Experience the convenience of&nbsp;pay as you go with a Wilson Parking card, or enjoy 24/7 unlimited access when you subscribe to Monthly Parking.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 41,
