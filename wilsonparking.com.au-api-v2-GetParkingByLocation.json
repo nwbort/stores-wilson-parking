@@ -63439,13 +63439,13 @@
         "Monthly Parking",
         "Night Parking",
         "Weekend Parking",
-        "Early Bird Parking",
         "Book a Bay",
         "Wilson One",
         "Flexi Parking",
         "Daily Pass Bundles",
         "Special Event Parking",
         "LPR",
+        "Spott Saver",
         "Spott"
       ],
       "services": [
@@ -63460,7 +63460,7 @@
       "costCenter": 1003222,
       "direction": null,
       "heightRestriction": 2.05,
-      "information": "<p>Wilson Parking offer affordable &amp; secure parking at 542 Little Bourke Street, located at 542 Little Bourke Street in the Melbourne CBD. Nearby to restaurants, shopping and hotels, and offering Monthly, Early Bird, Weekend and Night parking as well as online discounted parking, the 542 Little Bourke Street Car Park will meet all of your parking needs.&nbsp;</p>\n<p>This car park accepts Credit Card payments only. Pay as you go with a Wilson Parking card, or enjoy 24/7 unlimited access when you subscribe to Monthly Parking.&nbsp;</p>",
+      "information": "<p>Wilson Parking offer affordable &amp; secure parking at 542 Little Bourke Street, located at 542 Little Bourke Street in the Melbourne CBD. Nearby to restaurants, shopping and hotels, and offering Monthly, Flexi Saver, Night and Weekend parking as well as online discounted parking, the 542 Little Bourke Street Car Park will meet all of your parking needs.&nbsp;</p>\n<p>This car park accepts Credit Card payments only. Pay as you go with a Wilson Parking card, or enjoy 24/7 unlimited access when you subscribe to Monthly Parking.&nbsp;</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 32,
@@ -63475,14 +63475,14 @@
       "rates": [
         {
           "rateType": "Hourly",
-          "notes": "<p>Rates apply Monday - Friday.</p>",
+          "notes": "<p>Rates apply Monday - Friday</p>",
           "rates": [
             {
-              "timeSpan": "0.0 - 0.5 hrs",
+              "timeSpan": "0.0 - 0.5 hr",
               "price": 10.0
             },
             {
-              "timeSpan": "0.5 - 1.0 hrs",
+              "timeSpan": "0.5 - 1.0 hr",
               "price": 20.0
             },
             {
@@ -63490,18 +63490,8 @@
               "price": 40.0
             },
             {
-              "timeSpan": "2.0 hrs+",
+              "timeSpan": "2.0 + hrs",
               "price": 60.0
-            }
-          ]
-        },
-        {
-          "rateType": "Early Bird",
-          "notes": "Entry between 6am & 10am and exit between 2pm & 12am. Must park above Level 4.",
-          "rates": [
-            {
-              "timeSpan": "Rooftop Parking Mon - Fri",
-              "price": 24.0
             }
           ]
         },
@@ -74447,23 +74437,19 @@
           "rates": [
             {
               "timeSpan": "0.0 - 1.0 hr",
-              "price": 12.0
+              "price": 25.0
             },
             {
               "timeSpan": "1.0 - 2.0 hrs",
-              "price": 24.0
+              "price": 50.0
             },
             {
               "timeSpan": "2.0 - 3.0 hrs",
-              "price": 36.0
+              "price": 75.0
             },
             {
-              "timeSpan": "3.0 - 4.0 hrs",
-              "price": 48.0
-            },
-            {
-              "timeSpan": "4.0 + hrs (daily maximum)",
-              "price": 60.0
+              "timeSpan": "3.0 + hrs",
+              "price": 80.0
             }
           ]
         },
