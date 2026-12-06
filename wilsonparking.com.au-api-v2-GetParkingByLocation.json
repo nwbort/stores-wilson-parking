@@ -3473,24 +3473,16 @@
           "notes": "<p>Rate charged from 6am daily<br />Public Holdiays: Weekend Rates Apply</p>",
           "rates": [
             {
-              "timeSpan": "0.0 - 0.5 hr",
-              "price": 15.0
-            },
-            {
-              "timeSpan": "0.5 - 1.0 hr",
-              "price": 29.0
+              "timeSpan": "0.0 - 1.0 hr",
+              "price": 30.0
             },
             {
               "timeSpan": "1.0 - 2.0 hrs",
-              "price": 59.0
+              "price": 60.0
             },
             {
-              "timeSpan": "2.0 - 3.0 hrs",
-              "price": 79.0
-            },
-            {
-              "timeSpan": "3.0 + hrs",
-              "price": 89.0
+              "timeSpan": "2.0 + hrs",
+              "price": 90.0
             }
           ]
         },
@@ -3500,7 +3492,7 @@
           "rates": [
             {
               "timeSpan": "Mon - Fri",
-              "price": 18.0
+              "price": 22.0
             }
           ]
         },
@@ -3510,13 +3502,13 @@
           "rates": [
             {
               "timeSpan": "Weekend varies from $23.00 - $25.00, depending on demand",
-              "price": 29.0
+              "price": 32.0
             }
           ]
         }
       ],
       "fromText": "From",
-      "fromPrice": "12",
+      "fromPrice": "17",
       "location": {
         "longitude": 151.20440483093262,
         "latitude": -33.870112673156967,
@@ -5024,23 +5016,23 @@
           "rates": [
             {
               "timeSpan": "0.0 - 1.0 hr",
-              "price": 12.0
+              "price": 13.0
             },
             {
               "timeSpan": "1.0 - 2.0 hrs",
-              "price": 24.0
+              "price": 26.0
             },
             {
               "timeSpan": "2.0 - 3.0 hrs",
-              "price": 36.0
+              "price": 39.0
             },
             {
               "timeSpan": "3.0 - 4.0 hrs",
-              "price": 48.0
+              "price": 52.0
             },
             {
               "timeSpan": "4.0 + hrs",
-              "price": 60.0
+              "price": 65.0
             }
           ]
         },
@@ -5050,7 +5042,7 @@
           "rates": [
             {
               "timeSpan": "Mon - Fri",
-              "price": 19.0
+              "price": 22.0
             }
           ]
         },
@@ -5060,19 +5052,19 @@
           "rates": [
             {
               "timeSpan": "0.0 - 1.0 hrs",
-              "price": 8.0
+              "price": 10.0
             },
             {
               "timeSpan": "1.0 - 2.0 hrs",
-              "price": 16.0
+              "price": 20.0
             },
             {
               "timeSpan": "2.0 - 3.0 hrs",
-              "price": 24.0
+              "price": 30.0
             },
             {
               "timeSpan": "3 + hrs",
-              "price": 32.0
+              "price": 40.0
             },
             {
               "timeSpan": "Main Event - Saturday 19th December 2026",
@@ -5102,7 +5094,7 @@
         }
       ],
       "fromText": "From",
-      "fromPrice": "8",
+      "fromPrice": "10",
       "location": {
         "longitude": 151.213630939915,
         "latitude": -33.8720952621081,
@@ -56512,23 +56504,23 @@
           "rates": [
             {
               "timeSpan": "0.0 - 0.5 hr",
-              "price": 11.0
+              "price": 12.0
             },
             {
               "timeSpan": "0.5 - 1.0 hr",
-              "price": 22.0
+              "price": 24.0
             },
             {
               "timeSpan": "1.0 - 2.0 hrs",
-              "price": 44.0
+              "price": 48.0
             },
             {
               "timeSpan": "2.0 - 3.0 hrs",
-              "price": 66.0
+              "price": 72.0
             },
             {
               "timeSpan": "3.0 + hrs",
-              "price": 80.0
+              "price": 86.0
             }
           ]
         },
@@ -56538,11 +56530,11 @@
           "rates": [
             {
               "timeSpan": "Mon - Thurs",
-              "price": 15.0
+              "price": 16.0
             },
             {
               "timeSpan": "Fri",
-              "price": 20.0
+              "price": 21.0
             },
             {
               "timeSpan": "Event Rate",
@@ -56556,7 +56548,7 @@
           "rates": [
             {
               "timeSpan": "Sat, Sun & Public Holiday varies from $18.00 - $23.00, depending on demand",
-              "price": 25.0
+              "price": 26.0
             }
           ]
         }
@@ -59663,19 +59655,19 @@
           "rates": [
             {
               "timeSpan": "0.0 - 1.0 hr",
-              "price": 22.0
+              "price": 23.0
             },
             {
               "timeSpan": "1.0 - 2.0 hrs",
-              "price": 44.0
+              "price": 46.0
             },
             {
               "timeSpan": "2.0 - 3.0 hrs",
-              "price": 66.0
+              "price": 69.0
             },
             {
               "timeSpan": "3.0 + hrs",
-              "price": 78.0
+              "price": 82.0
             }
           ]
         },
@@ -59685,11 +59677,11 @@
           "rates": [
             {
               "timeSpan": "Mon - Thurs",
-              "price": 18.0
+              "price": 19.0
             },
             {
               "timeSpan": "Fri",
-              "price": 27.0
+              "price": 28.0
             },
             {
               "timeSpan": "Event Rate",
@@ -59703,7 +59695,7 @@
           "rates": [
             {
               "timeSpan": "Sat - Sun & Public Holiday varies from $21.00 - $24.00, depending on demand",
-              "price": 32.0
+              "price": 33.0
             }
           ]
         }
@@ -63497,15 +63489,15 @@
         },
         {
           "rateType": "Night",
-          "notes": "Entry after 4pm and exit before close.",
+          "notes": "<p>Entry after 4pm and exit before close.</p>",
           "rates": [
             {
-              "timeSpan": "Mon -Thurs",
-              "price": 16.0
+              "timeSpan": "Mon - Thurs",
+              "price": 14.0
             },
             {
-              "timeSpan": "Friday Night from",
-              "price": 16.0
+              "timeSpan": "Fri",
+              "price": 14.0
             }
           ]
         },
@@ -64842,26 +64834,22 @@
           "rates": [
             {
               "timeSpan": "0.0 - 0.5 hr",
-              "price": 8.0
+              "price": 10.0
             },
             {
               "timeSpan": "0.5 - 1.0 hr",
-              "price": 18.0
+              "price": 20.0
             },
             {
               "timeSpan": "1.0 - 2.0 hrs",
-              "price": 39.0
+              "price": 40.0
             },
             {
               "timeSpan": "2.0 - 3.0 hrs",
-              "price": 58.0
+              "price": 60.0
             },
             {
-              "timeSpan": "3.0 - 4.0 hrs",
-              "price": 63.0
-            },
-            {
-              "timeSpan": "4.0 + hrs",
+              "timeSpan": "3.0 + hrs",
               "price": 67.0
             }
           ]
@@ -64902,7 +64890,7 @@
         }
       ],
       "fromText": "From",
-      "fromPrice": "8",
+      "fromPrice": "10",
       "location": {
         "longitude": 144.97577100992203,
         "latitude": -37.837855366941483,
