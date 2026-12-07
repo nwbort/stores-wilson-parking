@@ -9224,9 +9224,9 @@
       "carParkPhoto": "/siteassets/parking-location-images/nsw/syd139-1.jpg",
       "category": "",
       "costCenter": 1002139,
-      "direction": null,
+      "direction": "On event days, traffic on Macquarie St may be impacted. Please allow additional time to exit",
       "heightRestriction": 2.2,
-      "information": "<p>Wilson Parking offer affordable &amp; secure parking at Sydney Opera House Car Park located at 2A Macquarie St in the heart of Sydney CBD. The car park is nearby to Circular Quay, Ferry terminals, close to the Botanical Gardens, International Cruise Ship Terminal, Restaurants and Bar Precincts, with 24 hour access, 7 days a week. Offering Hourly, Night and Weekend Parking, as well as excvlusive discounts when you prepay online, the Sydney Opera House Car Park will suit every parking need when visiting your favourite restaurant or tourist destination in addition to commuter parking needs.</p>\n<p><span style=\"color: #05bd83;\">Spott is now available at the Sydney Opera House Car Park. Download the Wilson Parking App to enjoy easy, stress free, automatic parking using advanced vehicle recognition (LPR) and QR code technology at this car park. </span></p>\n<p>Come here often? Enjoy unlimited 24/7 access when you subscribe to monthly parking, or download the Wilson Parking App to purchase a bundle of daily passes for a better daily parking rate&nbsp;</p>",
+      "information": "<p><em>On event days, traffic on Macquarie St may be impacted. Please allow additional time to exit.</em></p>\n<p>Wilson Parking offer affordable, reliable and convenient parking at Sydney Opera House Car Park located at 2A Macquarie St in the heart of Sydney CBD. The car park is nearby to Circular Quay, Ferry terminals, close to the Botanical Gardens, International Cruise Ship Terminal, Restaurants and Bar Precincts. With 24 hour access, 7 days a week and offering Hourly, Night and Weekend Parking, as well as excvlusive discounts when you prepay online, the Sydney Opera House Car Park will suit every parking need when travelling to Circular Quay and surroundng areas.&nbsp;</p>\n<p><span style=\"color: #05bd83;\">Spott is now available at the Sydney Opera House Car Park. Download the Wilson Parking App to enjoy easy, stress free, automatic parking using advanced vehicle recognition (LPR) and QR code technology at this car park. </span></p>\n<p>Enjoy unlimited 24/7 access when you subscribe to monthly parking, or download the Wilson Parking App to purchase a bundle of daily passes for a better daily parking rate&nbsp;</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 142,
@@ -57856,7 +57856,7 @@
       "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": false,
-      "phoneNumber": "1800 PARKING",
+      "phoneNumber": "1800 PARKING (1800 727 546)",
       "products": [],
       "staticMapPhoto": null,
       "streetViewHeading": "278.259059452779",
@@ -58996,7 +58996,7 @@
       "costCenter": 1003250,
       "direction": "Entry via Russell St (Extension) or off Batman Ave (at Tennis Centre)\nOn event dates and busy periods, please use the Batman Ave Exit from Level 1 and allow additional time to exit. ",
       "heightRestriction": 2.1,
-      "information": "<p><strong style=\"color: #ff1e25;\"><u>Event Dates December 2026<br /></u></strong><span style=\"color: #ff1e25;\">6th, 11th, 12th, 13th, 18th, 19th, 27th and 29th from 4pm</span><br /><span style=\"color: #ff1e25;\">25th, 26th, 28th Public Holidays</span><br /><span style=\"color: #ff1e25;\">Event rates will apply.<br /></span><em style=\"color: #ff1e25;\">On event dates, please allow additional time to exit.</em></p>\n<p>Wilson Parking offers affordable &amp; secure parking at Federation Square Car Park, located on Russell St (Extension) in the Melbourne CBD. This car park is nearby to many popular attractions, including Federation Square, Flinders St Station, Birrarung Marr, Rod Laver Arena and Melbourne Park. Offering Casual, Early Bird, Hourly, Night and Weekend parking, with exclusive discounts when you prepay online, the Federation Square Car Park will meet all of your parking needs.</p>\n<p><span style=\"color: #000000;\"><strong>On event dates and busy periods, please use the Batman Avenue Exit from Level 1 and allow additional time to exit.</strong></span></p>\n<p>Download the Wilson Parking App to plan your journey and access exclusive discounts when you prepay online; pay as you go with one convenient monthly invoice when you use your Wilson Parking Card; enjoy 24/7 unlimited access when you subscribe to Monthly Parking; or just drive up to pay with a credit card at the car park.</p>",
+      "information": "<p><strong style=\"color: #ff1e25;\"><u>Event Dates December 2026<br /></u></strong><span style=\"color: #ff1e25;\">11th, 12th, 13th, 18th, 19th, 27th and 29th from 4pm</span><br /><span style=\"color: #ff1e25;\">25th, 26th, 28th Public Holidays</span><br /><span style=\"color: #ff1e25;\">Event rates will apply.<br /></span><em style=\"color: #ff1e25;\">On event dates, please allow additional time to exit.</em></p>\n<p>Wilson Parking offers affordable &amp; secure parking at Federation Square Car Park, located on Russell St (Extension) in the Melbourne CBD. This car park is nearby to many popular attractions, including Federation Square, Flinders St Station, Birrarung Marr, Rod Laver Arena and Melbourne Park. Offering Casual, Early Bird, Hourly, Night and Weekend parking, with exclusive discounts when you prepay online, the Federation Square Car Park will meet all of your parking needs.</p>\n<p><span style=\"color: #000000;\"><strong>On event dates and busy periods, please use the Batman Avenue Exit from Level 1 and allow additional time to exit.</strong></span></p>\n<p>Download the Wilson Parking App to plan your journey and access exclusive discounts when you prepay online; pay as you go with one convenient monthly invoice when you use your Wilson Parking Card; enjoy 24/7 unlimited access when you subscribe to Monthly Parking; or just drive up to pay with a credit card at the car park.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 94,
@@ -62557,7 +62557,7 @@
       "monthlyParkingServiceIsAvailable": true,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": false,
-      "phoneNumber": "1800 PARKING (727 546)",
+      "phoneNumber": "1800 PARKING (1800 727 546)",
       "products": [],
       "staticMapPhoto": null,
       "streetViewHeading": null,
@@ -66835,7 +66835,7 @@
       "costCenter": 1003225,
       "direction": "Entry via Enterprize Way. Car park is on the right.",
       "heightRestriction": 2.0,
-      "information": "<p><u></u><strong style=\"color: #ff1e25;\"><u>Event Dates 2026</u></strong><span style=\"color: #ff1e25;\"><br /><strong>December:</strong> 2nd, 4th, 11th<br /></span><em style=\"color: #ff1e25;\">Event rates will apply. Drive up only.<br /></em><em style=\"color: #ff1e25;\">On event dates, please allow additional time to exit.<br /></em></p>\n<p><strong style=\"color: #ff1e25;\"><u>Event Dates 2027</u></strong><span style=\"color: #ff1e25;\"><br /></span><span style=\"color: #ff1e25;\"><strong>January: </strong>27th<br /><strong>February:</strong></span><span style=\"color: #ff1e25;\">&nbsp;10th, 12th, 13th, 19th, 20th, 23rd, 24th</span><em style=\"color: #ff1e25;\"><span style=\"color: #ff1e25;\"><br /></span>Event rates will apply. Drive up only.<br />On event dates, please allow additional time to exit.</em></p>\n<p>Wilson Parking offer affordable parking at 800 Bourke St Car Park, located at Enterprize Way, Docklands. This car park, located on the Yarra River,&nbsp; is nearby to Marvel Stadium, Docklands Park and other Docklands attractions. Offering Hourly, Weekend and night parking, as well as discount online parking options, the 800 Bourke St Car Park will meet all of your parking needs.</p>\n<p>Experience the convenience of&nbsp;pay as you go with a Wilson Parking card, or enjoy 24/7 unlimited access when you subscribe to Monthly Parking.</p>",
+      "information": "<p><u></u><strong style=\"color: #ff1e25;\"><u>Event Dates 2026</u></strong><span style=\"color: #ff1e25;\"><br /><strong>December:&nbsp;</strong>11th<br /><strong><u>Event Dates 2027<br /></u></strong></span><strong style=\"color: #ff1e25;\">January: </strong><span style=\"color: #ff1e25;\">27th <strong>/</strong>&nbsp;</span><span style=\"color: #ff1e25;\"><strong>February:</strong></span><span style=\"color: #ff1e25;\">&nbsp;10th, 12th, 13th, 19th, 20th, 23rd, 24th<br /></span><em style=\"color: #ff1e25;\">Event rates will apply. Drive up only.<br />On event dates, please allow additional time to exit.</em></p>\n<p>Wilson Parking offer affordable parking at 800 Bourke St Car Park, located at Enterprize Way, Docklands. This car park, located on the Yarra River,&nbsp; is nearby to Marvel Stadium, Docklands Park and other Docklands attractions. Offering Hourly, Weekend and night parking, as well as discount online parking options, the 800 Bourke St Car Park will meet all of your parking needs.</p>\n<p>Experience the convenience of&nbsp;pay as you go with a Wilson Parking card, or enjoy 24/7 unlimited access when you subscribe to Monthly Parking.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 41,
@@ -67061,14 +67061,14 @@
       "costCenter": 1003255,
       "direction": "Entry via Enterprize Way. Car Park is on the left.",
       "heightRestriction": 2.0,
-      "information": "<p>Wilson Parking offer affordable &amp; secure parking at 818 Bourke St Car Park, located at Enterprize Way, Docklands. This car park, located on the Yarra River,&nbsp; is nearby to Marvel Stadium, Docklands Park and other Docklands attractions. Offering Hourly, Weekend and night parking, as well as discount online parking options, the 818 Bourke St Car Park will meet all of your parking needs.</p>\n<p>Experience the convenience of&nbsp;pay as you go with a Wilson Parking card, or enjoy 24/7 unlimited access when you subscribe to Monthly Parking.&nbsp;</p>",
+      "information": "<p>Wilson Parking offer affordable &amp; secure parking at 818 Bourke St Car Park, located at Enterprize Way, Docklands. This car park, located on the Yarra River,&nbsp; is nearby to Marvel Stadium, Docklands Park and other Docklands attractions. Offering Hourly, Weekend and night parking, as well as discount online parking options, the 818 Bourke St Car Park will meet all of your parking needs.</p>\n<p>Experience the convenience of&nbsp;pay as you go with a Wilson Parking card, or enjoy 24/7 unlimited access when you subscribe to Monthly Parking.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 24,
       "monthlyParkingServiceIsAvailable": true,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": false,
-      "phoneNumber": "1800 PARKING",
+      "phoneNumber": "1800 PARKING (1800 727 546)",
       "products": [],
       "staticMapPhoto": null,
       "streetViewHeading": "268.47366199521224",
@@ -67079,11 +67079,11 @@
           "notes": "<p>Rates apply Monday - Friday</p>",
           "rates": [
             {
-              "timeSpan": "0.0 - 0.5 hrs",
+              "timeSpan": "0.0 - 0.5 hr",
               "price": 14.0
             },
             {
-              "timeSpan": "0.5 - 1.0 hrs",
+              "timeSpan": "0.5 - 1.0 hr",
               "price": 28.0
             },
             {
@@ -70699,7 +70699,7 @@
       "costCenter": 1004356,
       "direction": "Entry off Little Cribb Street",
       "heightRestriction": 2.2,
-      "information": "<p><span style=\"color: #ff1e25;\">Event Parking is available at this car park on the following dates: 5 December.<br /></span></p>\n<p>Wilson Parking offers affordable &amp; secure parking at Milton Green&nbsp;car park, located at 19 Little Cribb Street&nbsp;in the heart of Milton. Open 7 days, this undercover car park provides convenient access to nearby Suncorp Stadium and surrounding entertainment and retail precinct. Offering hourly, night and weekend parking options with discounts when you prepay online, permanent monthly parking for regular parkers and the convenience of payment from your phone with the Wilson Parking App, the Milton Green&nbsp;car park will meet all your business and leisure parking needs.</p>",
+      "information": "<p><span style=\"color: #ff1e25;\">Event Parking is available at this car park on the following dates: TBA<br /></span></p>\n<p>Wilson Parking offers affordable &amp; secure parking at Milton Green&nbsp;car park, located at 19 Little Cribb Street&nbsp;in the heart of Milton. Open 7 days, this undercover car park provides convenient access to nearby Suncorp Stadium and surrounding entertainment and retail precinct. Offering hourly, night and weekend parking options with discounts when you prepay online, permanent monthly parking for regular parkers and the convenience of payment from your phone with the Wilson Parking App, the Milton Green&nbsp;car park will meet all your business and leisure parking needs.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 1004356,
@@ -85483,15 +85483,19 @@
     {
       "name": "The Beach House Car Park",
       "bookText": null,
-      "canBookABay": false,
+      "canBookABay": true,
       "selectedFeatures": "",
       "carParkFeature": [
         "Monthly Parking",
         "Early Bird Parking",
-        "Epark",
-        "Entry height at least 2"
+        "Book a Bay",
+        "Entry height at least 2",
+        "LPR",
+        "Elevate Only",
+        "Spott"
       ],
       "services": [
+        "book a bay",
         "monthly"
       ],
       "carParkName": "The Beach House Car Park",
@@ -85501,9 +85505,9 @@
       "costCenter": 1005091,
       "direction": null,
       "heightRestriction": 2.0,
-      "information": "<p>Wilson Parking offer affordable &amp; secure parking at The Beach House Car Park, located at 4 Colley Terrace, Glenelg. Nearby to Glenelg Surf Life Saving Club, Bay Discover Centre and Glenelg Beach, and offering affordable hourly parking rates, The Beach House Car Park with meet all your Glenelg Beach Parking needs.&nbsp;</p>\n<p>Download the Wilson Parking app to easily pay for your parking from your phone, or subscribe to monthly parking for convenient unlimited 24/7 access.</p>",
+      "information": "<p>Wilson Parking offer affordable &amp; secure parking at The Beach House Car Park, located at 4 Colley Terrace, Glenelg. Nearby to Glenelg Surf Life Saving Club, Bay Discover Centre and Glenelg Beach, and offering affordable hourly parking rates, The Beach House Car Park with meet all your Glenelg Beach Parking needs.&nbsp;</p>\n<p><span style=\"color: #05bd83;\">Spott is now available at The Beach House Car Park. Download the Wilson Parking App to enjoy the easy way to access and pay for parking. No tap or ticket required, just easy vehicle recognition</span></p>\n<p>Prepay online with the Wilson Parking App to access the best rates and extra benefits, or subscribe to monthly parking for convenient unlimited 24/7 access.</p>",
       "isWilsonOne": false,
-      "spottIsAvailable": false,
+      "spottIsAvailable": true,
       "legacyID": 492,
       "monthlyParkingServiceIsAvailable": true,
       "evChargerIsAvailable": false,
@@ -85538,7 +85542,7 @@
         }
       ],
       "fromText": "From",
-      "fromPrice": "7",
+      "fromPrice": "8",
       "location": {
         "longitude": 138.51180016994476,
         "latitude": -34.979199222377559,
@@ -85627,7 +85631,7 @@
       ],
       "url": "/parking-locations/south-australia/glenelg/the-beach-house-car-park/",
       "serviceConfiguration": {
-        "canBookABay": false,
+        "canBookABay": true,
         "bookABayIconLabel": "Prepay Online",
         "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
         "monthlyParkingServiceIsAvailable": true,
@@ -85642,15 +85646,10 @@
         "evChargerIsAvailable": false,
         "evChargerIconLabel": "EV Charging",
         "evChargerIcon": "/siteassets/parking-stock-images/icons/web-elec_vehicle_charge2x.png",
-        "spottIsAvailable": false,
+        "spottIsAvailable": true,
         "spottIconLabel": "Spott",
         "spottIcon": "/siteassets/parking-stock-images/icons/spott_pin_drop_green_150px.png",
-        "additionalServices": [
-          {
-            "label": null,
-            "icon": null
-          }
-        ]
+        "additionalServices": []
       },
       "state": "SA",
       "imgUrl": "/siteassets/parking-stock-images/driving-couple-2000x1310px.jpg",
@@ -95471,14 +95470,14 @@
       "costCenter": 1006059,
       "direction": "Entry via Mounts Bay Road",
       "heightRestriction": 2.1,
-      "information": "<p>Wilson Parking offer affordable motorcycle parking at Westralia Square Car Park, located at 24 Mounts Bay Rd, Perth.</p>\n<p>Download the Wilson Parking App to pay for and manage your motorbike parking directly from your phone.</p>\n<p>Looking for car parking at Westralia Car Park - check out our other parking options <a href=\"/link/045e386cc0744d27ac4abb5a1b1df012.aspx\">here</a></p>\n<p>&nbsp;</p>",
+      "information": "<p>Wilson Parking offer affordable motorcycle parking at Westralia Square Car Park, located at 24 Mounts Bay Rd, Perth.</p>\n<p>Download the Wilson Parking App to pay for and manage your motorbike parking directly from your phone.</p>\n<p>Looking for car parking at Westralia Car Park - check out our other parking options <a href=\"/link/045e386cc0744d27ac4abb5a1b1df012.aspx\">here<span style=\"color: #000000;\">.</span></a></p>",
       "isWilsonOne": false,
       "spottIsAvailable": false,
       "legacyID": 6059,
       "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": false,
-      "phoneNumber": "1800 PARKING",
+      "phoneNumber": "1800 PARKING (1800 727 546)",
       "products": [],
       "staticMapPhoto": null,
       "streetViewHeading": null,
@@ -101439,7 +101438,7 @@
       "rates": [
         {
           "rateType": "Hourly",
-          "notes": "<p>Maximum stay 12 hrs. Entry after 6am and Exit before 6pm. Rates apply Monday - Friday.</p>\n<p>*Online rate only available when purchasing through the Wilson Parking App. Online rates includes platform fee.</p>\n<p><a href=\"/link/b11572aac6f5449bbe92ce0815b91273.aspx\">Click here</a> to download the Wilson Parking App.</p>",
+          "notes": "<p>Entry after 7am and Exit before 6pm. Rates apply Monday - Friday.</p>\n<p>*Online rate only available when purchasing through the Wilson Parking App. Online rates includes platform fee.</p>\n<p><a href=\"/link/b11572aac6f5449bbe92ce0815b91273.aspx\">Click here</a> to download the Wilson Parking App.</p>",
           "rates": [
             {
               "timeSpan": "Per hour or part thereof",
