@@ -6564,7 +6564,9 @@
         "Early Bird Parking",
         "Book a Bay",
         "Flexi Parking",
-        "Festive"
+        "Festive",
+        "LPR",
+        "Spott"
       ],
       "services": [
         "book a bay"
@@ -6578,7 +6580,7 @@
       "heightRestriction": 0.0,
       "information": "<p>Affordable &amp; secure parking is available at Sir John Young Crescent Car Park - Premium which is located at Sir John Young Crescent in the heart of Sydney<br />This car park ofters premium larger spaces suitable for larger or oversized vehicles.&nbsp;</p>\n<p>Sir John Young Crescent Car Park - Premium near The Domain which is home of Music Festivals, Carols in the Domain, Concerts &amp; Marathon events. <br />Offering Hourly, Night and Weekend parking as well as discount online parking options, Sir John Young Crescent Car Park - Premium Car Park suits all your parking needs.</p>\n<p>Save when you prepay for your parking online or with the Wilson Parking App.</p>",
       "isWilsonOne": false,
-      "spottIsAvailable": false,
+      "spottIsAvailable": true,
       "legacyID": 2432,
       "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
@@ -6737,7 +6739,7 @@
         "evChargerIsAvailable": false,
         "evChargerIconLabel": "EV Charging",
         "evChargerIcon": "/siteassets/parking-stock-images/icons/web-elec_vehicle_charge2x.png",
-        "spottIsAvailable": false,
+        "spottIsAvailable": true,
         "spottIconLabel": "Spott",
         "spottIcon": "/siteassets/parking-stock-images/icons/spott_pin_drop_green_150px.png",
         "additionalServices": []
@@ -17687,16 +17689,6 @@
       "streetViewHeading": null,
       "streetViewLocation": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Up2y-n25xo1S7YBnwfvhcQ&viewpoint=-33.82303419981609,151.20166433421034&heading=228.98989502856625&pitch=-10.785981157616988&zoom=1",
       "rates": [
-        {
-          "rateType": "Early Bird",
-          "notes": "<p>Entry before 10:00 am, exit between 3:00 pm to 7:00 pm</p>",
-          "rates": [
-            {
-              "timeSpan": "Mon - Sun",
-              "price": 17.0
-            }
-          ]
-        },
         {
           "rateType": "Hourly",
           "notes": "<p>Available Mon-Sun</p>",
@@ -43465,27 +43457,27 @@
           "rates": [
             {
               "timeSpan": "0.0 - 1.0 hrs",
-              "price": 3.0
+              "price": 4.0
             },
             {
               "timeSpan": "1.0 - 2.0 hrs",
-              "price": 6.0
+              "price": 7.0
             },
             {
               "timeSpan": "2.0 - 4.0 hrs",
-              "price": 9.0
+              "price": 10.0
             },
             {
               "timeSpan": "4.0 - 5.0 hrs",
-              "price": 14.0
+              "price": 15.0
             },
             {
               "timeSpan": "5.0 - 12.0 hrs",
-              "price": 25.0
+              "price": 26.0
             },
             {
               "timeSpan": "12.0 - 24.0 hrs",
-              "price": 35.0
+              "price": 36.0
             }
           ]
         },
@@ -43495,7 +43487,7 @@
           "rates": [
             {
               "timeSpan": "Mon - Fri",
-              "price": 20.0
+              "price": 21.0
             }
           ]
         },
@@ -43505,7 +43497,7 @@
           "rates": [
             {
               "timeSpan": "Enter after 5:30pm - Exit before 8am",
-              "price": 25.0
+              "price": 26.0
             }
           ]
         },
@@ -43514,8 +43506,12 @@
           "notes": "<p>Per Day Flat rate&nbsp;</p>\n<p>Midnight Friday - Midnight Sunday</p>",
           "rates": [
             {
-              "timeSpan": "Per Day Weekend",
+              "timeSpan": "W/End 0 - 3",
               "price": 4.0
+            },
+            {
+              "timeSpan": "W/End 3+",
+              "price": 10.0
             }
           ]
         },
@@ -43535,7 +43531,7 @@
         }
       ],
       "fromText": "From",
-      "fromPrice": "3",
+      "fromPrice": "4",
       "location": {
         "longitude": 149.132769205109,
         "latitude": -35.2826949056172,
@@ -81993,14 +81989,14 @@
       "costCenter": 1005095,
       "direction": "Entry via Angas Street",
       "heightRestriction": 2.0,
-      "information": "<p>Wilson Parking offer affordable &amp; secure parking at the 111 Angas Street Car Park, located at 111 Angas Street, Adelaide. Nearby to the Calvary Adelaide Hospital, the car park is open 24 hours a day. Offering Hourly, Night, and Weekend parking, as well as discount online parking options, the 111 Angas Street Car Park will meet all of your parking needs.</p>\n<p>Experience the convenience of&nbsp;pay as you go with a Wilson Parking card, or enjoy 24/7 unlimited access when you subscribe to Monthly Parking.</p>",
+      "information": "<p>Wilson Parking offer affordable &amp; secure parking at the 111 Angas Street Car Park, located at 111 Angas Street, Adelaide. Nearby to the Calvary Adelaide Hospital. Offering Hourly, Night, and Weekend parking, as well as discount online parking options, the 111 Angas Street Car Park will meet all of your parking needs.</p>\n<p>Experience the convenience of&nbsp;pay as you go with a Wilson Parking card, or enjoy 24/7 unlimited access when you subscribe to Monthly Parking.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": false,
       "legacyID": 550,
       "monthlyParkingServiceIsAvailable": true,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": true,
-      "phoneNumber": "1800 PARKING",
+      "phoneNumber": "1800 PARKING (1800 727 546)",
       "products": [],
       "staticMapPhoto": null,
       "streetViewHeading": "147.6248466000555",
@@ -82008,14 +82004,14 @@
       "rates": [
         {
           "rateType": "Hourly",
-          "notes": "<p>Mon - Fri.</p>\n<p>New charges start at 5:00am.</p>",
+          "notes": "<p>Mon - Fri</p>\n<p>New charges start at 5am</p>",
           "rates": [
             {
-              "timeSpan": "0.0 - 0.5 hrs",
+              "timeSpan": "0.0 - 0.5 hr",
               "price": 4.0
             },
             {
-              "timeSpan": "0.5 - 1.0 hrs",
+              "timeSpan": "0.5 - 1.0 hr",
               "price": 8.0
             },
             {
@@ -82042,20 +82038,20 @@
         },
         {
           "rateType": "Night",
-          "notes": "<p>Enter after 4pm exit by 5am next day.</p>\n<p>&nbsp;</p>",
+          "notes": "<p>Enter after 4pm, exit before car park close</p>",
           "rates": [
             {
-              "timeSpan": "Flat Rate",
+              "timeSpan": "Mon - Fri",
               "price": 6.0
             }
           ]
         },
         {
           "rateType": "Weekend",
-          "notes": "<div class=\"\" data-block=\"true\" data-editor=\"2ql24\" data-offset-key=\"1akcde78-0-0\">\n<div class=\"public-DraftStyleDefault-block public-DraftStyleDefault-ltr\" data-offset-key=\"1akcde78-0-0\"><span data-offset-key=\"1akcde78-0-0\">Online rate shown includes platform fee.</span></div>\n</div>\n<div class=\"\" data-block=\"true\" data-editor=\"2ql24\" data-offset-key=\"8pskg444-0-0\">\n<div class=\"public-DraftStyleDefault-block public-DraftStyleDefault-ltr\" data-offset-key=\"8pskg444-0-0\"><span data-offset-key=\"8pskg444-0-0\">Click the <strong>Pre</strong></span><strong>pay now</strong> link below to get started.</div>\n</div>",
+          "notes": "<div class=\"\" data-block=\"true\" data-editor=\"2ql24\" data-offset-key=\"1akcde78-0-0\">\n<div class=\"public-DraftStyleDefault-block public-DraftStyleDefault-ltr\" data-offset-key=\"1akcde78-0-0\"><span data-offset-key=\"1akcde78-0-0\">Online rate shown includes platform fee.&nbsp;</span><span data-offset-key=\"8pskg444-0-0\">Click the <strong>Pre</strong></span><strong>pay Now</strong> link below to get started.</div>\n</div>",
           "rates": [
             {
-              "timeSpan": "Flat Rate",
+              "timeSpan": "Sat - Sun",
               "price": 6.0
             }
           ]
@@ -82088,72 +82084,72 @@
           "day_TimePeriod": "Monthly",
           "is24_7": true,
           "closed": false,
-          "opening": "",
-          "closing": "",
+          "opening": "5:00",
+          "closing": "20:00",
           "note": null
         },
         {
           "day_TimePeriod": "Monday",
-          "is24_7": true,
+          "is24_7": false,
           "closed": false,
-          "opening": "",
-          "closing": "",
+          "opening": "5:00",
+          "closing": "20:00",
           "note": null
         },
         {
           "day_TimePeriod": "Tuesday",
-          "is24_7": true,
+          "is24_7": false,
           "closed": false,
-          "opening": "",
-          "closing": "",
+          "opening": "5:00",
+          "closing": "20:00",
           "note": null
         },
         {
           "day_TimePeriod": "Wednesday",
-          "is24_7": true,
+          "is24_7": false,
           "closed": false,
-          "opening": "",
-          "closing": "",
+          "opening": "5:00",
+          "closing": "20:00",
           "note": null
         },
         {
           "day_TimePeriod": "Thursday",
-          "is24_7": true,
+          "is24_7": false,
           "closed": false,
-          "opening": "",
-          "closing": "",
+          "opening": "5:00",
+          "closing": "20:00",
           "note": null
         },
         {
           "day_TimePeriod": "Friday",
-          "is24_7": true,
+          "is24_7": false,
           "closed": false,
-          "opening": "",
-          "closing": "",
+          "opening": "5:00",
+          "closing": "20:00",
           "note": null
         },
         {
           "day_TimePeriod": "Saturday",
-          "is24_7": true,
+          "is24_7": false,
           "closed": false,
-          "opening": "",
-          "closing": "",
+          "opening": "5:00",
+          "closing": "20:00",
           "note": null
         },
         {
           "day_TimePeriod": "Sunday",
-          "is24_7": true,
+          "is24_7": false,
           "closed": false,
-          "opening": "",
-          "closing": "",
+          "opening": "5:00",
+          "closing": "20:00",
           "note": null
         },
         {
           "day_TimePeriod": "Public Holiday",
-          "is24_7": true,
+          "is24_7": false,
           "closed": false,
-          "opening": "",
-          "closing": "",
+          "opening": "5:00",
+          "closing": "20:00",
           "note": null
         }
       ],
@@ -92717,7 +92713,7 @@
       "costCenter": 1006215,
       "direction": "Entry is via the east-bound lanes of The Esplanade only. \n\n</br></br>If travelling from the east, please proceed onto St Georges Terrace west-bound, and then turn left down Howard St to reach The Esplanade.</br>",
       "heightRestriction": 2.0,
-      "information": "<p><em><span style=\"color: #ff1e25;\"><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>7pm on the 31st December 2026</strong> until&nbsp;</span><strong><span style=\"color: #ff1e25;\">1am on 1st January 2027.</span><br /><br /></strong></em>Wilson Parking offer affordable parking at The Quay Car Park, located at 18 The Esplanade, in the middle of the Perth CBD. Open 24/7, this undercover car park provides convenient parking access for Elizabeth Quay, Barrack Square &amp; the Bell Tower, with direct access to Allendale Square and St Georges Terrace from level 4 of the car park.&nbsp;Entry to the car park is via the east-bound lanes of The Esplanade only. If travelling from the east, please proceed onto St Georges Terrace west-bound, and then turn left down Howard St to reach The Esplanade.</p>\n<p>Offering casual Hourly, Night and Weekend Parking, as well as permanent monthly parking options, the Quay Car Park will meet all your Perth CBD Parking needs.&nbsp;</p>\n<p>Subscribe to monthly parking and enjoy the convenience of unlimited 24/7 car park access, or pay as you go with the Wilson Parking Card.</p>",
+      "information": "<p><em><span style=\"color: #ff1e25;\"><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>3pm on the 31st December 2026</strong> until <strong>2</strong></span><strong><span style=\"color: #ff1e25;\">am on 1st January 2027.</span><br /><br /></strong></em>Wilson Parking offer affordable parking at The Quay Car Park, located at 18 The Esplanade, in the middle of the Perth CBD. Open 24/7, this undercover car park provides convenient parking access for Elizabeth Quay, Barrack Square &amp; the Bell Tower, with direct access to Allendale Square and St Georges Terrace from level 4 of the car park.&nbsp;Entry to the car park is via the east-bound lanes of The Esplanade only. If travelling from the east, please proceed onto St Georges Terrace west-bound, and then turn left down Howard St to reach The Esplanade.</p>\n<p>Offering casual Hourly, Night and Weekend Parking, as well as permanent monthly parking options, the Quay Car Park will meet all your Perth CBD Parking needs.&nbsp;</p>\n<p>Subscribe to monthly parking and enjoy the convenience of unlimited 24/7 car park access, or pay as you go with the Wilson Parking Card.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 503,
@@ -93133,7 +93129,7 @@
       "costCenter": 1006226,
       "direction": "Entry off The Esplanade",
       "heightRestriction": 1.95,
-      "information": "<p><span style=\"color: #ff1e25;\"><em><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>7pm on the 31st December 2026</strong> until&nbsp;<strong>1am on 1st January 2027.<br /><br /></strong></em></span>Wilson Parking offer affordable parking at 40 The Esplanade Car Park, located at 40 The Esplanade Perth. Open Monday - Friday, this undercover car park provides convenient parking for Elizabeth Quay, Barrack Square &amp; The Bell Tower. Offering casual Hourly Parking options, and the convenience of pay as you go when you use the Wilson Parking card to access the car park, the 40 The Esplanade Car Park will meet all your parking needs.</p>\n<p>&nbsp;</p>",
+      "information": "<p><span style=\"color: #ff1e25;\"><em><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>3pm on the 31st December 2026</strong> until <strong>2am on 1st January 2027.<br /><br /></strong></em></span>Wilson Parking offer affordable parking at 40 The Esplanade Car Park, located at 40 The Esplanade Perth. Open Monday - Friday, this undercover car park provides convenient parking for Elizabeth Quay, Barrack Square &amp; The Bell Tower. Offering casual Hourly Parking options, and the convenience of pay as you go when you use the Wilson Parking card to access the car park, the 40 The Esplanade Car Park will meet all your parking needs.</p>\n<p>&nbsp;</p>",
       "isWilsonOne": true,
       "spottIsAvailable": false,
       "legacyID": 519,
@@ -94190,7 +94186,7 @@
       "costCenter": 1006082,
       "direction": "Entry via Mounts Bay Rd.\n\n",
       "heightRestriction": 2.1,
-      "information": "<p><span style=\"color: #ff1e25;\"><em><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>7pm on the 31st December 2026</strong> until&nbsp;<strong>1am on 1st January 2027.<br /><br /></strong></em></span>Wilson Parking offer affordable parking at The Quadrant Car Park, located at 1 William Street, Perth, with entry from Mounts Bay Rd. Open Monday - Friday, this undercover car park provides all day or hourly parking options for visitors to The Quadrant, Perth and is ideally located for those visiting the nearby Elizabeth Quay. Offering casual Hourly and Early Bird parking, with the added convenience of payment through the Wilson Parking App, The Quadrant Car Park will meet all of your Perth parking needs.</p>\n<p>Download the Wilson Parking App to easily pay for your parking from your phone.</p>",
+      "information": "<p><span style=\"color: #ff1e25;\"><em><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>3pm on the 31st December 2026</strong> until <strong>2am on 1st January 2027.<br /><br /></strong></em></span>Wilson Parking offer affordable parking at The Quadrant Car Park, located at 1 William Street, Perth, with entry from Mounts Bay Rd. Open Monday - Friday, this undercover car park provides all day or hourly parking options for visitors to The Quadrant, Perth and is ideally located for those visiting the nearby Elizabeth Quay. Offering casual Hourly and Early Bird parking, with the added convenience of payment through the Wilson Parking App, The Quadrant Car Park will meet all of your Perth parking needs.</p>\n<p>Download the Wilson Parking App to easily pay for your parking from your phone.</p>",
       "isWilsonOne": false,
       "spottIsAvailable": false,
       "legacyID": 146,
@@ -95016,7 +95012,7 @@
       "costCenter": 1006059,
       "direction": "Entry via Mounts Bay Road\n\n",
       "heightRestriction": 2.1,
-      "information": "<p><em><span style=\"color: #ff1e25;\"><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>7pm on the 31st December 2026</strong> until&nbsp;</span><strong><span style=\"color: #ff1e25;\">1am on 1st January 2027.</span><br /><br /></strong></em>Wilson Parking offer affordable and convenient parking at Westralia Square, located at 24 Mounts Bay Rd, Perth. Open 7 days, and late on Friday and Saturday, this car park is ideal for visitors to Elizabeth Quay and other surrounding Perth businesses. Offering casual Hourly, Early Bird, Night and Weekend, as well as exclusive savings when you prepay online or with the Wilson Parking App,&nbsp;the Westralia Square Car Park will meet all of your parking needs.</p>\n<p>Download the Wilson Parking App to plan your journey, prepay ahead and access exclusive savings, or just drive up, pay with your credit card, pay as you go with the Wilson Parking Card.</p>",
+      "information": "<p><em><span style=\"color: #ff1e25;\"><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>3pm on the 31st December 2026</strong> until <strong>2</strong></span><strong><span style=\"color: #ff1e25;\">am on 1st January 2027.</span><br /><br /></strong></em>Wilson Parking offer affordable and convenient parking at Westralia Square, located at 24 Mounts Bay Rd, Perth. Open 7 days, and late on Friday and Saturday, this car park is ideal for visitors to Elizabeth Quay and other surrounding Perth businesses. Offering casual Hourly, Early Bird, Night and Weekend, as well as exclusive savings when you prepay online or with the Wilson Parking App,&nbsp;the Westralia Square Car Park will meet all of your parking needs.</p>\n<p>Download the Wilson Parking App to plan your journey, prepay ahead and access exclusive savings, or just drive up, pay with your credit card, pay as you go with the Wilson Parking Card.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 155,
@@ -95469,7 +95465,7 @@
       "costCenter": 1006059,
       "direction": "Entry via Mounts Bay Road",
       "heightRestriction": 2.1,
-      "information": "<p><span style=\"color: #ff1e25;\"><em><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>7pm on the 31st December 2026</strong> until&nbsp;<strong>1am on 1st January 2027.<br /><br /></strong></em></span>Wilson Parking offer affordable motorcycle parking at Westralia Square Car Park, located at 24 Mounts Bay Rd, Perth.</p>\n<p>Download the Wilson Parking App to pay for and manage your motorbike parking directly from your phone.</p>\n<p>Looking for car parking at Westralia Car Park - check out our other parking options <a href=\"/link/045e386cc0744d27ac4abb5a1b1df012.aspx\">here<span style=\"color: #000000;\">.</span></a></p>",
+      "information": "<p><span style=\"color: #ff1e25;\"><em><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>3pm on the 31st December 2026</strong> until&nbsp;<strong>2am on 1st January 2027.<br /><br /></strong></em></span>Wilson Parking offer affordable motorcycle parking at Westralia Square Car Park, located at 24 Mounts Bay Rd, Perth.</p>\n<p>Download the Wilson Parking App to pay for and manage your motorbike parking directly from your phone.</p>\n<p>Looking for car parking at Westralia Car Park - check out our other parking options <a href=\"/link/045e386cc0744d27ac4abb5a1b1df012.aspx\">here<span style=\"color: #000000;\">.</span></a></p>",
       "isWilsonOne": false,
       "spottIsAvailable": false,
       "legacyID": 6059,
@@ -97495,7 +97491,7 @@
       "costCenter": 1006400,
       "direction": "Entry off Mounts Bay Rd Eastbound and Spring St\n",
       "heightRestriction": 2.1,
-      "information": "<p><span style=\"color: #ff1e25;\"><em><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>7pm on the 31st December 2026</strong> until&nbsp;<strong>1am on 1st January 2027.<br /><br /></strong></em></span>Wilson Parking offer affordable parking at Capital Square&nbsp;Car Park, providing parking for visitors to the Capital Square Towers and nearby businesses in the Perth CBD. Offering Hourly, <span>Weekend and Night</span> Parking options, and exclusive discounts when you prepay online or through the Wilson Parking App, the Capital Square&nbsp;Car Park will meet all your business parking needs.&nbsp;</p>\n<p>The car park offers two convenient entries. Enter via Mounts Bay Road heading Eastbound or Spring Street.</p>\n<p>Download the Wilson Parking App to prepay ahead and access exclusive savings, or simply drive up and pay with your Credit Card, pay as you go with a Wilson Parking card.</p>",
+      "information": "<p><span style=\"color: #ff1e25;\"><em><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>3pm on the 31st December 2026</strong> until <strong>2am on 1st January 2027.<br /><br /></strong></em></span>Wilson Parking offer affordable parking at Capital Square&nbsp;Car Park, providing parking for visitors to the Capital Square Towers and nearby businesses in the Perth CBD. Offering Hourly, Weekend and Night Parking options, and exclusive discounts when you prepay online or through the Wilson Parking App, the Capital Square&nbsp;Car Park will meet all your business parking needs.&nbsp;</p>\n<p>The car park offers two convenient entries. Enter via Mounts Bay Road heading Eastbound or Spring Street.</p>\n<p>Download the Wilson Parking App to prepay ahead and access exclusive savings, or simply drive up and pay with your Credit Card, pay as you go with a Wilson Parking card.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 6400,
@@ -98368,7 +98364,6 @@
         "Book a Bay",
         "Wilson One",
         "Flexi Parking",
-        "Epark",
         "Entry height at least 2",
         "Disabled Parking",
         "Daily Pass Bundles"
@@ -98586,7 +98581,90 @@
           {
             "label": null,
             "icon": null
-          },
+          }
+        ]
+      },
+      "state": "WA",
+      "imgUrl": "/siteassets/parking-location-images/wa/per058_sml.jpg",
+      "price": "",
+      "status": "",
+      "cpmsCarparkCode": null,
+      "externalCarParkInfo": null,
+      "featuredIndex": 0
+    },
+    {
+      "name": "Westcentre (Motorbikes Only)",
+      "bookText": null,
+      "canBookABay": false,
+      "selectedFeatures": "",
+      "carParkFeature": [
+        "Epark"
+      ],
+      "services": [],
+      "carParkName": "Westcentre (Motorbikes Only)",
+      "carParkNumber": 6068,
+      "carParkPhoto": "/globalassets/parking-location-images/westcentre-car-park-1260-hay-street-entry-via-mayfair-street/per058-westcentre.jpg",
+      "category": "",
+      "costCenter": 1006058,
+      "direction": "Entry via Mayfair Street (rear of Westcentre)",
+      "heightRestriction": 2.2,
+      "information": "<p>Wilson Parking offer affordable motorcycle parking at Westcentre Square Car Park, located at 1260 Hay Street, West Perth.</p>\n<p>Download the Wilson Parking App to pay for and manage your motorbike parking directly from your phone.</p>\n<p>Looking for car parking at Westralia Car Park - check out our other parking options <a href=\"/link/f412bb9aa6aa41b8acc9421079751bbe.aspx\" target=\"_top\">here<span style=\"color: #000000;\">.</span></a></p>",
+      "isWilsonOne": false,
+      "spottIsAvailable": false,
+      "legacyID": 6058,
+      "monthlyParkingServiceIsAvailable": false,
+      "evChargerIsAvailable": false,
+      "disabledParkingIsAvailable": false,
+      "phoneNumber": "1800 PARKING (1800 727 546)",
+      "products": [],
+      "staticMapPhoto": null,
+      "streetViewHeading": null,
+      "streetViewLocation": null,
+      "rates": [],
+      "fromText": "From",
+      "fromPrice": "5",
+      "location": {
+        "longitude": 115.840644463757,
+        "latitude": -31.9472453512063,
+        "zoom": 13,
+        "address": "WEst Centre 1260 Hay St, West Perth\n",
+        "region": {
+          "name": "West Perth CBD",
+          "longitude": 115.84498822689056,
+          "latitude": -31.948029241079507,
+          "status": "",
+          "state": {
+            "name": "Western Australia",
+            "abbreviation": "WA",
+            "country": "Australia",
+            "longitude": 123.41536223888397,
+            "latitude": -25.833723163507287,
+            "status": ""
+          }
+        }
+      },
+      "openingTimes": [],
+      "url": "/parking-locations/western-australia/perth-cbd/westcentre-motorbikes-only/",
+      "serviceConfiguration": {
+        "canBookABay": false,
+        "bookABayIconLabel": "Prepay Online",
+        "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
+        "monthlyParkingServiceIsAvailable": false,
+        "monthlyParkingIconLabel": "Monthly Subscription",
+        "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
+        "isWilsonOne": false,
+        "wilsonOneIconLabel": "Parking Card",
+        "wilsonOneIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_wilson_card.svg",
+        "disabledParkingIsAvailable": false,
+        "disabledParkingIconLabel": "Disabled Parking",
+        "disabledParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_disabled_parking.svg",
+        "evChargerIsAvailable": false,
+        "evChargerIconLabel": "EV Charging",
+        "evChargerIcon": "/siteassets/parking-stock-images/icons/web-elec_vehicle_charge2x.png",
+        "spottIsAvailable": false,
+        "spottIconLabel": "Spott",
+        "spottIcon": "/siteassets/parking-stock-images/icons/spott_pin_drop_green_150px.png",
+        "additionalServices": [
           {
             "label": null,
             "icon": null
@@ -98594,7 +98672,7 @@
         ]
       },
       "state": "WA",
-      "imgUrl": "/siteassets/parking-location-images/wa/per058_sml.jpg",
+      "imgUrl": "/globalassets/parking-location-images/westcentre-car-park-1260-hay-street-entry-via-mayfair-street/per058-westcentre.jpg",
       "price": "",
       "status": "",
       "cpmsCarparkCode": null,
