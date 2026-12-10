@@ -61888,7 +61888,7 @@
       "costCenter": 1003394,
       "direction": "Entry via 370 Little Lonsdale St, Melbourne",
       "heightRestriction": 2.1,
-      "information": "<p>Wilson Parking offers affordable &amp; secure parking at the Victoria University Car Park in the heart of Melbourne CBD.</p>\n<p>Car park entry is<strong>&nbsp;via 370 Little Lonsdale St, Melbourne.</strong></p>\n<p>Offering Hourly, Night, Weekend &amp; permanent monthly parking for regular parkers, with exclusive discounts when you prepay online, Victoria University Car Park will meet all your business and leisure parking needs.</p>\n<p>Pay as you go with a Wilson Parking card, or enjoy 24/7 unlimited access when you subscribe to Monthly Parking.</p>",
+      "information": "<h5><span style=\"color: #ff1e25;\"><strong><u>Car Park Closure Due to Power Shutdown</u></strong></span></h5>\n<p><span style=\"color: #ff1e25;\">Due to a planned power shutdown, the car park will be CLOSED from <strong>Saturday 12th November 2026, 7am</strong> until <strong>1pm</strong>. During this time there will be NO ACCESS into or out of the car park.<br /><br /></span>Wilson Parking offers affordable &amp; secure parking at the Victoria University Car Park in the heart of Melbourne CBD.</p>\n<p>Car park entry is<strong>&nbsp;via 370 Little Lonsdale St, Melbourne.</strong></p>\n<p>Offering Hourly, Night, Weekend &amp; permanent monthly parking for regular parkers, with exclusive discounts when you prepay online, Victoria University Car Park will meet all your business and leisure parking needs.</p>\n<p>Pay as you go with a Wilson Parking card, or enjoy 24/7 unlimited access when you subscribe to Monthly Parking.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 3394,
@@ -88107,22 +88107,18 @@
           "rates": [
             {
               "timeSpan": "0.0 - 1.0 hr",
-              "price": 3.0
+              "price": 4.0
             },
             {
               "timeSpan": "1.0 - 2.0 hrs",
-              "price": 5.0
+              "price": 8.0
             },
             {
               "timeSpan": "2.0 - 3.0 hrs",
-              "price": 7.0
+              "price": 12.0
             },
             {
-              "timeSpan": "3.0 - 4.0 hrs",
-              "price": 9.0
-            },
-            {
-              "timeSpan": "4.0 - 5.0 hrs",
+              "timeSpan": "3.0 - 5.0 hrs",
               "price": 13.0
             },
             {
@@ -88135,18 +88131,14 @@
             },
             {
               "timeSpan": "1.0 - 2.0 hrs",
-              "price": 9.0
+              "price": 10.0
             },
             {
               "timeSpan": "2.0 - 3.0 hrs",
-              "price": 13.0
+              "price": 15.0
             },
             {
-              "timeSpan": "3.0 - 4.0 hrs",
-              "price": 17.0
-            },
-            {
-              "timeSpan": "4.0 - 5.0 hrs",
+              "timeSpan": "3.0 - 5.0 hrs",
               "price": 21.0
             },
             {
@@ -93768,7 +93760,7 @@
       "streetViewLocation": "https://www.google.com/maps/@?api=1&map_action=pano&pano=11nI-kPXK3wcg1pnOUVSlA&viewpoint=-31.95102649994832,115.85736359550499&heading=248.57965153457866&pitch=4.635369561782454&zoom=0.9999999999999997",
       "rates": [],
       "fromText": "From",
-      "fromPrice": "5",
+      "fromPrice": "7",
       "location": {
         "longitude": 115.857120859394,
         "latitude": -31.9510353741591,
@@ -104307,25 +104299,21 @@
           "rates": [
             {
               "timeSpan": "0.0 - 1.0 hr",
-              "price": 4.0
+              "price": 5.0
             },
             {
               "timeSpan": "1.0 - 2.0 hrs",
-              "price": 6.0
+              "price": 7.0
             },
             {
-              "timeSpan": "2.0 - 3.0 hrs",
-              "price": 8.0
-            },
-            {
-              "timeSpan": "3.0 - 12.0 hrs",
-              "price": 9.0
+              "timeSpan": "2.0 - 12.0 hrs",
+              "price": 10.0
             }
           ]
         }
       ],
       "fromText": "From",
-      "fromPrice": "4",
+      "fromPrice": "5",
       "location": {
         "longitude": 115.75711905956268,
         "latitude": -31.892206480959402,
