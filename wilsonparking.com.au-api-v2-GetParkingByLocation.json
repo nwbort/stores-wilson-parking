@@ -7829,14 +7829,14 @@
           "notes": "<p>Pay in advance to access the best possible rates.&nbsp;</p>\n<p><strong>Weekend rates&nbsp;vary based on the demand for the times and dates you have selected.</strong>&nbsp;The weekend price quoted to you will reflect the price applicable to the dates and times you have selected at the time of your request.</p>\n<p>Discount parking available online<br />Select the&nbsp;<strong>Prepay Now</strong>&nbsp;link below to get started.<br />Rates shown include platform fee.</p>\n<p><em>Please note that prepaying online does not provide a reserved or guaranteed space at the car park. In the unlikely event a space is not available at the car park, use the intercom to notify our team and we will make every endeavour to find a suitable alternative location and refund your online parking transaction.</em></p>",
           "rates": [
             {
-              "timeSpan": "Weekend varies from $32.00 - $34.00, depending on demand",
+              "timeSpan": "Weekend varies from $32.00 - $35.00, depending on demand",
               "price": 39.0
             }
           ]
         }
       ],
       "fromText": "From",
-      "fromPrice": "24",
+      "fromPrice": "25",
       "location": {
         "longitude": 151.20835840702057,
         "latitude": -33.8609857487971,
@@ -8235,7 +8235,7 @@
       "costCenter": 1002186,
       "direction": "Entry via 55 Harrington Street\n\nExit via Argyle Street\n",
       "heightRestriction": 2.0,
-      "information": "<p><span style=\"color: #ff1e25;\"><em><strong>Notice : New Years Eve 2026</strong> &ndash; Road Closures will be in affect from <strong>12pm Midday on the 31st December 2026 until 4am on 1st January 2027</strong></em></span><br /><br />Wilson Parking offer affordable &amp; secure parking at Clocktower Car Park which is located at 55 Harrigton St, Sydney in the heart of The Rocks in Circular Quay. Near the International Cruise Ship Terminal, Shopping, Restaurant &amp; Bar precints.</p>\n<p>The car park exits on to Arglye St.&nbsp;</p>\n<p>Offering casual Hourly, Night and Weekend Parking, with exclusive discounts when you prepay online and permanent Monthly Parking for regular parkers, the Clocktower Car Park will suit all The Rocks Parking needs.&nbsp;</p>\n<p>Download the Wilson Parking App to plan your journey and access exclusive discounts when you prepay online; enjoy unlimited 24/7 access when you subscribe to monthly parking; or pay as you go with a monthly invoice when you use your Wilson Parking Card to access the car park.</p>\n<p>&nbsp;</p>",
+      "information": "<p><span style=\"color: #ff1e25;\"><em><strong>Notice : New Years Eve 2026</strong> &ndash; Road Closures will be in affect from <strong>12pm Midday on the 31st December 2026 until 4am on 1st January 2027</strong></em></span><br /><br />Wilson Parking offer affordable &amp; secure parking at Clocktower Car Park which is located at 55 Harrigton St, Sydney in the heart of The Rocks in Circular Quay. Near the International Cruise Ship Terminal, Shopping, Restaurant &amp; Bar precints.</p>\n<p>The car park exits on to Arglye St.&nbsp;</p>\n<p>Offering casual Hourly, Night and Weekend Parking, with exclusive discounts when you prepay online and permanent Monthly Parking for regular parkers, the Clocktower Car Park will suit all The Rocks Parking needs.&nbsp;</p>\n<p>Download the Wilson Parking App to plan your journey and access exclusive discounts when you prepay online; enjoy unlimited 24/7 access when you subscribe to monthly parking; or pay as you go with a monthly invoice when you use your Wilson Parking Card to access the car park.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 14,
@@ -8250,7 +8250,7 @@
       "rates": [
         {
           "rateType": "Hourly",
-          "notes": "<p>Rates apply Monday to Friday<br />Motorbike Rate $10.00<br />Public Holidays: Weekend Rates Apply</p>\n<p>&nbsp;</p>",
+          "notes": "<p>Rates apply Monday to Friday<br />Motorbike Rate $10.00<br />Public Holidays: Weekend Rates Apply</p>",
           "rates": [
             {
               "timeSpan": "0.0 - 1.0 hr",
@@ -8275,14 +8275,14 @@
           "notes": "<p>Flat Rate: per exit, per day</p>\n<p>Pay in advance to access the best possible rates.&nbsp;</p>\n<p><strong>Prepay Weekend rates&nbsp;vary based on the demand for the times and dates you have selected.</strong>&nbsp;The weekend price quoted to you will reflect the price applicable to the dates and times you have selected at the time of your request.</p>\n<p>Discount parking available online<br />Select the <strong>Prepay Now</strong> link below to get started.<br />Rates shown include platform fee.</p>\n<p><em>Please note that prepaying online does not provide a reserved or guaranteed space at the car park. In the unlikely event a space is not available at the car park, use the intercom to notify our team and we will make every endeavour to find a suitable alternative location and refund your online parking transaction.</em></p>",
           "rates": [
             {
-              "timeSpan": "Sat - Sun & Public Holiday varies from $39.00 - $43.00, depending on demand",
-              "price": 47.0
+              "timeSpan": "Sat - Sun & Public Holiday varies from $40.00 - $45.00, depending on demand",
+              "price": 50.0
             }
           ]
         },
         {
           "rateType": "Night",
-          "notes": "<p>Entry after 5pm, exit before car park closes</p>\n<p>Online rate shown includes platform fee. Click the <strong>Prepay Now</strong> link below to get started.</p>",
+          "notes": "<p>Entry after 5pm, Exit before car park closes</p>\n<p>Online rate shown includes platform fee. Click the <strong>Prepay Now</strong> link below to get started.</p>",
           "rates": [
             {
               "timeSpan": "Mon - Fri",
@@ -16881,7 +16881,6 @@
         "Wilson One",
         "Disabled Parking",
         "Daily Pass Bundles",
-        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
