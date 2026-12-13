@@ -66656,25 +66656,37 @@
       "monthlyParkingServiceIsAvailable": true,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": false,
-      "phoneNumber": "1800 PARKING",
+      "phoneNumber": "1800 PARKING (1800 727 546)",
       "products": [],
       "staticMapPhoto": null,
       "streetViewHeading": "128.36086568838678",
       "streetViewLocation": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ieGVq_ltDiEBDhtgUQiAgg&viewpoint=-37.81959988563909,144.94894422114544&heading=128.36086568838678&pitch=-6.748476310600367",
       "rates": [
         {
-          "rateType": "Daily",
+          "rateType": "Hourly",
           "notes": "<p>Monday to Friday 7am to 7pm</p>",
           "rates": [
             {
-              "timeSpan": "All Day Flat Rate",
-              "price": 37.0
+              "timeSpan": "0.0 - 1.0 hr",
+              "price": 15.0
+            },
+            {
+              "timeSpan": "1.0 - 2.0 hrs",
+              "price": 30.0
+            },
+            {
+              "timeSpan": "2.0 - 3.0 hrs",
+              "price": 45.0
+            },
+            {
+              "timeSpan": "3.0 + hrs",
+              "price": 60.0
             }
           ]
         }
       ],
       "fromText": "From",
-      "fromPrice": "23",
+      "fromPrice": "15",
       "location": {
         "longitude": 144.94911924004555,
         "latitude": -37.819607355005637,
