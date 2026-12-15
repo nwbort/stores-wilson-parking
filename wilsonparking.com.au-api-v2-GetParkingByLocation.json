@@ -19,6 +19,7 @@
         "Wilson One",
         "Vivid",
         "Flexi Parking",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -474,7 +475,7 @@
           "notes": "<p>Rates charged from 6am daily.</p>\n<p>Overnight rate is charged in addition to Hourly &amp; Weekend rates, for all vehicles left in the car park past 6am the following day.&nbsp;</p>\n<p>Pay in advance to access the best possible rates.</p>\n<p><strong>Weekend rates&nbsp;vary based on the demand for the times and dates you have selected.</strong>&nbsp;The weekend price quoted to you will reflect the price applicable to the dates and times you have selected at the time of your request.</p>\n<p>Discount parking available online<br />Select the&nbsp;<strong>Prepay Now</strong>&nbsp;link below to get started.<br />Rates shown include platform fee.</p>\n<p><em>Please note that prepaying online does not provide a reserved or guaranteed space at the car park. In the unlikely event a space is not available at the car park, use the intercom to notify our team and we will make every endeavour to find a suitable alternative location and refund your online parking transaction.</em></p>",
           "rates": [
             {
-              "timeSpan": "Weekend varies from $26.00 - $28.00, depending on demand",
+              "timeSpan": "Weekend varies from $27.00 - $29.00, depending on demand",
               "price": 30.0
             },
             {
@@ -637,6 +638,7 @@
         "Flexi Parking",
         "Entry height at least 2",
         "Daily Pass Bundles",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -1021,7 +1023,7 @@
         "Book a Bay",
         "Wilson One",
         "Flexi Parking",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -1855,7 +1857,7 @@
         "Book a Bay",
         "Wilson One",
         "Daily Pass Bundles",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -1872,7 +1874,7 @@
       "costCenter": 1002001,
       "direction": "255 Pitt St, Sydney<p>\n2nd driveway under the blue Hilton sign",
       "heightRestriction": 1.9,
-      "information": "<p><span style=\"color: #ff1e25;\"><strong>Notice : New Years Eve 2026 &ndash; </strong>Road Closures will be in affect from&nbsp;<strong>7pm on the 31st December 2026 </strong>until <strong>4am on 1st January 2027<em><br /></em></strong><br /></span></p>\n<p>Wilson Parking offers affordable &amp; secure parking at 255 Pitt St Car Park which is located in the heart of Sydney CBD, close to Town Hall, Hyde Park, Pitt St Mall and China Town shopping precincts, along with access direct to Hilton Hotel Sydney.</p>\n<p>The 255 Pitt St car parks has the parking to suit your needs, including Prepay Online options, casual Drive up, pay as you go with a Wilson Parking Card or subscribe to monthly parking for more regular users. Providing undercover parking for customers visiting or staying at Hilton Sydney, or other nearby locations, 255 Pitt St Car Park will suit all your parking needs.</p>",
+      "information": "<p><span style=\"color: #ff1e25;\"><strong>Notice : New Years Eve 2026 &ndash; </strong>Road Closures will be in affect from&nbsp;<strong>7pm on the 31st December 2026 </strong>until <strong>4am on 1st January 2027<br /><br /></strong><span style=\"color: #000000;\">Wilson Parking offers affordable &amp; secure parking at 255 Pitt St Car Park which is located in the heart of Sydney CBD, close to Town Hall, Hyde Park, Pitt St Mall and China Town shopping precincts, along with access direct to Hilton Hotel Sydney.</span><strong><em><br /></em></strong></span></p>\n<p>The 255 Pitt St car parks has the parking to suit your needs, including Prepay Online options, casual Drive up, pay as you go with a Wilson Parking Card or subscribe to monthly parking for more regular users. Providing undercover parking for customers visiting or staying at Hilton Sydney, or other nearby locations, 255 Pitt St Car Park will suit all your parking needs.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 1002001,
@@ -2071,7 +2073,7 @@
         "Flexi Parking",
         "Entry height at least 2",
         "Daily Pass Bundles",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -2747,6 +2749,7 @@
         "Wilson One",
         "Vivid",
         "Flexi Parking",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -3859,7 +3862,7 @@
         "Overnight Parking",
         "Flexi Parking",
         "Entry height at least 2",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -4165,7 +4168,7 @@
         "Book a Bay",
         "Wilson One",
         "Flexi Parking",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -4406,6 +4409,16 @@
             {
               "timeSpan": "Mon - Fri",
               "price": 32.0
+            }
+          ]
+        },
+        {
+          "rateType": "Weekend",
+          "notes": "<p>Weekend rates apply on Public Holidays</p>",
+          "rates": [
+            {
+              "timeSpan": "Weekend (Sat or Sun)",
+              "price": 42.0
             }
           ]
         }
@@ -4982,6 +4995,7 @@
         "Book a Bay",
         "Entry height at least 2",
         "Festive",
+        "Summer Sale",
         "LPR",
         "Elevate Only",
         "Spott Saver",
@@ -5700,6 +5714,7 @@
         "Flexi Parking",
         "Daily Pass Bundles",
         "Festive",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -5771,7 +5786,7 @@
         },
         {
           "rateType": "Weekend",
-          "notes": "<p>Pay in advance to access the best possible rates.&nbsp;</p>\n<p><strong>Weekend rates&nbsp;vary based on the demand for the times and dates you have selected.</strong>&nbsp;The weekend price quoted to you will reflect the price applicable to the dates and times you have selected at the time of your request.</p>\n<p>Discount parking available online<br />Select the&nbsp;<strong>Prepay Now</strong>&nbsp;link below to get started.<br />Rates shown include platform fee.</p>\n<p><em>Please note that prepaying online does not provide a reserved or guaranteed space at the car park. In the unlikely event a space is not available at the car park, use the intercom to notify our team and we will make every endeavour to find a suitable alternative location and refund your online parking transaction.</em></p>",
+          "notes": "<p>Weekend rates apply on Public Holidays</p>\n<p>Pay in advance to access the best possible rates.&nbsp;</p>\n<p><strong>Weekend rates&nbsp;vary based on the demand for the times and dates you have selected.</strong>&nbsp;The weekend price quoted to you will reflect the price applicable to the dates and times you have selected at the time of your request.</p>\n<p>Discount parking available online<br />Select the&nbsp;<strong>Prepay Now</strong>&nbsp;link below to get started.<br />Rates shown include platform fee.</p>\n<p><em>Please note that prepaying online does not provide a reserved or guaranteed space at the car park. In the unlikely event a space is not available at the car park, use the intercom to notify our team and we will make every endeavour to find a suitable alternative location and refund your online parking transaction.</em></p>",
           "rates": [
             {
               "timeSpan": "Weekend varies from $15.00 - $17.00, depending on demand",
@@ -6134,7 +6149,8 @@
         "Night Parking",
         "Weekend Parking",
         "Book a Bay",
-        "Wilson One"
+        "Wilson One",
+        "Summer Sale"
       ],
       "services": [
         "book a bay",
@@ -6348,7 +6364,7 @@
         "Flexi Parking",
         "Disabled Parking",
         "Daily Pass Bundles",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -6957,6 +6973,7 @@
         "Wilson One",
         "Vivid",
         "Flexi Parking",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -7767,7 +7784,7 @@
         "Flexi Parking",
         "Entry height at least 2",
         "Footy Parking",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -7981,6 +7998,7 @@
         "Vivid",
         "Flexi Parking",
         "Daily Pass Bundles",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -10052,7 +10070,7 @@
         "Flexi Parking",
         "Entry height at least 2",
         "Daily Pass Bundles",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -10266,7 +10284,7 @@
         "Flexi Parking",
         "Entry height at least 2",
         "Daily Pass Bundles",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -11073,6 +11091,7 @@
         "Entry height at least 2",
         "Daily Pass Bundles",
         "Footy Parking",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -13416,6 +13435,7 @@
         "Flexi Parking",
         "Disabled Parking",
         "Daily Pass Bundles",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -13835,6 +13855,7 @@
         "Flexi Parking",
         "Entry height at least 2",
         "Daily Pass Bundles",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -14732,14 +14753,14 @@
       "costCenter": 1002072,
       "direction": "100 Miller St, North Sydney",
       "heightRestriction": 1.9,
-      "information": "<p><span style=\"color: #ff1e25;\"><em><strong>Notice : New Years Eve 2026</strong> &ndash; Road Closures will be in affect from <strong>5pm on the 31st December 2026 until 3am on 1st January 2027.<br /><br /></strong></em></span>Wilson Parking offer affordable &amp; secure parking at Northpoint Car Park, located at 100 Miller Street in North Sydney.&nbsp;Open until 10:00pm 7 days a week, this undercover car park provides convenient access to nearby stores, restaurants and other North Sydney businesses.&nbsp;Offering casual Hourly, Weekend and Night Parking and permanent monthly parking for regular parkers,&nbsp;the Northpoint Car Park will meet all your business and leisure parking needs.&nbsp;</p>\n<p>Enjoy unlimited 24/7 access when you subscribe to monthly parking.</p>",
+      "information": "<p><span style=\"color: #ff1e25;\"><em><strong>Notice : New Years Eve 2026</strong> &ndash; Road Closures will be in affect from <strong>5pm on the 31st December 2026 until 3am on 1st January 2027.<br /><br /></strong></em></span>Wilson Parking offer affordable &amp; secure parking at Northpoint Car Park, located at 100 Miller Street in North Sydney.&nbsp;Open until 10pm 7 days a week, this undercover car park provides convenient access to nearby stores, restaurants and other North Sydney businesses.&nbsp;Offering casual Hourly, Weekend and Night Parking and permanent monthly parking for regular parkers,&nbsp;the Northpoint Car Park will meet all your business and leisure parking needs.&nbsp;</p>\n<p>Enjoy unlimited 24/7 access when you subscribe to monthly parking.</p>",
       "isWilsonOne": false,
       "spottIsAvailable": false,
       "legacyID": 1002072,
       "monthlyParkingServiceIsAvailable": true,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": false,
-      "phoneNumber": "1800 PARKING (727 546)",
+      "phoneNumber": "1800 PARKING (1800 727 546)",
       "products": [],
       "staticMapPhoto": null,
       "streetViewHeading": "-33.83753489330247, 151.20685934410068",
@@ -14750,11 +14771,11 @@
           "notes": "<p>Rates apply Monday - Friday</p>",
           "rates": [
             {
-              "timeSpan": "0.0 - 0.5 hrs",
+              "timeSpan": "0.0 - 0.5 hr",
               "price": 15.0
             },
             {
-              "timeSpan": "0.5 - 1.0 hrs",
+              "timeSpan": "0.5 - 1.0 hr",
               "price": 29.0
             },
             {
@@ -14773,30 +14794,30 @@
         },
         {
           "rateType": "Early Bird",
-          "notes": "<p>Entry between 5:00am and 9:30am, exit between 2:30pm and 7:00pm</p>\n<p>Hourly rates apply if conditions are not met</p>",
+          "notes": "<p>Entry between 5am and 9:30am, exit between 2:30pm and 7pm</p>\n<p>Hourly rates apply if conditions are not met</p>",
           "rates": [
             {
-              "timeSpan": "Monday - Friday",
+              "timeSpan": "Mon - Fri",
               "price": 28.0
             }
           ]
         },
         {
           "rateType": "Night",
-          "notes": "<p>Rates apply Monday - Friday<br />Entry after 5:00pm, exit before 6:00am the following day</p>\n<p>Hourly rates apply if conditions not met</p>",
+          "notes": "<p>Rates apply Monday - Friday<br /><br />Entry after 5pm, exit before 6am the following day<br /><br />Hourly rates apply if conditions not met</p>",
           "rates": [
             {
-              "timeSpan": "Monday - Friday",
+              "timeSpan": "Mon - Fri",
               "price": 10.0
             }
           ]
         },
         {
           "rateType": "Weekend",
-          "notes": "<p>Rates apply Saturday &ndash; Sunday</p>\n<p>Flat Rate: per exit, per day</p>",
+          "notes": "<p>Rates apply Saturday, Sunday &amp; Public Holidays</p>\n<p>Flat Rate: per exit, per day</p>",
           "rates": [
             {
-              "timeSpan": "Saturday - Sunday",
+              "timeSpan": "Sat - Sun",
               "price": 10.0
             }
           ]
@@ -14875,6 +14896,14 @@
           "opening": "05:00",
           "closing": "22:00",
           "note": null
+        },
+        {
+          "day_TimePeriod": "Public Holiday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "05:00",
+          "closing": "22:00",
+          "note": null
         }
       ],
       "url": "/parking-locations/new-south-wales/north-sydney/northpoint-car-park/",
@@ -14923,6 +14952,7 @@
         "Flexi Parking",
         "Disabled Parking",
         "Daily Pass Bundles",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -15368,6 +15398,7 @@
         "Book a Bay",
         "Wilson One",
         "Disabled Parking",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -15761,6 +15792,7 @@
         "Wilson One",
         "Vivid",
         "Daily Pass Bundles",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -16302,6 +16334,7 @@
         "Flexi Parking",
         "Entry height at least 2",
         "Daily Pass Bundles",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -16677,6 +16710,7 @@
         "Flexi Parking",
         "Entry height at least 2",
         "Daily Pass Bundles",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -26506,6 +26540,7 @@
         "Book a Bay",
         "Wilson One",
         "Entry height at least 2",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -44541,183 +44576,6 @@
       "featuredIndex": 0
     },
     {
-      "name": "9 Chandler St Car Park",
-      "bookText": null,
-      "canBookABay": false,
-      "selectedFeatures": "",
-      "carParkFeature": [
-        "Early Bird Parking",
-        "Epark",
-        "Entry height at least 2"
-      ],
-      "services": [],
-      "carParkName": "9 Chandler St Car Park",
-      "carParkNumber": 1051,
-      "carParkPhoto": null,
-      "category": "",
-      "costCenter": 1012051,
-      "direction": null,
-      "heightRestriction": 0.0,
-      "information": "<p>Wilson Parking offer affordable parking at 9 Chandler Street Car Park, located at 9 Chandler Street, Belconnen. Open Monday - Friday, this open air park is conveniently located in the Belconnen shopping district, near Westfield Belconnen, the Belconnen Arts Centre and many popular Belconnen Restaurants and businesses. Offering casual Hourly parking with your first hour free, the 9 Chandler Street Car Park will meet all of your Belconnen parking needs.</p>",
-      "isWilsonOne": false,
-      "spottIsAvailable": false,
-      "legacyID": 542,
-      "monthlyParkingServiceIsAvailable": false,
-      "evChargerIsAvailable": false,
-      "disabledParkingIsAvailable": false,
-      "phoneNumber": "1800 PARKING",
-      "products": [],
-      "staticMapPhoto": null,
-      "streetViewHeading": "152.62728094269815",
-      "streetViewLocation": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CCKhNTEfKQzB6KWjc6K7Cg&viewpoint=-35.2376661635087,149.06894573397162&heading=356.91287944283675&pitch=-0.42219850161893646&zoom=1.0000000000000002",
-      "rates": [
-        {
-          "rateType": "Hourly",
-          "notes": "<p>Rates apply Monday - Friday</p>",
-          "rates": [
-            {
-              "timeSpan": "0.0 - 1.0 hrs",
-              "price": 0.0
-            },
-            {
-              "timeSpan": "1.0 - 2.0 hrs",
-              "price": 4.0
-            },
-            {
-              "timeSpan": "2.0 - 3.0 hrs",
-              "price": 6.0
-            },
-            {
-              "timeSpan": "3.0 + hrs",
-              "price": 14.0
-            }
-          ]
-        }
-      ],
-      "fromText": "From",
-      "fromPrice": "0",
-      "location": {
-        "longitude": 149.06886219978333,
-        "latitude": -35.236941973542962,
-        "zoom": 13,
-        "address": "9 Chandler Street, Belconnen",
-        "region": {
-          "name": "Belconnen",
-          "longitude": 149.06719923019409,
-          "latitude": -35.237540047749881,
-          "status": "",
-          "state": {
-            "name": "Australian Capital Territory",
-            "abbreviation": "ACT",
-            "country": "Australia",
-            "longitude": 149.12884712219238,
-            "latitude": 35.281991116036352,
-            "status": ""
-          }
-        }
-      },
-      "openingTimes": [
-        {
-          "day_TimePeriod": "Monday",
-          "is24_7": false,
-          "closed": false,
-          "opening": "08:30",
-          "closing": "17:30",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Tuesday",
-          "is24_7": false,
-          "closed": false,
-          "opening": "08:30",
-          "closing": "17:30",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Wednesday",
-          "is24_7": false,
-          "closed": false,
-          "opening": "08:30",
-          "closing": "17:30",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Thursday",
-          "is24_7": false,
-          "closed": false,
-          "opening": "08:30",
-          "closing": "17:30",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Friday",
-          "is24_7": false,
-          "closed": false,
-          "opening": "08:30",
-          "closing": "17:30",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Saturday",
-          "is24_7": false,
-          "closed": true,
-          "opening": "",
-          "closing": "",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Sunday",
-          "is24_7": false,
-          "closed": true,
-          "opening": "",
-          "closing": "",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Public Holiday",
-          "is24_7": false,
-          "closed": true,
-          "opening": "",
-          "closing": "",
-          "note": null
-        }
-      ],
-      "url": "/parking-locations/australian-capital-territory/belconnen/9-chandler-st-car-park/",
-      "serviceConfiguration": {
-        "canBookABay": false,
-        "bookABayIconLabel": "Prepay Online",
-        "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": false,
-        "monthlyParkingIconLabel": "Monthly Subscription",
-        "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
-        "isWilsonOne": false,
-        "wilsonOneIconLabel": "Parking Card",
-        "wilsonOneIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_wilson_card.svg",
-        "disabledParkingIsAvailable": false,
-        "disabledParkingIconLabel": "Disabled Parking",
-        "disabledParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_disabled_parking.svg",
-        "evChargerIsAvailable": false,
-        "evChargerIconLabel": "EV Charging",
-        "evChargerIcon": "/siteassets/parking-stock-images/icons/web-elec_vehicle_charge2x.png",
-        "spottIsAvailable": false,
-        "spottIconLabel": "Spott",
-        "spottIcon": "/siteassets/parking-stock-images/icons/spott_pin_drop_green_150px.png",
-        "additionalServices": [
-          {
-            "label": null,
-            "icon": null
-          }
-        ]
-      },
-      "state": "ACT",
-      "imgUrl": "/siteassets/parking-stock-images/driving-couple-2000x1310px.jpg",
-      "price": "",
-      "status": "",
-      "cpmsCarparkCode": null,
-      "externalCarParkInfo": null,
-      "featuredIndex": 0
-    },
-    {
       "name": "Republic Car Park",
       "bookText": null,
       "canBookABay": false,
@@ -58589,14 +58447,14 @@
       "costCenter": 5003515,
       "direction": null,
       "heightRestriction": 2.0,
-      "information": "<p>The 120 Collins Street Car Park is close to&nbsp;St Michaels Uniting Church, Scots Church, Princess Theatre, Regent Theatre, Comedy Theatre, Her Majestys Theatre, Restaurants and Melbourne's Business District.</p>\n<p>Offering Early Bird and Hourly Parking options, and open until 7pm, Monday - Friday, the 120 Collins Street Car Park will meet all your parking needs.&nbsp;</p>\n<p>This car park accepts credit card payments only.</p>",
+      "information": "<p>The 120 Collins Street Car Park is close to&nbsp;St Michaels Uniting Church, Scots Church, Princess Theatre, Regent Theatre, Comedy Theatre, Her Majestys Theatre, Restaurants and Melbourne's Business District.</p>\n<p>Offering Early Bird and Hourly Parking options, Open until 7pm, Monday - Friday, The 120 Collins Street Car Park will meet all your parking needs.&nbsp;</p>\n<p>This car park accepts credit card payments only.</p>",
       "isWilsonOne": false,
       "spottIsAvailable": false,
       "legacyID": 5003515,
       "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": false,
-      "phoneNumber": "03 9627 2700",
+      "phoneNumber": "(03) 9627 2700",
       "products": [],
       "staticMapPhoto": null,
       "streetViewHeading": "187.51419256299693",
@@ -58604,33 +58462,33 @@
       "rates": [
         {
           "rateType": "Hourly",
-          "notes": "<p>Monday to Friday</p>\n<p>Credit card payments only</p>",
+          "notes": "<p>Monday to Friday</p>\n<p>Credit card payments only.</p>",
           "rates": [
             {
-              "timeSpan": "0.0-0.5 hrs",
+              "timeSpan": "0.0 - 0.5 hr",
               "price": 15.0
             },
             {
-              "timeSpan": "0.5-1.0 hrs",
+              "timeSpan": "0.5 - 1.0 hr",
               "price": 30.0
             },
             {
-              "timeSpan": "1.0-2.0 hrs",
+              "timeSpan": "1.0 - 2.0 hrs",
               "price": 55.0
             },
             {
-              "timeSpan": "2.0-3.0 hrs",
+              "timeSpan": "2.0 - 3.0 hrs",
               "price": 70.0
             },
             {
-              "timeSpan": "3.0+ hrs",
+              "timeSpan": "3.0 + hrs",
               "price": 80.0
             }
           ]
         },
         {
           "rateType": "Early Bird",
-          "notes": "<p>Enter the car park before 10am, and exit between 2:30pm and 6:30pm on the same day.</p>\n<p>Must follow signage to park on Level B2.</p>\n<p>Credit card payments only.</p>",
+          "notes": "<p>Enter the car park before 10am, Exit between 2:30pm and 6:30pm on the same day.<br /><br />Must follow signage to park on Level B2.<br /><br />Credit card payments only.</p>",
           "rates": [
             {
               "timeSpan": "Mon - Fri",
@@ -58701,16 +58559,24 @@
           "day_TimePeriod": "Saturday",
           "is24_7": false,
           "closed": true,
-          "opening": "9:00",
-          "closing": "22:30",
+          "opening": "",
+          "closing": "",
           "note": null
         },
         {
           "day_TimePeriod": "Sunday",
           "is24_7": false,
           "closed": true,
-          "opening": "09:00",
-          "closing": "22:00",
+          "opening": "",
+          "closing": "",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Public Holiday",
+          "is24_7": false,
+          "closed": true,
+          "opening": "",
+          "closing": "",
           "note": null
         }
       ],
@@ -58991,7 +58857,7 @@
       "costCenter": 1003250,
       "direction": "Entry via Russell St (Extension) or off Batman Ave (at Tennis Centre)\nOn event dates and busy periods, please use the Batman Ave Exit from Level 1 and allow additional time to exit. ",
       "heightRestriction": 2.1,
-      "information": "<p><em style=\"color: #ff1e25;\"><em><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>4pm on the 31st December 2026</strong> until <strong>4am on 1st January 2027.<br /><br /></strong></em></em><span style=\"color: #ff1e25;\"><strong><strong><u>Event Dates December 2026<br /></u></strong></strong><strong>11th, 12th, 13th, 18th, 19th, 27th and 29th from 4pm<br /></strong><strong>25th, 26th, 28th Public Holidays<br /></strong><strong>Event rates will apply.<br /></strong><strong>On event dates, please allow additional time to exit.<br /><br /></strong></span>Wilson Parking offers affordable &amp; secure parking at Federation Square Car Park, located on Russell St (Extension) in the Melbourne CBD. This car park is nearby to many popular attractions, including Federation Square, Flinders St Station, Birrarung Marr, Rod Laver Arena and Melbourne Park. Offering Casual, Early Bird, Hourly, Night and Weekend parking, with exclusive discounts when you prepay online, the Federation Square Car Park will meet all of your parking needs.</p>\n<p><span style=\"color: #000000;\"><strong>On event dates and busy periods, please use the Batman Avenue Exit from Level 1 and allow additional time to exit.</strong></span></p>\n<p>Download the Wilson Parking App to plan your journey and access exclusive discounts when you prepay online; pay as you go with one convenient monthly invoice when you use your Wilson Parking Card; enjoy 24/7 unlimited access when you subscribe to Monthly Parking; or just drive up to pay with a credit card at the car park.</p>",
+      "information": "<p><em style=\"color: #ff1e25;\"><em><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>4pm on the 31st December 2026</strong> until <strong>4am on 1st January 2027.<br /><br /></strong></em></em><span style=\"color: #ff1e25;\"><strong><strong><u>Event Dates December 2026<br /></u></strong></strong>27th from 10am</span><br /><span style=\"color: #ff1e25;\">18th, 19th, 29th from 4pm</span><br /><span style=\"color: #ff1e25;\">25th, 26th, 28th Public Holidays</span><br /><span style=\"color: #ff1e25;\">Event rates will apply.</span><br /><em><span style=\"color: #ff1e25;\">On event dates, please allow additional time to exit.</span></em><span style=\"color: #ff1e25;\"><strong><br /><br /></strong></span>Wilson Parking offers affordable &amp; secure parking at Federation Square Car Park, located on Russell St (Extension) in the Melbourne CBD. This car park is nearby to many popular attractions, including Federation Square, Flinders St Station, Birrarung Marr, Rod Laver Arena and Melbourne Park. Offering Casual, Early Bird, Hourly, Night and Weekend parking, with exclusive discounts when you prepay online, the Federation Square Car Park will meet all of your parking needs.</p>\n<p><span style=\"color: #000000;\"><strong>On event dates and busy periods, please use the Batman Avenue Exit from Level 1 and allow additional time to exit.</strong></span></p>\n<p>Download the Wilson Parking App to plan your journey and access exclusive discounts when you prepay online; pay as you go with one convenient monthly invoice when you use your Wilson Parking Card; enjoy 24/7 unlimited access when you subscribe to Monthly Parking; or just drive up to pay with a credit card at the car park.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 94,
@@ -61887,7 +61753,7 @@
       "costCenter": 1003394,
       "direction": "Entry via 370 Little Lonsdale St, Melbourne",
       "heightRestriction": 2.1,
-      "information": "<h5><span style=\"color: #ff1e25;\"><strong><u>Car Park Closure Due to Power Shutdown</u></strong></span></h5>\n<p><span style=\"color: #ff1e25;\">Due to a planned power shutdown, the car park will be CLOSED from <strong>Saturday 12th November 2026, 7am</strong> until <strong>1pm</strong>. During this time there will be NO ACCESS into or out of the car park.<br /><br /></span>Wilson Parking offers affordable &amp; secure parking at the Victoria University Car Park in the heart of Melbourne CBD.</p>\n<p>Car park entry is<strong>&nbsp;via 370 Little Lonsdale St, Melbourne.</strong></p>\n<p>Offering Hourly, Night, Weekend &amp; permanent monthly parking for regular parkers, with exclusive discounts when you prepay online, Victoria University Car Park will meet all your business and leisure parking needs.</p>\n<p>Pay as you go with a Wilson Parking card, or enjoy 24/7 unlimited access when you subscribe to Monthly Parking.</p>",
+      "information": "<p>Wilson Parking offers affordable &amp; secure parking at the Victoria University Car Park in the heart of Melbourne CBD.</p>\n<p>Car park entry is<strong>&nbsp;via 370 Little Lonsdale St, Melbourne.</strong></p>\n<p>Offering Hourly, Night, Weekend &amp; permanent monthly parking for regular parkers, with exclusive discounts when you prepay online, Victoria University Car Park will meet all your business and leisure parking needs.</p>\n<p>Pay as you go with a Wilson Parking card, or enjoy 24/7 unlimited access when you subscribe to Monthly Parking.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 3394,
@@ -65219,9 +65085,9 @@
       "carParkPhoto": "/siteassets/parking-location-images/vic/mel364.jpg",
       "category": "",
       "costCenter": 1003364,
-      "direction": "Entry via Hoff Boulevard. ",
+      "direction": "Entry via Hoff Boulevard",
       "heightRestriction": 2.1,
-      "information": "<p>Convenient and reliable parking available at Melbourne Square car park. Located in Melbourne Square, near Melbourne's Popular South Bank, and offering affordable casual hourly parking rates, the Melbourne Square Car Park&nbsp; will meet all your parking needs.&nbsp;</p>",
+      "information": "<p>Convenient and reliable parking available at Melbourne Square car park. Located in Melbourne Square, near Melbourne's Popular South Bank, Offering affordable casual hourly parking rates, the Melbourne Square Car Park&nbsp; will meet all your parking needs.</p>",
       "isWilsonOne": false,
       "spottIsAvailable": false,
       "legacyID": 772,
@@ -65236,7 +65102,7 @@
       "rates": [
         {
           "rateType": "Hourly",
-          "notes": "<p>Rates apply Monday to Sunday, Rates charged from 6am daily</p>",
+          "notes": "<p>Rates apply Monday to Sunday, Rates charged from 6am daily.</p>",
           "rates": [
             {
               "timeSpan": "0.0 - 0.5 hr",
@@ -66842,7 +66708,7 @@
       "costCenter": 1003225,
       "direction": "Entry via Enterprize Way. Car park is on the right.",
       "heightRestriction": 2.0,
-      "information": "<p><em style=\"color: #ff1e25;\"><em><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>8pm on the 31st December 2026</strong> until <strong>2am on 1st January 2027.<br /><br /></strong></em></em><strong style=\"color: #ff1e25;\"><u>Event Dates 2026<br /></u></strong><strong style=\"color: #ff1e25;\">December:&nbsp;</strong><span style=\"color: #ff1e25;\">11th<br /></span><strong style=\"color: #ff1e25;\"><u>Event Dates 2027<br /></u></strong><strong style=\"color: #ff1e25;\">January: </strong><span style=\"color: #ff1e25;\">27th <strong>/</strong>&nbsp;</span><span style=\"color: #ff1e25;\"><strong>February:</strong></span><span style=\"color: #ff1e25;\">&nbsp;10th, 12th, 13th, 19th, 20th, 23rd, 24th<br /></span><em style=\"color: #ff1e25;\">Event rates will apply. Drive up only.<br /></em><em style=\"color: #ff1e25;\">On event dates, please allow additional time to exit.<br /><br /></em>Wilson Parking offer affordable parking at 800 Bourke St Car Park, located at Enterprize Way, Docklands. This car park, located on the Yarra River,&nbsp; is nearby to Marvel Stadium, Docklands Park and other Docklands attractions. Offering Hourly, Weekend and night parking, as well as discount online parking options, the 800 Bourke St Car Park will meet all of your parking needs.</p>\n<p>Experience the convenience of&nbsp;pay as you go with a Wilson Parking card, or enjoy 24/7 unlimited access when you subscribe to Monthly Parking.</p>",
+      "information": "<p><em style=\"color: #ff1e25;\"><em><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>8pm on the 31st December 2026</strong> until <strong>2am on 1st January 2027.<br /></strong></em></em><strong style=\"color: #ff1e25;\"><u><br />Event Dates 2027<br /></u></strong><strong style=\"color: #ff1e25;\">January: </strong><span style=\"color: #ff1e25;\">27th <strong>/</strong>&nbsp;</span><span style=\"color: #ff1e25;\"><strong>February:</strong></span><span style=\"color: #ff1e25;\">&nbsp;10th, 12th, 13th, 19th, 20th, 23rd, 24th<br /></span><em style=\"color: #ff1e25;\">Event rates will apply. Drive up only.<br /></em><em style=\"color: #ff1e25;\">On event dates, please allow additional time to exit.<br /><br /></em>Wilson Parking offer affordable parking at 800 Bourke St Car Park, located at Enterprize Way, Docklands. This car park, located on the Yarra River,&nbsp; is nearby to Marvel Stadium, Docklands Park and other Docklands attractions. Offering Hourly, Weekend and night parking, as well as discount online parking options, the 800 Bourke St Car Park will meet all of your parking needs.</p>\n<p>Experience the convenience of&nbsp;pay as you go with a Wilson Parking card, or enjoy 24/7 unlimited access when you subscribe to Monthly Parking.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 41,
@@ -71124,9 +70990,9 @@
       "carParkPhoto": "/siteassets/parking-location-images/qld/bne187.gif",
       "category": "",
       "costCenter": 1004187,
-      "direction": "Enter via the W Hotel roundabout off North Quay.  PLEASE NOTE: The Victoria Bridge is permanently closing to general traffic from Sunday 24 January 2021",
+      "direction": null,
       "heightRestriction": 2.2,
-      "information": "<p><em><span style=\"color: #ff1e25;\"><strong>Notice : New Years Eve 2026</strong> &ndash; Road Closures will be in affect from&nbsp;</span><strong><span style=\"color: #ff1e25;\">5pm on the 31st December 2026 until 2am on 1st January 2027.</span><br /><br /></strong></em>Wilson Parking offers affordable and secure parking for visitors at Brisbane Quarter, located at 300 George Street, Brisbane. Situated within Brisbane's world-class Brisbane Quarter precinct, 300 George Street, and The One, this car park will suit both commuter and leisure parking requirements. Offering Hourly, Night and Weekend parking options, as well as online discount parking, the Brisbane Quarter car park will meet all of your parking needs.</p>\n<p>Save when you prepay your parking online or with the Wilson Parking App; enjoy the convenience of 24/7 unlimited access when you subscribe to Monthly Parking; or pay as you go with the queue-less, contact free Wilson Parking Card.</p>\n<p>Note: the car park on B1 is not open to the public.</p>",
+      "information": "<p><em><span style=\"color: #ff1e25;\"><strong>Notice : New Years Eve 2026</strong> &ndash; Road Closures will be in affect from&nbsp;</span><strong><span style=\"color: #ff1e25;\">5pm on the 31st December 2026 until 2am on 1st January 2027.<br /></span><br /></strong></em><strong>Restaurants, Retail &amp; W Brisbane &ndash; Podium 1 &amp; 2<br /></strong>Access via retail car park lifts on Levels B2&ndash;B5. From B6 or B7, use the ramp or fire stairs to Level B5 for the retail lifts.</p>\n<p><strong>300 George Street Commercial Tower<br /></strong>Access is also available via Podium 1.</p>\n<p>Wilson Parking offers affordable and secure parking for visitors at Brisbane Quarter, located at 300 George Street, Brisbane. Situated within Brisbane's world-class Brisbane Quarter precinct, 300 George Street, and The One, this car park will suit both commuter and leisure parking requirements. Offering Hourly, Night and Weekend parking options, as well as online discount parking, the Brisbane Quarter car park will meet all of your parking needs.</p>\n<p>Save when you prepay your parking online or with the Wilson Parking App; enjoy the convenience of 24/7 unlimited access when you subscribe to Monthly Parking; or pay as you go with the queue-less, contact free Wilson Parking Card.</p>\n<p>Note: the car park on B1 is not open to the public.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": false,
       "legacyID": 596,
@@ -71390,7 +71256,7 @@
           "rates": [
             {
               "timeSpan": "Weekend varies from $19.00 - $21.00, depending on demand",
-              "price": 22.0
+              "price": 23.0
             }
           ]
         }
@@ -84221,9 +84087,11 @@
       "carParkFeature": [
         "Book a Bay",
         "Wilson One",
+        "Flexi Parking",
         "Entry height at least 2",
         "Disabled Parking",
         "LPR",
+        "Spott Saver",
         "Spott"
       ],
       "services": [
@@ -84238,7 +84106,7 @@
       "costCenter": 1005064,
       "direction": "East car park not available for public use on event days, this includes AFL.\n\nEntry via King William Rd between War Memorial Drive and Pennington Terrace.",
       "heightRestriction": 2.2,
-      "information": "<p><span style=\"color: #ff1e25;\"><strong><em>Notice: New Years Eve 2026 &ndash;&nbsp;</em></strong><em>Road Closures will be in affect from</em><strong><em> 7am on the 31st December 2026&nbsp;</em></strong><em>until&nbsp;</em><strong><em>3am on 1st January 2027.<br /><br /></em></strong></span><strong style=\"color: #ff1e25;\">No Prepaid or Spott parking available on any event day, this includes AFL match days and other sporting events.<br /><br /></strong>Wilson Parking offer affordable &amp; secure parking at Adelaide Oval East Car Park, located at Adelaide Oval, with entry via King William Rd between War Memorial Drive and Pennington Terrace. The car park is just a short walk to the Adelaide CBD and offers Hourly, Event and online discount parking options. The Adelaide Oval East Car Park will meet all of your parking needs.</p>\n<p>Enjoy the convenience of pay as you go with a Wilson Parking Card.</p>",
+      "information": "<p><span style=\"color: #ff1e25;\"><strong><em>Notice: New Years Eve 2026 &ndash;&nbsp;</em></strong><em>Road Closures will be in affect from</em><strong><em> 7am on the 31st December 2026&nbsp;</em></strong><em>until&nbsp;</em><strong><em>3am on 1st January 2027.<br /><br /></em></strong></span><strong style=\"color: #ff1e25;\">No Prepaid or Spott parking available on any event days, this includes AFL match days and other sporting events.<br /><br /></strong>Wilson Parking offer affordable &amp; secure parking at Adelaide Oval East Car Park, located at Adelaide Oval, with entry via King William Rd between War Memorial Drive and Pennington Terrace. The car park is just a short walk to the Adelaide CBD and offers Hourly, Event and online discount parking options. The Adelaide Oval East Car Park will meet all of your parking needs.</p>\n<p>Enjoy the convenience of pay as you go with a Wilson Parking Card.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 277,
@@ -84253,7 +84121,7 @@
       "rates": [
         {
           "rateType": "Hourly",
-          "notes": "<p>*Excludes Event Days Event Day Rate $35</p>\n<p>New charges start 5am</p>",
+          "notes": "<p>*Excludes Event Days Event Day Rate $37</p>\n<p>New charges start 5am</p>",
           "rates": [
             {
               "timeSpan": "0.0 - 1.0 hr",
@@ -87911,7 +87779,7 @@
       "carParkPhoto": "/contentassets/7c6e00ec42a8410aa692ffb82b196958/resized.jpg",
       "category": "",
       "costCenter": 1006272,
-      "direction": "Enter via Eighth Avenue.",
+      "direction": "Enter via Eighth Avenue.\n</br></br>Dear Customers, </br>\n</br></br>Due to scheduled works, please expect minor disruption to car park services.</br>",
       "heightRestriction": 0.0,
       "information": "<p>Wilson Parking offer affordable parking at 43 Eighth Avenue Car Park, located at 43 Eighth Ave, Maylands. This open air car park is open 24/7 and is situated on the main street of Maylands, within waking distance of popular cafes and unique shops. Offering casual Hourly Parking, with your first hour free, and the convenience of payment with the Wilson Parking App, the 43 Eighth Ave Car Park will meet all your Maylands parking needs.&nbsp;</p>\n<p>Download the Wilson Parking App to easily pay for your parking directly from your phone.</p>",
       "isWilsonOne": false,
