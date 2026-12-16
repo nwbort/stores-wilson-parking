@@ -4404,7 +4404,7 @@
         },
         {
           "rateType": "Night",
-          "notes": "<p>Entry after 5pm, Exit before car park close (2am)</p>",
+          "notes": "<p>Entry after 5pm, Exit before 6am</p>",
           "rates": [
             {
               "timeSpan": "Mon - Fri",
@@ -5717,7 +5717,8 @@
         "Summer Sale",
         "LPR",
         "Spott Saver",
-        "Spott"
+        "Spott",
+        "NYE"
       ],
       "services": [
         "book a bay",
@@ -10134,7 +10135,7 @@
         },
         {
           "rateType": "Weekend",
-          "notes": "<p>Pay in advance to access the best possible rates.&nbsp;</p>\n<p><strong>Weekend rates&nbsp;vary based on the demand for the times and dates you have selected.</strong>&nbsp;The weekend price quoted to you will reflect the price applicable to the dates and times you have selected at the time of your request.</p>\n<p>Discount parking available online<br />Select the&nbsp;<strong>Prepay Now</strong>&nbsp;link below to get started.<br />Rates shown include platform fee.</p>\n<p><em>Please note that prepaying online does not provide a reserved or guaranteed space at the car park. In the unlikely event a space is not available at the car park, use the intercom to notify our team and we will make every endeavour to find a suitable alternative location and refund your online parking transaction.</em></p>",
+          "notes": "<p>Weekend rates apply on Public Holidays</p>\n<p>Pay in advance to access the best possible rates.&nbsp;</p>\n<p><strong>Weekend rates&nbsp;vary based on the demand for the times and dates you have selected.</strong>&nbsp;The weekend price quoted to you will reflect the price applicable to the dates and times you have selected at the time of your request.</p>\n<p>Discount parking available online<br />Select the&nbsp;<strong>Prepay Now</strong>&nbsp;link below to get started.<br />Rates shown include platform fee.</p>\n<p><em>Please note that prepaying online does not provide a reserved or guaranteed space at the car park. In the unlikely event a space is not available at the car park, use the intercom to notify our team and we will make every endeavour to find a suitable alternative location and refund your online parking transaction.</em></p>",
           "rates": [
             {
               "timeSpan": "Weekend varies from $23.00 - $25.00, depending on demand",
@@ -16200,6 +16201,10 @@
             {
               "timeSpan": "4.0+ hrs",
               "price": 50.0
+            },
+            {
+              "timeSpan": "Overnight, additional charge of",
+              "price": 50.0
             }
           ]
         }
@@ -16231,56 +16236,56 @@
           "day_TimePeriod": "Monday",
           "is24_7": false,
           "closed": false,
-          "opening": "9:30",
-          "closing": "16:00",
+          "opening": "6:00",
+          "closing": "00:00",
           "note": null
         },
         {
           "day_TimePeriod": "Tuesday",
           "is24_7": false,
           "closed": false,
-          "opening": "9:30",
-          "closing": "20:00",
+          "opening": "6:00",
+          "closing": "00:00",
           "note": null
         },
         {
           "day_TimePeriod": "Wednesday",
           "is24_7": false,
           "closed": false,
-          "opening": "9:30",
-          "closing": "20:00",
+          "opening": "6:00",
+          "closing": "00:00",
           "note": null
         },
         {
           "day_TimePeriod": "Thursday",
           "is24_7": false,
           "closed": false,
-          "opening": "9:30",
-          "closing": "20:30",
+          "opening": "6:00",
+          "closing": "00:00",
           "note": null
         },
         {
           "day_TimePeriod": "Friday",
           "is24_7": false,
           "closed": false,
-          "opening": "9:30",
-          "closing": "20:00",
+          "opening": "6:00",
+          "closing": "00:00",
           "note": null
         },
         {
           "day_TimePeriod": "Saturday",
           "is24_7": false,
           "closed": false,
-          "opening": "9:30",
-          "closing": "16:00",
+          "opening": "6:00",
+          "closing": "00:00",
           "note": null
         },
         {
           "day_TimePeriod": "Sunday",
           "is24_7": false,
           "closed": false,
-          "opening": "9:30",
-          "closing": "16:00",
+          "opening": "6:00",
+          "closing": "00:00",
           "note": null
         }
       ],
@@ -65157,7 +65162,7 @@
           "is24_7": false,
           "closed": false,
           "opening": "6:00",
-          "closing": "00:30",
+          "closing": "00:00",
           "note": null
         },
         {
@@ -65165,7 +65170,7 @@
           "is24_7": false,
           "closed": false,
           "opening": "6:00",
-          "closing": "00:30",
+          "closing": "00:00",
           "note": null
         },
         {
@@ -65173,7 +65178,7 @@
           "is24_7": false,
           "closed": false,
           "opening": "6:00",
-          "closing": "00:30",
+          "closing": "00:00",
           "note": null
         },
         {
@@ -65181,7 +65186,7 @@
           "is24_7": false,
           "closed": false,
           "opening": "6:00",
-          "closing": "00:30",
+          "closing": "00:00",
           "note": null
         },
         {
@@ -65189,7 +65194,7 @@
           "is24_7": false,
           "closed": false,
           "opening": "6:00",
-          "closing": "00:30",
+          "closing": "00:00",
           "note": null
         },
         {
@@ -65197,7 +65202,7 @@
           "is24_7": false,
           "closed": false,
           "opening": "6:00",
-          "closing": "00:30",
+          "closing": "00:00",
           "note": null
         },
         {
@@ -65205,7 +65210,7 @@
           "is24_7": false,
           "closed": false,
           "opening": "6:00",
-          "closing": "00:30",
+          "closing": "00:00",
           "note": null
         },
         {
@@ -65213,7 +65218,7 @@
           "is24_7": false,
           "closed": false,
           "opening": "6:00",
-          "closing": "00:30",
+          "closing": "00:00",
           "note": null
         }
       ],
