@@ -26574,23 +26574,19 @@
           "rates": [
             {
               "timeSpan": "0.0 - 1.0 hrs",
-              "price": 10.0
+              "price": 15.0
             },
             {
               "timeSpan": "1.0 - 2.0 hrs",
-              "price": 20.0
-            },
-            {
-              "timeSpan": "2.0 - 3.0 hrs",
               "price": 30.0
             },
             {
-              "timeSpan": "3.0 - 4.0 hrs",
-              "price": 40.0
+              "timeSpan": "2.0 - 3.0 hrs",
+              "price": 45.0
             },
             {
-              "timeSpan": "4.0 + hrs",
-              "price": 45.0
+              "timeSpan": "3+ hrs",
+              "price": 60.0
             }
           ]
         },
@@ -26610,17 +26606,7 @@
           "rates": [
             {
               "timeSpan": "Sat - Sun",
-              "price": 14.0
-            }
-          ]
-        },
-        {
-          "rateType": "Early Bird",
-          "notes": "<p>Drive up Entry Conditions :</p>\n<p>Entry between 6am and 9.30am,&nbsp;exit between 3.30pm and 7pm.</p>\n<p>If conditions not met Hourly rates apply from time of entry.</p>",
-          "rates": [
-            {
-              "timeSpan": "Drive up Early Bird from",
-              "price": 22.0
+              "price": 15.0
             }
           ]
         }
@@ -39625,64 +39611,64 @@
       "openingTimes": [
         {
           "day_TimePeriod": "Monday",
-          "is24_7": true,
+          "is24_7": false,
           "closed": false,
-          "opening": "",
-          "closing": "",
+          "opening": "06:30",
+          "closing": "19:30",
           "note": null
         },
         {
           "day_TimePeriod": "Tuesday",
-          "is24_7": true,
+          "is24_7": false,
           "closed": false,
-          "opening": "",
-          "closing": "",
+          "opening": "06:30",
+          "closing": "19:30",
           "note": null
         },
         {
           "day_TimePeriod": "Wednesday",
-          "is24_7": true,
+          "is24_7": false,
           "closed": false,
-          "opening": "",
-          "closing": "",
+          "opening": "06:30",
+          "closing": "19:30",
           "note": null
         },
         {
           "day_TimePeriod": "Thursday",
-          "is24_7": true,
+          "is24_7": false,
           "closed": false,
-          "opening": "",
-          "closing": "",
+          "opening": "06:30",
+          "closing": "19:30",
           "note": null
         },
         {
           "day_TimePeriod": "Friday",
-          "is24_7": true,
+          "is24_7": false,
           "closed": false,
-          "opening": "",
-          "closing": "",
+          "opening": "06:30",
+          "closing": "19:30",
           "note": null
         },
         {
           "day_TimePeriod": "Saturday",
-          "is24_7": true,
-          "closed": false,
+          "is24_7": false,
+          "closed": true,
           "opening": "",
           "closing": "",
           "note": null
         },
         {
           "day_TimePeriod": "Sunday",
-          "is24_7": true,
-          "closed": false,
+          "is24_7": false,
+          "closed": true,
           "opening": "",
           "closing": "",
           "note": null
         },
         {
           "day_TimePeriod": "Public Holiday",
-          "is24_7": true,
-          "closed": false,
+          "is24_7": false,
+          "closed": true,
           "opening": "",
           "closing": "",
           "note": null
@@ -55289,6 +55275,7 @@
         "Daily Pass Bundles",
         "Special Event Parking",
         "Super Saver",
+        "Summer Sale",
         "Event",
         "LPR",
         "Spott Saver",
@@ -56741,7 +56728,8 @@
         "Wilson One",
         "Overnight Parking",
         "Flexi Parking",
-        "Entry height at least 2"
+        "Entry height at least 2",
+        "Summer Sale"
       ],
       "services": [
         "book a bay",
@@ -57473,6 +57461,7 @@
         "Daily Pass Bundles",
         "Melbourne Train Delays",
         "Super Saver",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -58225,7 +58214,7 @@
         "Entry height at least 2",
         "Disabled Parking",
         "Daily Pass Bundles",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -59245,6 +59234,7 @@
         "Flexi Parking",
         "Entry height at least 2",
         "Disabled Parking",
+        "Summer Sale",
         "RISING"
       ],
       "services": [
@@ -59480,6 +59470,7 @@
         "Flexi Parking",
         "Daily Pass Bundles",
         "Melbourne Train Delays",
+        "Summer Sale",
         "RISING",
         "LPR",
         "Spott Saver",
@@ -60143,7 +60134,7 @@
         "Wilson One",
         "Flexi Parking",
         "Daily Pass Bundles",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -60586,7 +60577,8 @@
         "Wilson One",
         "Overnight Parking",
         "Flexi Parking",
-        "Daily Pass Bundles"
+        "Daily Pass Bundles",
+        "Summer Sale"
       ],
       "services": [
         "book a bay",
@@ -61112,6 +61104,7 @@
         "Flexi Parking",
         "Epark",
         "Daily Pass Bundles",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -61516,6 +61509,7 @@
         "Melbourne Train Delays",
         "Special Event Parking",
         "Festive",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -61738,6 +61732,7 @@
         "Flexi Parking",
         "Entry height at least 2",
         "Daily Pass Bundles",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -61959,6 +61954,7 @@
         "Flexi Parking",
         "Daily Pass Bundles",
         "Special Event Parking",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -62183,8 +62179,8 @@
         "Melbourne Train Delays",
         "Special Event Parking",
         "EV Charging",
+        "Summer Sale",
         "RISING",
-        "Elevate",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -62873,7 +62869,7 @@
         "Daily Pass Bundles",
         "Special Event Parking",
         "Festive",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -63297,6 +63293,7 @@
         "Flexi Parking",
         "Daily Pass Bundles",
         "Special Event Parking",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -63873,7 +63870,7 @@
         "Book a Bay",
         "Wilson One",
         "Daily Pass Bundles",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -64078,7 +64075,7 @@
         "Overnight Parking",
         "Flexi Parking",
         "Entry height at least 2",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -64660,6 +64657,7 @@
         "Wilson One",
         "Flexi Parking",
         "Daily Pass Bundles",
+        "Summer Sale",
         "Grand Prix",
         "LPR",
         "Spott"
@@ -64890,7 +64888,7 @@
         "Entry height at least 2",
         "Disabled Parking",
         "Daily Pass Bundles",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -70349,7 +70347,7 @@
         "Wilson One",
         "Flexi Parking",
         "Special Event Parking",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Riverfire",
         "Spott Saver",
@@ -71399,6 +71397,7 @@
         "Book a Bay",
         "Flexi Parking",
         "Daily Pass Bundles",
+        "Summer Sale",
         "LPR",
         "Riverfire",
         "Spott"
@@ -71596,8 +71595,8 @@
         "Entry height at least 2",
         "Daily Pass Bundles",
         "Special Event Parking",
+        "Summer Sale",
         "Dine BNE",
-        "Elevate",
         "LPR",
         "Riverfire",
         "Spott Saver",
@@ -72520,7 +72519,7 @@
         "Flexi Parking",
         "Daily Pass Bundles",
         "Special Event Parking",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Riverfire",
         "Spott Saver",
@@ -73099,7 +73098,7 @@
         "Flexi Parking",
         "Daily Pass Bundles",
         "Special Event Parking",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Riverfire",
         "Spott Saver",
@@ -73626,6 +73625,7 @@
         "Overnight Parking",
         "Flexi Parking",
         "Special Event Parking",
+        "Summer Sale",
         "Dine BNE",
         "Riverfire"
       ],
@@ -73840,6 +73840,7 @@
         "Wilson One",
         "Overnight Parking",
         "Entry height at least 2",
+        "Summer Sale",
         "LPR",
         "Riverfire",
         "Spott Saver",
@@ -81235,6 +81236,7 @@
         "Disabled Parking",
         "Daily Pass Bundles",
         "Special Event Parking",
+        "Summer Sale",
         "Illuminate",
         "Adelaide Christmas Pageant",
         "LPR",
@@ -89063,7 +89065,7 @@
       "costCenter": 1006199,
       "direction": "Entry to the car park via Bennett Street\n<br>Motorbike parking must be paid for using the Bennett St - Motorbike parking location</br>\n\n",
       "heightRestriction": 2.1,
-      "information": "<p>Wilson Parking offer affordable parking at the Bennett Street Car Park which is located at 6-8 Bennett Street, East Perth. This undercover car park is open 7 days and offers convenient parking for Langley Park and WACA Events. Offering casual Hourly, Early Bird, Online Flexi Saver, Night and Weekend parking, or permanent monthly parking for regular parkers, the Bennett St car park will meet all your East Perth parking needs.&nbsp;</p>\n<p>Enjoy unlimited 24/7 access to the car park when you subscribe to monthly parking, or pay as you go on one monthly invoice when you access the car park with your Wilson Parking Card.&nbsp;</p>",
+      "information": "<p>Wilson Parking offer affordable parking at the Bennett Street Car Park which is located at 6-8 Bennett Street, East Perth. This undercover car park is open 7 days and offers convenient parking for Langley Park and WACA Events. Offering casual Hourly, Early Bird, Online Flexi Saver, Night and Weekend parking, or permanent monthly parking for regular parkers, the Bennett St car park will meet all your East Perth parking needs.&nbsp;</p>\n<p>Enjoy unlimited access to the car park during the operational hours when you subscribe to monthly parking, or pay as you go on one monthly invoice when you access the car park with your Wilson Parking Card.&nbsp;</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 451,
@@ -90288,7 +90290,7 @@
           "notes": "<p>Rates apply per exit, per day</p>",
           "rates": [
             {
-              "timeSpan": "0.0 - 2.0 + hrs",
+              "timeSpan": "Flat Rate",
               "price": 15.0
             }
           ]
@@ -90584,7 +90586,7 @@
         "Wilson One",
         "Flexi Parking",
         "Disabled Parking",
-        "Elevate",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -91202,6 +91204,7 @@
         "Flexi Parking",
         "Disabled Parking",
         "Daily Pass Bundles",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -91837,7 +91840,7 @@
       "carParkPhoto": "/contentassets/b1215f9e49944daf9548bb4da8dd838f/per073.jpg",
       "category": "",
       "costCenter": 1006073,
-      "direction": "Entry from Stirling St (southbound) .</br>\n\nPlease note this car park will be Pay By App only effective 9th Nov.\n\n\n",
+      "direction": "Entry from Stirling St (southbound) .</br>\n\n\n\n\n",
       "heightRestriction": 2.1,
       "information": "<p>Wilson Parking offer affordable parking at 22 Stirling St Car Park, located at 22 Stirling St, Perth. This car park is open 7 days, closing at 8pm, and has two convenient entries, on Stirling St (southbound) or Pier St opposite the railway crossing. Over height parking available up to 3m from Pier St Entry. Nearby to Children's Court of Western Australia, Royal Perth Hospital, and many other local restaurants and hotels, this&nbsp;undercover car park provides parking options for workers and visitors to the area. Offering casual Hourly and Weekend Parking when you pay with the Wilson Parking App, the 22 Stirling St Car Park will meet all of your parking needs.</p>\n<p>Download the Wilson Parking App to easily pay for your parking from your phone.</p>",
       "isWilsonOne": false,
@@ -92569,6 +92572,7 @@
         "Weekend Parking",
         "Book a Bay",
         "Wilson One",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -93000,7 +93004,7 @@
       "costCenter": 1006226,
       "direction": "Entry off The Esplanade",
       "heightRestriction": 1.95,
-      "information": "<p><span style=\"color: #ff1e25;\"><em><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>3pm on the 31st December 2026</strong> until <strong>2am on 1st January 2027.<br /><br /></strong></em></span>Wilson Parking offer affordable parking at 40 The Esplanade Car Park, located at 40 The Esplanade Perth. Open Monday - Friday, this undercover car park provides convenient parking for Elizabeth Quay, Barrack Square &amp; The Bell Tower. Offering casual Hourly Parking options, and the convenience of pay as you go when you use the Wilson Parking card to access the car park, the 40 The Esplanade Car Park will meet all your parking needs.</p>\n<p>&nbsp;</p>",
+      "information": "<p><span style=\"color: #ff1e25;\"><em><strong>Notice: </strong>The car park will be closed from <strong>24th</strong> Dec till <strong>3rd Jan&nbsp;</strong><strong><br /><br /></strong></em></span>Wilson Parking offer affordable parking at 40 The Esplanade Car Park, located at 40 The Esplanade Perth. Open Monday - Friday, this undercover car park provides convenient parking for Elizabeth Quay, Barrack Square &amp; The Bell Tower. Offering casual Hourly Parking options, and the convenience of pay as you go when you use the Wilson Parking card to access the car park, the 40 The Esplanade Car Park will meet all your parking needs.</p>\n<p>&nbsp;</p>",
       "isWilsonOne": true,
       "spottIsAvailable": false,
       "legacyID": 519,
@@ -94867,6 +94871,7 @@
         "Book a Bay",
         "Wilson One",
         "Disabled Parking",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -96054,6 +96059,7 @@
         "Entry height at least 2",
         "Disabled Parking",
         "Daily Pass Bundles",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -96970,6 +96976,7 @@
         "Entry height at least 2",
         "Daily Pass Bundles",
         "EV Charging",
+        "Summer Sale",
         "LPR",
         "Spott"
       ],
@@ -98237,7 +98244,8 @@
         "Flexi Parking",
         "Entry height at least 2",
         "Disabled Parking",
-        "Daily Pass Bundles"
+        "Daily Pass Bundles",
+        "Summer Sale"
       ],
       "services": [
         "book a bay",
