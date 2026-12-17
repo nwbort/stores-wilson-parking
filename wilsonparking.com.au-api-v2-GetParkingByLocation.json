@@ -15447,7 +15447,7 @@
             },
             {
               "timeSpan": "Overnight, add an addtional charge of",
-              "price": 30.0
+              "price": 45.0
             }
           ]
         }
@@ -59965,7 +59965,7 @@
             },
             {
               "timeSpan": "3.0 - 4.0 hrs",
-              "price": 70.0
+              "price": 72.0
             },
             {
               "timeSpan": "4.0 + hrs",
@@ -62644,6 +62644,14 @@
         },
         {
           "day_TimePeriod": "Sunday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "6:00",
+          "closing": "00:00",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Public Holiday",
           "is24_7": false,
           "closed": false,
           "opening": "6:00",
@@ -81809,6 +81817,14 @@
         },
         {
           "day_TimePeriod": "Sunday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "09:45",
+          "closing": "18:00",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Public Holiday",
           "is24_7": false,
           "closed": false,
           "opening": "09:45",
