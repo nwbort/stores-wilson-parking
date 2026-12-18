@@ -11681,7 +11681,9 @@
       "carParkFeature": [
         "Night Parking",
         "Weekend Parking",
-        "Disabled Parking"
+        "Disabled Parking",
+        "LPR",
+        "Spott"
       ],
       "services": [
         "disabled parking"
@@ -11695,7 +11697,7 @@
       "heightRestriction": 2.1,
       "information": "<p><span style=\"color: #ff1e25;\">All discount cards have been sold out for 2026. Please apply next year.</span></p>\n<p>Offering affordable and secure parking, the University of Technology Sydney Car Park is located on Thomas St in Ultimo. Open Monday - Sunday, this car park is close to TAFE, Chinatown, Central Park, Central Station and many Sydney CBD businesses and cafes.</p>\n<p>With casual hourly rates and special discounts for students at staff at UTS, the University of Technology Car Park will meet all your parking needs.</p>",
       "isWilsonOne": false,
-      "spottIsAvailable": false,
+      "spottIsAvailable": true,
       "legacyID": 5002510,
       "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
@@ -11868,7 +11870,7 @@
         "evChargerIsAvailable": false,
         "evChargerIconLabel": "EV Charging",
         "evChargerIcon": "/siteassets/parking-stock-images/icons/web-elec_vehicle_charge2x.png",
-        "spottIsAvailable": false,
+        "spottIsAvailable": true,
         "spottIconLabel": "Spott",
         "spottIcon": "/siteassets/parking-stock-images/icons/spott_pin_drop_green_150px.png",
         "additionalServices": []
@@ -51402,184 +51404,6 @@
       "featuredIndex": 0
     },
     {
-      "name": "Gold Coast Institute of TAFE - Southport Campus Car Park",
-      "bookText": null,
-      "canBookABay": false,
-      "selectedFeatures": "",
-      "carParkFeature": [],
-      "services": [],
-      "carParkName": "Gold Coast Institute of TAFE - Southport Campus Car Park",
-      "carParkNumber": 4109,
-      "carParkPhoto": null,
-      "category": "",
-      "costCenter": 1004109,
-      "direction": null,
-      "heightRestriction": 2.0,
-      "information": "<p>Wilson Parking offer affordable and secure parking at Gold Coast Institute of TAFE - Southport Campus Car Park, located at 91-99 Scarborough Street, Southport. Offering Hourly parking, the Gold Coast Institute of TAFE - Southport Campus Car Park will meet all of your parking needs.<br /><br />Student Parking also available for students at TAFE - Southport Campus.</p>",
-      "isWilsonOne": false,
-      "spottIsAvailable": false,
-      "legacyID": 293,
-      "monthlyParkingServiceIsAvailable": false,
-      "evChargerIsAvailable": false,
-      "disabledParkingIsAvailable": false,
-      "phoneNumber": "(07) 5531 4625",
-      "products": [],
-      "staticMapPhoto": null,
-      "streetViewHeading": "64.37057137015861",
-      "streetViewLocation": "https://www.google.com/maps/@?api=1&map_action=pano&pano=n47d1hjjoUHVo4JbC1IQFw&viewpoint=-27.96693777052505,153.4139234949319&heading=64.37057137015861&pitch=-0.25523423461019945",
-      "rates": [
-        {
-          "rateType": "Hourly",
-          "notes": null,
-          "rates": [
-            {
-              "timeSpan": "0.0 - 1.0 hr",
-              "price": 2.5
-            },
-            {
-              "timeSpan": "1.0 - 2.0 hrs",
-              "price": 5.0
-            },
-            {
-              "timeSpan": "2.0 - 3.0 hrs",
-              "price": 7.5
-            },
-            {
-              "timeSpan": "3.0 + hrs",
-              "price": 10.0
-            }
-          ]
-        },
-        {
-          "rateType": "Validated Rate",
-          "notes": "<p>Students pay a maximum of $3.30 per day after 1 hour.</p>",
-          "rates": [
-            {
-              "timeSpan": "Students 1 hr+",
-              "price": 3.3
-            }
-          ]
-        }
-      ],
-      "fromText": "From",
-      "fromPrice": "2.5",
-      "location": {
-        "longitude": 153.41392278671265,
-        "latitude": -27.966270943861343,
-        "zoom": 13,
-        "address": "91-99 Scarborough Street, Southport",
-        "region": {
-          "name": "Southport",
-          "longitude": 153.41813878971152,
-          "latitude": -27.973912468682173,
-          "status": "",
-          "state": {
-            "name": "Queensland",
-            "abbreviation": "QLD",
-            "country": "Australia",
-            "longitude": 153.029420017695,
-            "latitude": -27.46777640825,
-            "status": ""
-          }
-        }
-      },
-      "openingTimes": [
-        {
-          "day_TimePeriod": "Monday",
-          "is24_7": false,
-          "closed": false,
-          "opening": "06:30",
-          "closing": "21:00",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Tuesday",
-          "is24_7": false,
-          "closed": false,
-          "opening": "06:30",
-          "closing": "21:00",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Wednesday",
-          "is24_7": false,
-          "closed": false,
-          "opening": "06:30",
-          "closing": "21:00",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Thursday",
-          "is24_7": false,
-          "closed": false,
-          "opening": "06:30",
-          "closing": "21:00",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Friday",
-          "is24_7": false,
-          "closed": false,
-          "opening": "06:30",
-          "closing": "21:00",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Saturday",
-          "is24_7": false,
-          "closed": true,
-          "opening": "",
-          "closing": "",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Sunday",
-          "is24_7": false,
-          "closed": true,
-          "opening": "",
-          "closing": "",
-          "note": null
-        },
-        {
-          "day_TimePeriod": "Public Holiday",
-          "is24_7": false,
-          "closed": true,
-          "opening": "",
-          "closing": "",
-          "note": null
-        }
-      ],
-      "url": "/parking-locations/queensland/southport/gold-coast-institute-of-tafe-southport-campus-car-park/",
-      "serviceConfiguration": {
-        "canBookABay": false,
-        "bookABayIconLabel": "Prepay Online",
-        "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": false,
-        "monthlyParkingIconLabel": "Monthly Subscription",
-        "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
-        "isWilsonOne": false,
-        "wilsonOneIconLabel": "Parking Card",
-        "wilsonOneIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_wilson_card.svg",
-        "disabledParkingIsAvailable": false,
-        "disabledParkingIconLabel": "Disabled Parking",
-        "disabledParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_disabled_parking.svg",
-        "evChargerIsAvailable": false,
-        "evChargerIconLabel": "EV Charging",
-        "evChargerIcon": "/siteassets/parking-stock-images/icons/web-elec_vehicle_charge2x.png",
-        "spottIsAvailable": false,
-        "spottIconLabel": "Spott",
-        "spottIcon": "/siteassets/parking-stock-images/icons/spott_pin_drop_green_150px.png",
-        "additionalServices": []
-      },
-      "state": "QLD",
-      "imgUrl": "/siteassets/parking-stock-images/driving-couple-2000x1310px.jpg",
-      "price": "",
-      "status": "",
-      "cpmsCarparkCode": null,
-      "externalCarParkInfo": null,
-      "featuredIndex": 0
-    },
-    {
       "name": "121 Scarborough Street",
       "bookText": null,
       "canBookABay": false,
@@ -58851,7 +58675,7 @@
       "costCenter": 1003250,
       "direction": "Entry via Russell St (Extension) or off Batman Ave (at Tennis Centre)\nOn event dates and busy periods, please use the Batman Ave Exit from Level 1 and allow additional time to exit. ",
       "heightRestriction": 2.1,
-      "information": "<p><em style=\"color: #ff1e25;\"><em><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>4pm on the 31st December 2026</strong> until <strong>4am on 1st January 2027.<br /><br /></strong></em></em><span style=\"color: #ff1e25;\"><strong><strong><u>Event Dates December 2026<br /></u></strong></strong>27th from 10am</span><br /><span style=\"color: #ff1e25;\">18th, 19th, 29th from 4pm</span><br /><span style=\"color: #ff1e25;\">25th, 26th, 28th Public Holidays</span><br /><span style=\"color: #ff1e25;\">Event rates will apply.</span><br /><em><span style=\"color: #ff1e25;\">On event dates, please allow additional time to exit.</span></em><span style=\"color: #ff1e25;\"><strong><br /><br /></strong></span>Wilson Parking offers affordable &amp; secure parking at Federation Square Car Park, located on Russell St (Extension) in the Melbourne CBD. This car park is nearby to many popular attractions, including Federation Square, Flinders St Station, Birrarung Marr, Rod Laver Arena and Melbourne Park. Offering Casual, Early Bird, Hourly, Night and Weekend parking, with exclusive discounts when you prepay online, the Federation Square Car Park will meet all of your parking needs.</p>\n<p><span style=\"color: #000000;\"><strong>On event dates and busy periods, please use the Batman Avenue Exit from Level 1 and allow additional time to exit.</strong></span></p>\n<p>Download the Wilson Parking App to plan your journey and access exclusive discounts when you prepay online; pay as you go with one convenient monthly invoice when you use your Wilson Parking Card; enjoy 24/7 unlimited access when you subscribe to Monthly Parking; or just drive up to pay with a credit card at the car park.</p>",
+      "information": "<p><em style=\"color: #ff1e25;\"><em><strong>Notice: New Years Eve 2026&nbsp;</strong>&ndash; Road Closures will be in affect from <strong>4pm on the 31st December 2026</strong> until <strong>4am on 1st January 2027.<br /><br /></strong></em></em><span style=\"color: #ff1e25;\"><strong><strong><u>Event Dates December 2026<br /></u></strong></strong>27th from<strong> 10am</strong> /&nbsp;18th, 19th, 29th from<strong> 4pm</strong></span><br /><span style=\"color: #ff1e25;\"><strong><u>Event Dates January 2027<br /></u></strong>3rd, 4th, 7th, 10th - 15th&nbsp;from <strong>4pm&nbsp;</strong>/&nbsp;16th&nbsp;from <strong>6am</strong><br />17th&nbsp;- 25th, 27th&nbsp;- 31st&nbsp;from <strong>10am</strong><br />25th, 26th, 28th <strong>Public Holidays<br /></strong></span><span style=\"color: #ff1e25;\">Event rates will apply.<br /></span><em><span style=\"color: #ff1e25;\">On event dates, please allow additional time to exit.<br /></span></em><br />Wilson Parking offers affordable &amp; secure parking at Federation Square Car Park, located on Russell St (Extension) in the Melbourne CBD. This car park is nearby to many popular attractions, including Federation Square, Flinders St Station, Birrarung Marr, Rod Laver Arena and Melbourne Park. Offering Casual, Early Bird, Hourly, Night and Weekend parking, with exclusive discounts when you prepay online, the Federation Square Car Park will meet all of your parking needs.</p>\n<p><span style=\"color: #000000;\"><strong>On event dates and busy periods, please use the Batman Avenue Exit from Level 1 and allow additional time to exit.</strong></span></p>\n<p>Download the Wilson Parking App to plan your journey and access exclusive discounts when you prepay online; pay as you go with one convenient monthly invoice when you use your Wilson Parking Card; enjoy 24/7 unlimited access when you subscribe to Monthly Parking; or just drive up to pay with a credit card at the car park.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 94,
