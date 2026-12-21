@@ -5030,23 +5030,23 @@
           "rates": [
             {
               "timeSpan": "0.0 - 1.0 hr",
-              "price": 13.0
+              "price": 12.0
             },
             {
               "timeSpan": "1.0 - 2.0 hrs",
-              "price": 26.0
+              "price": 24.0
             },
             {
               "timeSpan": "2.0 - 3.0 hrs",
-              "price": 39.0
+              "price": 36.0
             },
             {
               "timeSpan": "3.0 - 4.0 hrs",
-              "price": 52.0
+              "price": 48.0
             },
             {
               "timeSpan": "4.0 + hrs",
-              "price": 65.0
+              "price": 60.0
             }
           ]
         },
@@ -13136,95 +13136,6 @@
       "featuredIndex": 0
     },
     {
-      "name": "75 Miller St Car Park",
-      "bookText": null,
-      "canBookABay": false,
-      "selectedFeatures": "",
-      "carParkFeature": [],
-      "services": [],
-      "carParkName": "75 Miller St Car Park",
-      "carParkNumber": 2408,
-      "carParkPhoto": null,
-      "category": "",
-      "costCenter": 1002408,
-      "direction": "Entry via Gas Lane",
-      "heightRestriction": 1.9,
-      "information": "<p>Wilson Parking offer affordable &amp; secure Monthly parking at 75 Miller St Car Park, located at Gas Lane, North Sydney.</p>\n<p>With convenient access to nearby North Sydney businesses, including Greenwood Plaza and North Sydney Station, the 75 Miller St Car Park will meet all you permanent parking needs.</p>\n<p>This car park is monthly parking only.&nbsp;</p>",
-      "isWilsonOne": false,
-      "spottIsAvailable": false,
-      "legacyID": 2408,
-      "monthlyParkingServiceIsAvailable": false,
-      "evChargerIsAvailable": false,
-      "disabledParkingIsAvailable": false,
-      "phoneNumber": "1800 PARKING (1800 727 546)",
-      "products": [],
-      "staticMapPhoto": null,
-      "streetViewHeading": null,
-      "streetViewLocation": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jOQOETRMq2HlW756BkYrqw&viewpoint=-33.840334765041064,151.20695335571827&heading=63.63171562704164&pitch=-6.6497074466711865&zoom=1.0000000000000002",
-      "rates": [],
-      "fromText": "",
-      "fromPrice": "",
-      "location": {
-        "longitude": 151.20678712653,
-        "latitude": -33.8402257381351,
-        "zoom": 13,
-        "address": "75 Miller Street, North Sydney",
-        "region": {
-          "name": "CBD Sydney North Sydney",
-          "longitude": 151.20852470397949,
-          "latitude": -33.836352884434994,
-          "status": "",
-          "state": {
-            "name": "New South Wales",
-            "abbreviation": "NSW",
-            "country": "Australia",
-            "longitude": 151.207430362701,
-            "latitude": -33.8662642500823,
-            "status": ""
-          }
-        }
-      },
-      "openingTimes": [
-        {
-          "day_TimePeriod": "Monthly",
-          "is24_7": true,
-          "closed": false,
-          "opening": "",
-          "closing": "",
-          "note": null
-        }
-      ],
-      "url": "/parking-locations/new-south-wales/north-sydney/75-miller-st-car-park/",
-      "serviceConfiguration": {
-        "canBookABay": false,
-        "bookABayIconLabel": "Prepay Online",
-        "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": false,
-        "monthlyParkingIconLabel": "Monthly Subscription",
-        "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
-        "isWilsonOne": false,
-        "wilsonOneIconLabel": "Parking Card",
-        "wilsonOneIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_wilson_card.svg",
-        "disabledParkingIsAvailable": false,
-        "disabledParkingIconLabel": "Disabled Parking",
-        "disabledParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_disabled_parking.svg",
-        "evChargerIsAvailable": false,
-        "evChargerIconLabel": "EV Charging",
-        "evChargerIcon": "/siteassets/parking-stock-images/icons/web-elec_vehicle_charge2x.png",
-        "spottIsAvailable": false,
-        "spottIconLabel": "Spott",
-        "spottIcon": "/siteassets/parking-stock-images/icons/spott_pin_drop_green_150px.png",
-        "additionalServices": []
-      },
-      "state": "NSW",
-      "imgUrl": "/siteassets/parking-stock-images/driving-couple-2000x1310px.jpg",
-      "price": "",
-      "status": "",
-      "cpmsCarparkCode": null,
-      "externalCarParkInfo": null,
-      "featuredIndex": 0
-    },
-    {
       "name": "33 Cross St Car Park",
       "bookText": null,
       "canBookABay": true,
@@ -17710,7 +17621,7 @@
         "disabled parking"
       ],
       "carParkName": "The Albany Crows Nest",
-      "carParkNumber": 5002116,
+      "carParkNumber": 9116,
       "carParkPhoto": null,
       "category": "",
       "costCenter": 5002116,
@@ -42360,7 +42271,7 @@
             },
             {
               "timeSpan": "3.0 - 24.0 hrs",
-              "price": 17.0
+              "price": 18.0
             }
           ]
         }
@@ -61410,7 +61321,7 @@
           "rates": [
             {
               "timeSpan": "Sat, Sun & Public Holiday varies from $23.00 - $26.00, depending on demand",
-              "price": 26.0
+              "price": 30.0
             }
           ]
         }
@@ -80367,6 +80278,203 @@
       "featuredIndex": 0
     },
     {
+      "name": "Salvation Army Pirie Street",
+      "bookText": null,
+      "canBookABay": true,
+      "selectedFeatures": "",
+      "carParkFeature": [
+        "Weekend Parking",
+        "Book a Bay",
+        "Flexi Parking",
+        "LPR",
+        "Elevate Only",
+        "Spott"
+      ],
+      "services": [
+        "book a bay"
+      ],
+      "carParkName": "Salvation Army Pirie Street",
+      "carParkNumber": 5181,
+      "carParkPhoto": null,
+      "category": "",
+      "costCenter": 1005181,
+      "direction": "Entry via 277 Pirie St, Adelaide",
+      "heightRestriction": 2.0,
+      "information": "<p>Wilson Parking offer reliable and convenient parking at Salvation Army Car Park located at 277 Pirie Street, Adelaide. Nearby to Rundle Mall, Adelaide Town Hall and offering Hourly and Weekend parking, the Salvation Army Pirie Street Car Park will meet all of your parking needs.</p>\n<p>&nbsp;</p>",
+      "isWilsonOne": false,
+      "spottIsAvailable": true,
+      "legacyID": 5181,
+      "monthlyParkingServiceIsAvailable": false,
+      "evChargerIsAvailable": false,
+      "disabledParkingIsAvailable": false,
+      "phoneNumber": "1800 PARKING (1800 727 546)",
+      "products": [],
+      "staticMapPhoto": null,
+      "streetViewHeading": null,
+      "streetViewLocation": "https://www.google.com/maps/@?api=1&map_action=pano&pano=joLeqm_0n15mXBsuZ0V5Yg&viewpoint=-34.92526472519271,138.60995908890598&heading=206.54766691238325&pitch=-12.231232787623767&zoom=0.9999999999999997",
+      "rates": [
+        {
+          "rateType": "Hourly",
+          "notes": "<p>Monday - Friday</p>",
+          "rates": [
+            {
+              "timeSpan": "0.0 - 1.0 hrs",
+              "price": 6.0
+            },
+            {
+              "timeSpan": "1.0 - 2.0 hrs",
+              "price": 12.0
+            },
+            {
+              "timeSpan": "2.0 - 3.0 hrs",
+              "price": 18.0
+            },
+            {
+              "timeSpan": "3.0 + hrs",
+              "price": 20.0
+            }
+          ]
+        },
+        {
+          "rateType": "Night",
+          "notes": "<p>Entry after 4pm - exit before 8pm</p>",
+          "rates": [
+            {
+              "timeSpan": "Night",
+              "price": 5.0
+            }
+          ]
+        },
+        {
+          "rateType": "Weekend",
+          "notes": "<p>Flat rate per exit, per day.</p>\n<div class=\"\" data-block=\"true\" data-editor=\"2ql24\" data-offset-key=\"1akcde78-0-0\">\n<div class=\"public-DraftStyleDefault-block public-DraftStyleDefault-ltr\" data-offset-key=\"1akcde78-0-0\"><span data-offset-key=\"1akcde78-0-0\">Online rate shown includes platform fee.</span></div>\n</div>\n<div class=\"\" data-block=\"true\" data-editor=\"2ql24\" data-offset-key=\"8pskg444-0-0\">\n<div class=\"public-DraftStyleDefault-block public-DraftStyleDefault-ltr\" data-offset-key=\"8pskg444-0-0\"><span data-offset-key=\"8pskg444-0-0\">Click the <strong>Prepay Now</strong> link below to get started.</span></div>\n</div>",
+          "rates": [
+            {
+              "timeSpan": "Weekend (Sat or Sun)",
+              "price": 8.0
+            }
+          ]
+        }
+      ],
+      "fromText": "From",
+      "fromPrice": "5",
+      "location": {
+        "longitude": 138.61018562981,
+        "latitude": -34.9252365084696,
+        "zoom": 13,
+        "address": "277 Pirie St, Adelaide SA",
+        "region": {
+          "name": "Adelaide CBD",
+          "longitude": 138.6000394821167,
+          "latitude": -34.923941522692786,
+          "status": "",
+          "state": {
+            "name": "South Australia",
+            "abbreviation": "SA",
+            "country": "Australia",
+            "longitude": 138.600039482117,
+            "latitude": -34.9239415226928,
+            "status": ""
+          }
+        }
+      },
+      "openingTimes": [
+        {
+          "day_TimePeriod": "Monday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "06:00",
+          "closing": "20:00",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Tuesday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "06:00",
+          "closing": "20:00",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Wednesday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "06:00",
+          "closing": "20:00",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Thursday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "06:00",
+          "closing": "20:00",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Friday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "06:00",
+          "closing": "20:00",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Saturday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "06:00",
+          "closing": "20:00",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Sunday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "06:00",
+          "closing": "20:00",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Public Holiday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "06:00",
+          "closing": "20:00",
+          "note": null
+        }
+      ],
+      "url": "/parking-locations/south-australia/adelaide-cbd/salvation-army-pirie-street/",
+      "serviceConfiguration": {
+        "canBookABay": true,
+        "bookABayIconLabel": "Prepay Online",
+        "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
+        "monthlyParkingServiceIsAvailable": false,
+        "monthlyParkingIconLabel": "Monthly Subscription",
+        "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
+        "isWilsonOne": false,
+        "wilsonOneIconLabel": "Parking Card",
+        "wilsonOneIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_wilson_card.svg",
+        "disabledParkingIsAvailable": false,
+        "disabledParkingIconLabel": "Disabled Parking",
+        "disabledParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_disabled_parking.svg",
+        "evChargerIsAvailable": false,
+        "evChargerIconLabel": "EV Charging",
+        "evChargerIcon": "/siteassets/parking-stock-images/icons/web-elec_vehicle_charge2x.png",
+        "spottIsAvailable": true,
+        "spottIconLabel": "Spott",
+        "spottIcon": "/siteassets/parking-stock-images/icons/spott_pin_drop_green_150px.png",
+        "additionalServices": []
+      },
+      "state": "SA",
+      "imgUrl": "/siteassets/parking-stock-images/driving-couple-2000x1310px.jpg",
+      "price": "",
+      "status": "",
+      "cpmsCarparkCode": null,
+      "externalCarParkInfo": null,
+      "featuredIndex": 0
+    },
+    {
       "name": "229 Flinders St (CBC) Car Park",
       "bookText": null,
       "canBookABay": true,
@@ -90847,7 +90955,7 @@
       "rates": [
         {
           "rateType": "Hourly",
-          "notes": "<p>Rates apply Monday - Sunday</p>\n<p>*Online rate only available when purchasing through the Wilson Parking App. Online rates includes platform fee.</p>\n<p><a href=\"/link/b11572aac6f5449bbe92ce0815b91273.aspx\">Click here</a> to download the Wilson Parking App.</p>",
+          "notes": "<p>Rates apply Monday - Friday</p>\n<p>*Online rate only available when purchasing through the Wilson Parking App. Online rates includes platform fee.</p>\n<p><a href=\"/link/b11572aac6f5449bbe92ce0815b91273.aspx\">Click here</a> to download the Wilson Parking App.</p>",
           "rates": [
             {
               "timeSpan": "0.0 - 1.0 hr",
@@ -94506,7 +94614,7 @@
       "carParkPhoto": "/contentassets/811a0e785cd7426680280998c5e8b5db/per097c.jpg",
       "category": "",
       "costCenter": 1006097,
-      "direction": "Entry from St Georges Terrace (Eastbound), just before William Street, below Central Park Offices.\n</br></br>Dear Customers, </br>\n</br></br>Due to Christmas Pageant Road closures the car park will not be accessible on 5th December from 3pm to 10:30pm.</br>\n\n",
+      "direction": "Entry from St Georges Terrace (Eastbound), just before William Street, below Central Park Offices.\n</br></br>Dear Customers, </br>\n</br></br>Car Park is scheduled for high pressure cleaning between 11PM to 7AM from 28th Dec till 31st Dec.  </br>\n\n",
       "heightRestriction": 1.95,
       "information": "<p>Wilson Parking offer affordable parking at Central Park Car Park, located at 152-158 St Georges Terrace, Perth. Open 7 days until late, this car park is ideally located for visitors to the Central Park Offices, Hay St Mall, Murray St Mall and surrounding Perth businesses, including the Apple Store an dOffice Works. Offering casual Hourly, Online Early Bird, Night and Weekend Parking as well as exclusive discounts available when you prepay online or with the Wilson Parking App, the Central Park Car Park will meet all of your parking needs.</p>\n<p>Entry to the car park is on St Georges Terrace, travelling Eastbound, just before William St, below Central Park Offices.</p>\n<p>Download the Wilson Parking App to prepay your parking in advance and access exclusive discounts, or simply drive up and pay with your credit card, pay as you go with a Wilson Parking card, or enjoy unlimited access during the operational hours of the car park when you subscribe to Monthly Parking.</p>",
       "isWilsonOne": true,
@@ -96836,7 +96944,7 @@
       "carParkPhoto": null,
       "category": "",
       "costCenter": 1006053,
-      "direction": "</br></br>Dear Customers, </br>\n\n</br></br>Due to Christmas Pageant Road closures the car park will not be accessible on 5th December from 7am to 7pm.</br>",
+      "direction": "</br></br>Dear Customers, </br>\n\n</br></br>Drive Up Early Bird & Spott Saver parking ends on 18th Jan. Download Wilson Parking app to enjoy discounted day parking.</br>",
       "heightRestriction": 2.1,
       "information": "<p>Wilson Parking offer affordable parking at QV1 Car Park, located at 489 Murray Street, Perth. Open 7 days until late, this car park is ideally located for visitors to the QV1 Offices and surrounding Perth businesses. Offering casual Hourly, Online Early Bird, Night and Weekend Parking as well as exclusive discounts available when you prepay online or with the Wilson Parking App, the QV1 Car Park will meet all of your parking needs.</p>\n<p>Entry to the car park is on Murray Street.</p>\n<p>Download the Wilson Parking App to prepay your parking in advance and access exclusive discounts, or simply drive up and pay with your credit card, pay as you go with a Wilson Parking card, or enjoy unlimited access during the operational hours of the car park when you subscribe to Monthly Parking.</p>",
       "isWilsonOne": true,
