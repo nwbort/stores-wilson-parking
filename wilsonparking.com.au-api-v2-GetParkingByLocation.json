@@ -17615,7 +17615,9 @@
       "selectedFeatures": "",
       "carParkFeature": [
         "Entry height at least 2",
-        "Disabled Parking"
+        "Disabled Parking",
+        "LPR",
+        "Spott"
       ],
       "services": [
         "disabled parking"
@@ -17629,7 +17631,7 @@
       "heightRestriction": 2.2,
       "information": "<p>The Albany Crows Nest Car Park offers affordable parking at 101 -110 Willoughy Rd, Crows Nest in Sydney's Lower North Shore. Open until midnight, 7 days a week, this car park provides parking for Coles Crows Nest and other surrounding businesses.&nbsp;</p>\n<p>Offering discounted Early Bird parking, and casual Hourly rates 7 days a week, with your first 2 hours free, The Albany Crows Nest Car Park will meet all your parking needs.&nbsp;</p>",
       "isWilsonOne": false,
-      "spottIsAvailable": false,
+      "spottIsAvailable": true,
       "legacyID": 5002116,
       "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
@@ -17760,7 +17762,7 @@
         "evChargerIsAvailable": false,
         "evChargerIconLabel": "EV Charging",
         "evChargerIcon": "/siteassets/parking-stock-images/icons/web-elec_vehicle_charge2x.png",
-        "spottIsAvailable": false,
+        "spottIsAvailable": true,
         "spottIconLabel": "Spott",
         "spottIcon": "/siteassets/parking-stock-images/icons/spott_pin_drop_green_150px.png",
         "additionalServices": []
@@ -60347,7 +60349,7 @@
       "costCenter": 1003392,
       "direction": "Entry via 369 Little Collins St",
       "heightRestriction": 2.4,
-      "information": "<p>Wilson Parking offer affordable &amp; secure parking at 350 Collins St Car Park, located at 369 Little Collins St&nbsp;in the heart of the CBD. Open 7 days, this undercover car park provides convenient access to nearby Collins St, Elizabeth St, Flinders Lane business areas and surrounding restaurants. Offering Hourly, Weekend and Night Parking options with exclusive discounts when you prepay online with the Wilson Parking App, the 350 Collins St Car Park will meet all your business and leisure parking needs.&nbsp;</p>",
+      "information": "<p>Wilson Parking offer affordable &amp; secure parking at 350 Collins St Car Park, located at 369 Little Collins St&nbsp;in the heart of the CBD. Open 7 days, this undercover car park provides convenient access to nearby Collins St, Elizabeth St, Flinders Lane business areas and surrounding restaurants. Offering Hourly, Weekend and Night Parking options with exclusive discounts when you prepay online with the Wilson Parking App, the 350 Collins St Car Park will meet all your business and leisure parking needs.</p>",
       "isWilsonOne": true,
       "spottIsAvailable": false,
       "legacyID": 755,
@@ -60362,7 +60364,7 @@
       "rates": [
         {
           "rateType": "Hourly",
-          "notes": "<p>Hourly rate charged from 7am daily, Monday to Friday</p>",
+          "notes": "<p>Hourly rate charged from 7am daily, Monday to Friday.</p>",
           "rates": [
             {
               "timeSpan": "0.0 - 0.5 hr",
@@ -60384,7 +60386,7 @@
         },
         {
           "rateType": "Night",
-          "notes": "<p>Entry after 4pm, exit before 7pm close<br />Hourly rate applies if conditions are not met</p>\n<p>Online rate shown includes platform fee. Click the <strong>Prepay Now</strong> link below to get started.</p>",
+          "notes": "<p>Entry after 4pm, exit before 12am (Midnight) close.<br />Hourly rate applies if conditions are not met.</p>\n<p>Online rate shown includes platform fee. Click the <strong>Prepay Now</strong> link below to get started.</p>",
           "rates": [
             {
               "timeSpan": "Mon - Fri",
@@ -60394,7 +60396,7 @@
         },
         {
           "rateType": "Weekend",
-          "notes": "<div>Sat - Entry after 7am, exit before 12am close</div>\n<p><span class=\"ql-bg-#ffffff ql-color-#212529\">Sun &amp; Public Holidays - Entry after 7am, exit before 7pm close</span></p>\n<p>Online rate shown includes platform fee. Click the <strong>Prepay Now</strong> link below to get started.</p>",
+          "notes": "<div>Sat - Entry after 7am, exit before 12am (Midnight) close.</div>\n<p><span class=\"ql-bg-#ffffff ql-color-#212529\">Sun &amp; Public Holidays - Entry after 7am, exit before 12am (Midnight) close.</span></p>\n<p>Online rate shown includes platform fee. Click the <strong>Prepay Now</strong> link below to get started.</p>",
           "rates": [
             {
               "timeSpan": "Weekend (Sat)",
@@ -60443,7 +60445,7 @@
           "is24_7": false,
           "closed": false,
           "opening": "07:00",
-          "closing": "19:00",
+          "closing": "00:00",
           "note": null
         },
         {
@@ -60451,7 +60453,7 @@
           "is24_7": false,
           "closed": false,
           "opening": "07:00",
-          "closing": "19:00",
+          "closing": "00:00",
           "note": null
         },
         {
@@ -60459,7 +60461,7 @@
           "is24_7": false,
           "closed": false,
           "opening": "07:00",
-          "closing": "19:00",
+          "closing": "00:00",
           "note": null
         },
         {
@@ -60467,7 +60469,7 @@
           "is24_7": false,
           "closed": false,
           "opening": "07:00",
-          "closing": "19:00",
+          "closing": "00:00",
           "note": null
         },
         {
@@ -60475,7 +60477,7 @@
           "is24_7": false,
           "closed": false,
           "opening": "07:00",
-          "closing": "21:00",
+          "closing": "00:00",
           "note": null
         },
         {
@@ -60491,7 +60493,7 @@
           "is24_7": false,
           "closed": false,
           "opening": "07:00",
-          "closing": "19:00",
+          "closing": "00:00",
           "note": null
         },
         {
@@ -60499,7 +60501,7 @@
           "is24_7": false,
           "closed": false,
           "opening": "07:00",
-          "closing": "19:00",
+          "closing": "00:00",
           "note": null
         }
       ],
@@ -88793,7 +88795,6 @@
       "canBookABay": true,
       "selectedFeatures": "",
       "carParkFeature": [
-        "Monthly Parking",
         "Night Parking",
         "Weekend Parking",
         "Book a Bay",
@@ -88806,7 +88807,6 @@
       "services": [
         "book a bay",
         "wilson one",
-        "monthly",
         "disabled parking"
       ],
       "carParkName": "Bennett St Car Park",
@@ -88820,7 +88820,7 @@
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 451,
-      "monthlyParkingServiceIsAvailable": true,
+      "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": true,
       "phoneNumber": "1800 PARKING (1800 727 546)",
@@ -88989,7 +88989,7 @@
         "canBookABay": true,
         "bookABayIconLabel": "Prepay Online",
         "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": true,
+        "monthlyParkingServiceIsAvailable": false,
         "monthlyParkingIconLabel": "Monthly Subscription",
         "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
         "isWilsonOne": true,
@@ -90331,7 +90331,6 @@
       "canBookABay": true,
       "selectedFeatures": "",
       "carParkFeature": [
-        "Monthly Parking",
         "Weekend Parking",
         "Book a Bay",
         "Wilson One",
@@ -90344,7 +90343,6 @@
       "services": [
         "book a bay",
         "wilson one",
-        "monthly",
         "disabled parking"
       ],
       "carParkName": "130-144 Stirling Street (Hatch) Car Park",
@@ -90358,7 +90356,7 @@
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 92,
-      "monthlyParkingServiceIsAvailable": true,
+      "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": true,
       "phoneNumber": "1800 PARKING (1800 727 546)",
@@ -90513,7 +90511,7 @@
         "canBookABay": true,
         "bookABayIconLabel": "Prepay Online",
         "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": true,
+        "monthlyParkingServiceIsAvailable": false,
         "monthlyParkingIconLabel": "Monthly Subscription",
         "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
         "isWilsonOne": true,
@@ -90947,7 +90945,6 @@
       "canBookABay": true,
       "selectedFeatures": "",
       "carParkFeature": [
-        "Monthly Parking",
         "Night Parking",
         "Weekend Parking",
         "Book a Bay",
@@ -90962,7 +90959,6 @@
       "services": [
         "book a bay",
         "wilson one",
-        "monthly",
         "disabled parking"
       ],
       "carParkName": "Citi East Car Park",
@@ -90976,7 +90972,7 @@
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 57,
-      "monthlyParkingServiceIsAvailable": true,
+      "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": true,
       "phoneNumber": "1800 PARKING (1800 727 546)",
@@ -91157,7 +91153,7 @@
         "canBookABay": true,
         "bookABayIconLabel": "Prepay Online",
         "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": true,
+        "monthlyParkingServiceIsAvailable": false,
         "monthlyParkingIconLabel": "Monthly Subscription",
         "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
         "isWilsonOne": true,
@@ -91193,7 +91189,6 @@
       "canBookABay": true,
       "selectedFeatures": "",
       "carParkFeature": [
-        "Monthly Parking",
         "Night Parking",
         "Weekend Parking",
         "Early Bird Parking",
@@ -91204,14 +91199,12 @@
         "Daily Pass Bundles",
         "Super Saver",
         "Summer Sale",
-        "Elevate",
         "LPR",
         "Spott"
       ],
       "services": [
         "book a bay",
         "wilson one",
-        "monthly",
         "disabled parking"
       ],
       "carParkName": "517 Hay Street (Kings Complex) Car Park",
@@ -91225,7 +91218,7 @@
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 100,
-      "monthlyParkingServiceIsAvailable": true,
+      "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": true,
       "phoneNumber": "1800 PARKING (1800 727 546)",
@@ -91394,7 +91387,7 @@
         "canBookABay": true,
         "bookABayIconLabel": "Prepay Online",
         "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": true,
+        "monthlyParkingServiceIsAvailable": false,
         "monthlyParkingIconLabel": "Monthly Subscription",
         "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
         "isWilsonOne": true,
@@ -94148,7 +94141,6 @@
       "canBookABay": true,
       "selectedFeatures": "",
       "carParkFeature": [
-        "Monthly Parking",
         "Night Parking",
         "Weekend Parking",
         "Book a Bay",
@@ -94158,7 +94150,6 @@
         "Disabled Parking",
         "Daily Pass Bundles",
         "Summer Sale",
-        "Elevate",
         "LPR",
         "Spott Saver",
         "Spott"
@@ -94166,7 +94157,6 @@
       "services": [
         "book a bay",
         "wilson one",
-        "monthly",
         "disabled parking"
       ],
       "carParkName": "Queen Street Car Park",
@@ -94180,7 +94170,7 @@
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 124,
-      "monthlyParkingServiceIsAvailable": true,
+      "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": true,
       "phoneNumber": "1800 PARKING (1800 727 546)",
@@ -94353,7 +94343,7 @@
         "canBookABay": true,
         "bookABayIconLabel": "Prepay Online",
         "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": true,
+        "monthlyParkingServiceIsAvailable": false,
         "monthlyParkingIconLabel": "Monthly Subscription",
         "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
         "isWilsonOne": true,
@@ -94389,7 +94379,6 @@
       "canBookABay": true,
       "selectedFeatures": "",
       "carParkFeature": [
-        "Monthly Parking",
         "Night Parking",
         "Weekend Parking",
         "Early Bird Parking",
@@ -94397,14 +94386,12 @@
         "Wilson One",
         "Disabled Parking",
         "Summer Sale",
-        "Elevate",
         "LPR",
         "Spott"
       ],
       "services": [
         "book a bay",
         "wilson one",
-        "monthly",
         "disabled parking"
       ],
       "carParkName": "Central Park Car Park",
@@ -94418,7 +94405,7 @@
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 51,
-      "monthlyParkingServiceIsAvailable": true,
+      "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": true,
       "phoneNumber": "1800 PARKING (1800 727 546)",
@@ -94579,7 +94566,7 @@
         "canBookABay": true,
         "bookABayIconLabel": "Prepay Online",
         "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": true,
+        "monthlyParkingServiceIsAvailable": false,
         "monthlyParkingIconLabel": "Monthly Subscription",
         "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
         "isWilsonOne": true,
@@ -94615,7 +94602,6 @@
       "canBookABay": true,
       "selectedFeatures": "",
       "carParkFeature": [
-        "Monthly Parking",
         "Night Parking",
         "Weekend Parking",
         "Early Bird Parking",
@@ -94629,7 +94615,6 @@
       "services": [
         "book a bay",
         "wilson one",
-        "monthly",
         "disabled parking"
       ],
       "carParkName": "Westralia Square",
@@ -94643,7 +94628,7 @@
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 155,
-      "monthlyParkingServiceIsAvailable": true,
+      "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": true,
       "phoneNumber": "1800 PARKING (1800 727 546)",
@@ -94824,7 +94809,7 @@
         "canBookABay": true,
         "bookABayIconLabel": "Prepay Online",
         "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": true,
+        "monthlyParkingServiceIsAvailable": false,
         "monthlyParkingIconLabel": "Monthly Subscription",
         "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
         "isWilsonOne": true,
@@ -95800,7 +95785,6 @@
       "canBookABay": true,
       "selectedFeatures": "",
       "carParkFeature": [
-        "Monthly Parking",
         "Night Parking",
         "Weekend Parking",
         "Early Bird Parking",
@@ -95817,7 +95801,6 @@
       "services": [
         "book a bay",
         "wilson one",
-        "monthly",
         "disabled parking"
       ],
       "carParkName": "427 Murray St (Citipark) Car Park",
@@ -95831,7 +95814,7 @@
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 60,
-      "monthlyParkingServiceIsAvailable": true,
+      "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": true,
       "phoneNumber": "1800 PARKING (1800 727 546)",
@@ -96004,7 +95987,7 @@
         "canBookABay": true,
         "bookABayIconLabel": "Prepay Online",
         "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": true,
+        "monthlyParkingServiceIsAvailable": false,
         "monthlyParkingIconLabel": "Monthly Subscription",
         "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
         "isWilsonOne": true,
@@ -96474,7 +96457,6 @@
       "canBookABay": true,
       "selectedFeatures": "",
       "carParkFeature": [
-        "Monthly Parking",
         "Night Parking",
         "Weekend Parking",
         "Early Bird Parking",
@@ -96482,14 +96464,12 @@
         "Wilson One",
         "Flexi Parking",
         "Summer Sale",
-        "Elevate",
         "LPR",
         "Spott"
       ],
       "services": [
         "book a bay",
-        "wilson one",
-        "monthly"
+        "wilson one"
       ],
       "carParkName": "St Georges Square Car Park",
       "carParkNumber": 6055,
@@ -96502,7 +96482,7 @@
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 136,
-      "monthlyParkingServiceIsAvailable": true,
+      "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": false,
       "phoneNumber": "1800 PARKING (1800 727 546)",
@@ -96687,7 +96667,7 @@
         "canBookABay": true,
         "bookABayIconLabel": "Prepay Online",
         "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": true,
+        "monthlyParkingServiceIsAvailable": false,
         "monthlyParkingIconLabel": "Monthly Subscription",
         "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
         "isWilsonOne": true,
@@ -96718,7 +96698,6 @@
       "canBookABay": true,
       "selectedFeatures": "",
       "carParkFeature": [
-        "Monthly Parking",
         "Night Parking",
         "Weekend Parking",
         "Early Bird Parking",
@@ -96734,7 +96713,6 @@
       "services": [
         "book a bay",
         "wilson one",
-        "monthly",
         "ev charging"
       ],
       "carParkName": "QV1, Perth",
@@ -96748,7 +96726,7 @@
       "isWilsonOne": true,
       "spottIsAvailable": true,
       "legacyID": 6053,
-      "monthlyParkingServiceIsAvailable": true,
+      "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": true,
       "disabledParkingIsAvailable": false,
       "phoneNumber": "1800 PARKING (1800 727 546)",
@@ -96903,7 +96881,7 @@
         "canBookABay": true,
         "bookABayIconLabel": "Prepay Online",
         "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": true,
+        "monthlyParkingServiceIsAvailable": false,
         "monthlyParkingIconLabel": "Monthly Subscription",
         "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
         "isWilsonOne": true,
@@ -97537,7 +97515,6 @@
       "canBookABay": false,
       "selectedFeatures": "",
       "carParkFeature": [
-        "Monthly Parking",
         "Night Parking",
         "Weekend Parking",
         "Early Bird Parking",
@@ -97545,7 +97522,6 @@
         "Disabled Parking"
       ],
       "services": [
-        "monthly",
         "disabled parking"
       ],
       "carParkName": "216 Roe St Car Park",
@@ -97559,7 +97535,7 @@
       "isWilsonOne": false,
       "spottIsAvailable": false,
       "legacyID": 13,
-      "monthlyParkingServiceIsAvailable": true,
+      "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": true,
       "phoneNumber": "1800 PARKING (1800 727 546)",
@@ -97696,7 +97672,7 @@
         "canBookABay": false,
         "bookABayIconLabel": "Prepay Online",
         "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": true,
+        "monthlyParkingServiceIsAvailable": false,
         "monthlyParkingIconLabel": "Monthly Subscription",
         "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
         "isWilsonOne": false,
@@ -97987,7 +97963,6 @@
       "canBookABay": true,
       "selectedFeatures": "",
       "carParkFeature": [
-        "Monthly Parking",
         "Night Parking",
         "Weekend Parking",
         "Book a Bay",
@@ -97996,12 +97971,13 @@
         "Entry height at least 2",
         "Disabled Parking",
         "Daily Pass Bundles",
-        "Summer Sale"
+        "Summer Sale",
+        "LPR",
+        "Spott"
       ],
       "services": [
         "book a bay",
         "wilson one",
-        "monthly",
         "disabled parking"
       ],
       "carParkName": "Westcentre Car Park",
@@ -98013,9 +97989,9 @@
       "heightRestriction": 2.2,
       "information": "<p>Wilson Parking offer affordable parking at Westcentre Car Park, located at 1260 Hay Street, West Perth. Open 5am to 7pm, this undercover car park provides parking options for visitors to WestCentre, local restaurants and West Perth businesses. Offering casual Hourly, Early Bird, Night and Weekend Parking options, as well as the convenience of prepaying, the Westcentre Car Park will meet all of your parking needs.</p>\n<p>Prepay online or drive up to pay with your Credit Card, pay as you go with a Wilson Parking card.</p>",
       "isWilsonOne": true,
-      "spottIsAvailable": false,
+      "spottIsAvailable": true,
       "legacyID": 154,
-      "monthlyParkingServiceIsAvailable": true,
+      "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": true,
       "phoneNumber": "1800 PARKING (1800 727 546)",
@@ -98192,7 +98168,7 @@
         "canBookABay": true,
         "bookABayIconLabel": "Prepay Online",
         "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": true,
+        "monthlyParkingServiceIsAvailable": false,
         "monthlyParkingIconLabel": "Monthly Subscription",
         "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
         "isWilsonOne": true,
@@ -98204,7 +98180,7 @@
         "evChargerIsAvailable": false,
         "evChargerIconLabel": "EV Charging",
         "evChargerIcon": "/siteassets/parking-stock-images/icons/web-elec_vehicle_charge2x.png",
-        "spottIsAvailable": false,
+        "spottIsAvailable": true,
         "spottIconLabel": "Spott",
         "spottIcon": "/siteassets/parking-stock-images/icons/spott_pin_drop_green_150px.png",
         "additionalServices": [
@@ -100062,7 +100038,6 @@
       "canBookABay": false,
       "selectedFeatures": "",
       "carParkFeature": [
-        "Monthly Parking",
         "Night Parking",
         "Weekend Parking",
         "Early Bird Parking",
@@ -100070,7 +100045,6 @@
         "Disabled Parking"
       ],
       "services": [
-        "monthly",
         "disabled parking"
       ],
       "carParkName": "464 Hay St Car Park",
@@ -100084,7 +100058,7 @@
       "isWilsonOne": false,
       "spottIsAvailable": false,
       "legacyID": 28,
-      "monthlyParkingServiceIsAvailable": true,
+      "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": true,
       "phoneNumber": "1800 PARKING (1800 727 546)",
@@ -100249,7 +100223,7 @@
         "canBookABay": false,
         "bookABayIconLabel": "Prepay Online",
         "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": true,
+        "monthlyParkingServiceIsAvailable": false,
         "monthlyParkingIconLabel": "Monthly Subscription",
         "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
         "isWilsonOne": false,
@@ -101113,14 +101087,12 @@
       "canBookABay": false,
       "selectedFeatures": "",
       "carParkFeature": [
-        "Monthly Parking",
         "Night Parking",
         "Weekend Parking",
         "Epark",
         "Disabled Parking"
       ],
       "services": [
-        "monthly",
         "disabled parking"
       ],
       "carParkName": "Subiaco Village Car Park",
@@ -101134,7 +101106,7 @@
       "isWilsonOne": false,
       "spottIsAvailable": false,
       "legacyID": 317,
-      "monthlyParkingServiceIsAvailable": true,
+      "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": true,
       "phoneNumber": "1800 PARKING (1800 727 546)",
@@ -101307,7 +101279,7 @@
         "canBookABay": false,
         "bookABayIconLabel": "Prepay Online",
         "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": true,
+        "monthlyParkingServiceIsAvailable": false,
         "monthlyParkingIconLabel": "Monthly Subscription",
         "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
         "isWilsonOne": false,
@@ -102591,7 +102563,6 @@
       "canBookABay": false,
       "selectedFeatures": "",
       "carParkFeature": [
-        "Monthly Parking",
         "Night Parking",
         "Weekend Parking",
         "Early Bird Parking",
@@ -102599,7 +102570,6 @@
         "Disabled Parking"
       ],
       "services": [
-        "monthly",
         "disabled parking"
       ],
       "carParkName": "Cantonment St Car Park",
@@ -102613,7 +102583,7 @@
       "isWilsonOne": false,
       "spottIsAvailable": false,
       "legacyID": 199,
-      "monthlyParkingServiceIsAvailable": true,
+      "monthlyParkingServiceIsAvailable": false,
       "evChargerIsAvailable": false,
       "disabledParkingIsAvailable": true,
       "phoneNumber": "1800 PARKING (1800 727 546)",
@@ -102764,7 +102734,7 @@
         "canBookABay": false,
         "bookABayIconLabel": "Prepay Online",
         "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
-        "monthlyParkingServiceIsAvailable": true,
+        "monthlyParkingServiceIsAvailable": false,
         "monthlyParkingIconLabel": "Monthly Subscription",
         "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
         "isWilsonOne": false,
