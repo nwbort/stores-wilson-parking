@@ -8653,6 +8653,233 @@
       "featuredIndex": 0
     },
     {
+      "name": "175 Liverpool St Car Park",
+      "bookText": null,
+      "canBookABay": false,
+      "selectedFeatures": "",
+      "carParkFeature": [
+        "Night Parking",
+        "Weekend Parking",
+        "Early Bird Parking",
+        "Wilson One",
+        "Vivid",
+        "Overnight Parking",
+        "LPR",
+        "Spott"
+      ],
+      "services": [
+        "wilson one"
+      ],
+      "carParkName": "175 Liverpool St Car Park",
+      "carParkNumber": 2024,
+      "carParkPhoto": "/siteassets/parking-location-images/nsw/syd024.jpg",
+      "category": "",
+      "costCenter": 1002024,
+      "direction": null,
+      "heightRestriction": 1.9,
+      "information": "<p>Wilson Parking offer affordable &amp; secure parking at 175 Liverpool St Car Park, located at 26 Nithsdale St in the heart of Sydney CBD.&nbsp; Open 7 days until midnight, this undercover car park is close to Hyde Park, China Town &amp; World Square. Offering Night and Weekend Parking, 175 Liverpool St Place Car Park will suit all your leisure and business parking needs.&nbsp;</p>\n<p>Download the Wilson Parking App to plan your journey; pay as you go on one convenient monthly invoice when you use your Wilson Parking card; or enjoy unlimited 24/7 access when you subscribe to monthly parking.&nbsp;&nbsp;</p>",
+      "isWilsonOne": true,
+      "spottIsAvailable": true,
+      "legacyID": 187,
+      "monthlyParkingServiceIsAvailable": false,
+      "evChargerIsAvailable": false,
+      "disabledParkingIsAvailable": false,
+      "phoneNumber": "1800 PARKING",
+      "products": [],
+      "staticMapPhoto": null,
+      "streetViewHeading": "46.69565648993957",
+      "streetViewLocation": "https://www.google.com/maps/@?api=1&map_action=pano&pano=hgEQw0xD3Z22ebSQYX6q8w&viewpoint=-33.87776338673959,151.2101477712352&heading=46.69565648993957&pitch=-10.246107946410987",
+      "rates": [
+        {
+          "rateType": "Hourly",
+          "notes": "<p>Overnight Rate: charged in addition to standard rates. <br />Applies to all vehicles left in car park past close.<br />Motorbike Rate*: must see attendant for rate to apply<br />Public Holidays: Weekend Rates Apply</p>",
+          "rates": [
+            {
+              "timeSpan": "0.0 - 1.0 hrs",
+              "price": 15.0
+            },
+            {
+              "timeSpan": "1.0 - 2.0 hrs",
+              "price": 25.0
+            },
+            {
+              "timeSpan": "2.0 - 3.0 hrs",
+              "price": 35.0
+            },
+            {
+              "timeSpan": "3.0 - 4.0 hrs",
+              "price": 45.0
+            },
+            {
+              "timeSpan": "4.0 + hrs",
+              "price": 55.0
+            },
+            {
+              "timeSpan": "Overnight, add an additional charge of",
+              "price": 30.0
+            },
+            {
+              "timeSpan": "Motorbike*",
+              "price": 5.0
+            }
+          ]
+        },
+        {
+          "rateType": "Night",
+          "notes": "Entry after 5pm, exit before midnight<br />\r\nOvernight Rate: charged in addition to standard rates",
+          "rates": [
+            {
+              "timeSpan": "Mon - Fri",
+              "price": 15.0
+            },
+            {
+              "timeSpan": "Overnight, add an additional charge of",
+              "price": 30.0
+            }
+          ]
+        },
+        {
+          "rateType": "Weekend",
+          "notes": "Flat rate per exit, per day.\r\n<br />Overnight Rate: charged in addition to standard rates",
+          "rates": [
+            {
+              "timeSpan": "Sat & Sun",
+              "price": 17.0
+            },
+            {
+              "timeSpan": "Overnight, add an additional charge of",
+              "price": 30.0
+            }
+          ]
+        }
+      ],
+      "fromText": "From",
+      "fromPrice": "5",
+      "location": {
+        "longitude": 151.21020522470985,
+        "latitude": -33.87815511146669,
+        "zoom": 13,
+        "address": "Entry via 26 Nithsdale St, Sydney",
+        "region": {
+          "name": "CBD Sydney South",
+          "longitude": 151.20550990104675,
+          "latitude": -33.876125486879985,
+          "status": "",
+          "state": {
+            "name": "New South Wales",
+            "abbreviation": "NSW",
+            "country": "Australia",
+            "longitude": 151.207430362701,
+            "latitude": -33.8662642500823,
+            "status": ""
+          }
+        }
+      },
+      "openingTimes": [
+        {
+          "day_TimePeriod": "Monthly",
+          "is24_7": true,
+          "closed": false,
+          "opening": "",
+          "closing": "",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Monday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "06:00",
+          "closing": "00:00",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Tuesday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "06:00",
+          "closing": "00:00",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Wednesday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "06:00",
+          "closing": "00:00",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Thursday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "06:00",
+          "closing": "00:00",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Friday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "06:00",
+          "closing": "00:00",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Saturday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "08:00",
+          "closing": "00:00",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Sunday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "08:00",
+          "closing": "00:00",
+          "note": null
+        },
+        {
+          "day_TimePeriod": "Public Holiday",
+          "is24_7": false,
+          "closed": false,
+          "opening": "08:00",
+          "closing": "00:00",
+          "note": null
+        }
+      ],
+      "url": "/parking-locations/new-south-wales/cbd-sydney-south/175-liverpool-st-car-park/",
+      "serviceConfiguration": {
+        "canBookABay": false,
+        "bookABayIconLabel": "Prepay Online",
+        "bookABayIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_online_booking.svg",
+        "monthlyParkingServiceIsAvailable": false,
+        "monthlyParkingIconLabel": "Monthly Subscription",
+        "monthlyParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_subscriptions.svg",
+        "isWilsonOne": true,
+        "wilsonOneIconLabel": "Parking Card",
+        "wilsonOneIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_wilson_card.svg",
+        "disabledParkingIsAvailable": false,
+        "disabledParkingIconLabel": "Disabled Parking",
+        "disabledParkingIcon": "/siteassets/parking-stock-images/icons/wp_rgb_black_disabled_parking.svg",
+        "evChargerIsAvailable": false,
+        "evChargerIconLabel": "EV Charging",
+        "evChargerIcon": "/siteassets/parking-stock-images/icons/web-elec_vehicle_charge2x.png",
+        "spottIsAvailable": true,
+        "spottIconLabel": "Spott",
+        "spottIcon": "/siteassets/parking-stock-images/icons/spott_pin_drop_green_150px.png",
+        "additionalServices": []
+      },
+      "state": "NSW",
+      "imgUrl": "/siteassets/parking-location-images/nsw/syd024.jpg",
+      "price": "",
+      "status": "",
+      "cpmsCarparkCode": null,
+      "externalCarParkInfo": null,
+      "featuredIndex": 0
+    },
+    {
       "name": "59 Goulburn St Car Park",
       "bookText": null,
       "canBookABay": false,
